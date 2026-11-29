@@ -14,7 +14,7 @@
       "status": "request_for_comment",
       "date": "2018-01-18",
       "source_url": "https://www.federalregister.gov/documents/2018/01/18/2018-00671/removing-regulatory-barriers-for-vehicles-with-automated-driving-systems",
-      "verified_at": "2026-09-23",
+      "verified_at": "2026-11-29",
       "fmvss": [],
       "summary_quality": "manual_primary_source_verified",
       "summary_method": "federal_register_regulatory_text_review",
@@ -39,7 +39,7 @@
       "status": "advance_notice",
       "date": "2019-05-28",
       "source_url": "https://www.federalregister.gov/documents/2019/05/28/2019-11032/removing-regulatory-barriers-for-vehicles-with-automated-driving-systems",
-      "verified_at": "2026-09-23",
+      "verified_at": "2026-11-29",
       "fmvss": [],
       "summary_quality": "manual_primary_source_verified",
       "summary_method": "federal_register_regulatory_text_review",
@@ -64,7 +64,7 @@
       "status": "superseded_by_final",
       "date": "2020-03-30",
       "source_url": "https://www.federalregister.gov/d/2020-05886",
-      "verified_at": "2026-09-23",
+      "verified_at": "2026-11-29",
       "fmvss": [
         "201",
         "203",
@@ -102,7 +102,7 @@
       "status": "effective",
       "date": "2022-03-30",
       "source_url": "https://www.federalregister.gov/d/2022-05426",
-      "verified_at": "2026-09-23",
+      "verified_at": "2026-11-29",
       "fmvss": [
         "201",
         "203",
@@ -145,7 +145,7 @@
       "status": "effective",
       "date": "2026-06-03",
       "source_url": "https://www.federalregister.gov/d/2026-11080",
-      "verified_at": "2026-09-23",
+      "verified_at": "2026-11-29",
       "fmvss": [
         "204"
       ],
@@ -861,6 +861,40 @@
       "source_url": "https://www.federalregister.gov/documents/2026/10/07/2026-20516/nhtsa-safety-research-portfolio-public-meeting-fall-2026-and-automated-driving-systems-workshop",
       "verified_at": "2026-10-15",
       "source_label": "Federal Register 2026-20516",
+      "source_tier": "auto",
+      "review_status": "auto_collected",
+      "date_precision": "day"
+    },
+    {
+      "id": "auto-fr-2026-21794",
+      "level": "federal",
+      "jurisdiction": "US",
+      "title": "NHTSA proposes FMVSS No. 108 changes for ADS-equipped vehicles",
+      "summary": "NHTSA proposed amending FMVSS No. 108 (lamps, reflective devices and associated equipment) so that requirements for manually operated turn signal, hazard warning and beam switching controls apply only to vehicles with manually operated driving controls, and to allow cyan-colored ADS marker lamps as optional equipment on ADS-equipped vehicles (Docket NHTSA-2026-1519).",
+      "takeaway": "NHTSA proposed amending FMVSS No. 108 (lamps, reflective devices and associated equipment) so that requirements for manually operated turn signal, hazard warning and beam switching controls apply only to vehicles with manually operated driving controls, and to allow cyan-colored ADS marker lamps as optional equipment on ADS-equipped vehicles (Docket NHTSA-2026-1519).",
+      "instrument": "proposed program",
+      "status": "historical_status_unverified",
+      "date": "2026-10-26",
+      "source_url": "https://www.federalregister.gov/documents/2026/10/26/2026-21794/federal-motor-vehicle-safety-standards-modernization-of-fmvss-no-108-to-accommodate-ads-equipped",
+      "verified_at": "2026-11-29",
+      "source_label": "Federal Register 2026-21794",
+      "source_tier": "auto",
+      "review_status": "auto_collected",
+      "date_precision": "day"
+    },
+    {
+      "id": "auto-fr-2026-23239",
+      "level": "federal",
+      "jurisdiction": "US",
+      "title": "NHTSA extends comment period on FMVSS No. 108 ADS proposal",
+      "summary": "NHTSA announced a 15-day extension of the comment period on its October 26, 2026 proposal to modernize FMVSS No. 108 for ADS-equipped vehicles, following requests from the Alliance for Automotive Innovation, SAE International and Gatik AI. Comments, originally due November 25, 2026, are now due December 10, 2026.",
+      "takeaway": "NHTSA announced a 15-day extension of the comment period on its October 26, 2026 proposal to modernize FMVSS No. 108 for ADS-equipped vehicles, following requests from the Alliance for Automotive Innovation, SAE International and Gatik AI. Comments, originally due November 25, 2026, are now due December 10, 2026.",
+      "instrument": "proposed program",
+      "status": "historical_status_unverified",
+      "date": "2026-11-16",
+      "source_url": "https://www.federalregister.gov/documents/2026/11/16/2026-23239/federal-motor-vehicle-safety-standards-modernization-of-fmvss-no-108-to-accommodate-ads-equipped",
+      "verified_at": "2026-11-29",
+      "source_label": "Federal Register 2026-23239",
       "source_tier": "auto",
       "review_status": "auto_collected",
       "date_precision": "day"
@@ -3733,6 +3767,24 @@
         "at": "2026-11-16",
         "reason": "Automated retrieval did not produce usable verified source text; this does not establish that the document is unavailable"
       }
+    },
+    {
+      "id": "auto-nv-ab523-2025",
+      "level": "state",
+      "jurisdiction": "Nevada",
+      "title": "Chapter 5 (AB 523): monitored autonomous vehicle provider insurance",
+      "summary": "Nevada AB 523 (Chapter 5, Statutes of Nevada 2025) revises the minimum transportation network company insurance that a transportation network company, a driver or a monitored autonomous vehicle provider must maintain under certain circumstances, and addresses vicarious liability for delivery and transportation network companies. Approved May 19, 2025; effective upon passage and approval.",
+      "takeaway": "Nevada AB 523 (2025) revises minimum insurance for monitored autonomous vehicle providers and transportation network companies. Approved May 19, 2025.",
+      "instrument": "legislation",
+      "status": "in_effect",
+      "date": "2025-05-19",
+      "source_url": "https://www.leg.state.nv.us/Statutes/83rd2025/Stats202501.html",
+      "verified_at": "2026-11-29",
+      "state": "NV",
+      "source_label": "Nevada Legislature, 2025 Statutes of Nevada, Chapter 5 (AB 523)",
+      "source_tier": "auto",
+      "review_status": "auto_collected",
+      "date_precision": "day"
     }
   ],
   "city_events": [
