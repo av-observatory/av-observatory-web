@@ -864,6 +864,40 @@
       "source_tier": "auto",
       "review_status": "auto_collected",
       "date_precision": "day"
+    },
+    {
+      "id": "auto-fr-2026-21794",
+      "level": "federal",
+      "jurisdiction": "US",
+      "title": "NHTSA proposes FMVSS No. 108 changes for ADS-equipped vehicles",
+      "summary": "NHTSA proposed amending FMVSS No. 108 (lighting) for ADS-equipped vehicles: applying manual turn signal, hazard and beam switch requirements and certain telltale requirements only to vehicles with manual driving controls, removing some requirements, and allowing cyan ADS marker lamps as optional equipment. Comments were due November 25, 2026 (since extended).",
+      "takeaway": "NHTSA proposed amending FMVSS No. 108 (lighting) for ADS-equipped vehicles: applying manual turn signal, hazard and beam switch requirements and certain telltale requirements only to vehicles with manual driving controls, removing some requirements, and allowing cyan ADS marker lamps as optional equipment. Comments were due November 25, 2026 (since extended).",
+      "instrument": "proposed program",
+      "status": "historical_status_unverified",
+      "date": "2026-10-26",
+      "source_url": "https://www.federalregister.gov/documents/2026/10/26/2026-21794/federal-motor-vehicle-safety-standards-modernization-of-fmvss-no-108-to-accommodate-ads-equipped",
+      "verified_at": "2026-12-01",
+      "source_label": "Federal Register 2026-21794",
+      "source_tier": "auto",
+      "review_status": "auto_collected",
+      "date_precision": "day"
+    },
+    {
+      "id": "auto-fr-2026-23239",
+      "level": "federal",
+      "jurisdiction": "US",
+      "title": "NHTSA extends FMVSS No. 108 ADS comment period",
+      "summary": "NHTSA extended the comment period on its FMVSS No. 108 proposal for ADS-equipped vehicles by 15 days, from November 25 to December 10, 2026, at the request of the Alliance for Automotive Innovation, SAE International and Gatik AI.",
+      "takeaway": "NHTSA extended the comment period on its FMVSS No. 108 proposal for ADS-equipped vehicles by 15 days, from November 25 to December 10, 2026, at the request of the Alliance for Automotive Innovation, SAE International and Gatik AI.",
+      "instrument": "proposed program",
+      "status": "historical_status_unverified",
+      "date": "2026-11-16",
+      "source_url": "https://www.federalregister.gov/documents/2026/11/16/2026-23239/federal-motor-vehicle-safety-standards-modernization-of-fmvss-no-108-to-accommodate-ads-equipped",
+      "verified_at": "2026-12-01",
+      "source_label": "Federal Register 2026-23239",
+      "source_tier": "auto",
+      "review_status": "auto_collected",
+      "date_precision": "day"
     }
   ],
   "states": [
@@ -3733,6 +3767,24 @@
         "at": "2026-11-16",
         "reason": "Automated retrieval did not produce usable verified source text; this does not establish that the document is unavailable"
       }
+    },
+    {
+      "id": "auto-ny-a10008-2026",
+      "level": "state",
+      "jurisdiction": "New York",
+      "title": "A 10008 / S 9008 (2026): AV testing program extended to 2028",
+      "summary": "New York's 2026-27 transportation budget bill (A 10008, Part E) extends the expiration of the state's autonomous vehicle testing and demonstration law from April 1, 2026 to April 1, 2028. The bill's action log shows it was signed May 26, 2026 as Chapter 58.",
+      "takeaway": "New York's 2026-27 transportation budget bill (A 10008, Part E) extends the expiration of the state's autonomous vehicle testing and demonstration law from April 1, 2026 to April 1, 2028. The bill's action log shows it was signed May 26, 2026 as Chapter 58.",
+      "instrument": "legislation",
+      "status": "historical_status_unverified",
+      "date": "2026-05-26",
+      "source_url": "https://www.nysenate.gov/legislation/bills/2025/A10008/amendment/C",
+      "verified_at": "2026-12-01",
+      "state": "NY",
+      "source_label": "New York Senate, A 10008 (2025-26)",
+      "source_tier": "auto",
+      "review_status": "auto_collected",
+      "date_precision": "day"
     }
   ],
   "city_events": [
