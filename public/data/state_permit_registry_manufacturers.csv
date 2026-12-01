@@ -15,7 +15,7 @@ TRANSDEV ALTERNATIVE SERVICES,Transdev Alternative Services,"[""AZ"",""CA"",""GA
 CRUISE,Cruise,"[""AZ"",""CA"",""TX""]",3,4,historical,confirmed,2026-09,NHTSA's closing resume for investigation PE23018 states Cruise has since ceased business operations and no versions of its ADS are operating on public roads.,https://static.nhtsa.gov/odi/inv/2023/INCLA-PE23018-11022.pdf,2026-10-19
 EASYMILE,EasyMile,"[""CO"",""MN"",""US""]",3,3,historical,inferred,2022-08,"No permit, registry or incident-filing evidence since 2022-08 (24+ months). Inferred from the absence of recent evidence; incident filings only cover crashes, so this is not proof the program ended.",,
 GATIK,GATIK AI INC.,"[""AR"",""AZ"",""CA""]",3,4,active,inferred,2026-10,"Newest permit, registry or incident-filing evidence is from 2026-10.",,
-GENERAL MOTORS,"General Motors, LLC","[""AZ"",""CA"",""TX""]",3,3,active,inferred,2024-11,"Newest permit, registry or incident-filing evidence is from 2024-11.",,
+GENERAL MOTORS,"General Motors, LLC","[""AZ"",""CA"",""TX""]",3,3,historical,inferred,2024-11,"No permit, registry or incident-filing evidence since 2024-11 (24+ months). Inferred from the absence of recent evidence; incident filings only cover crashes, so this is not proof the program ended.",,
 MOIA AMERICA,MOIA America,"[""CA"",""FL"",""TX""]",3,4,active,inferred,2026-09,"Newest permit, registry or incident-filing evidence is from 2026-09.",,
 NVIDIA,NVIDIA CORPORATION,"[""CA"",""US"",""WA""]",3,4,active,inferred,2026-09,"Newest permit, registry or incident-filing evidence is from 2026-09.",,
 PLUS,"PLUSAI, INC.","[""CA"",""TX"",""US""]",3,3,active,inferred,2026-09,"Newest permit, registry or incident-filing evidence is from 2026-09.",,
@@ -55,7 +55,7 @@ LOCOMATION,Locomation,"[""US""]",1,1,historical,confirmed,,NHTSA's Voluntary Saf
 LYFT,Lyft,"[""US""]",1,1,historical,confirmed,,NHTSA's Voluntary Safety Self-Assessment index marks this company's disclosure as removed (no longer active).,,
 MARS AUTO,Mars Auto,"[""US""]",1,1,unknown,inferred,,"No dated permit, registry or incident-filing evidence.",,
 MERCEDES-BENZ USA,"Mercedes-Benz USA, LLC","[""CA""]",1,1,active,inferred,2025-03,"Newest permit, registry or incident-filing evidence is from 2025-03.",,
-MOBILEYE VISION TECHNOLOGIES,Mobileye Vision Technologies,"[""TX""]",1,1,active,inferred,2024-11,"Newest permit, registry or incident-filing evidence is from 2024-11.",,
+MOBILEYE VISION TECHNOLOGIES,Mobileye Vision Technologies,"[""TX""]",1,1,historical,inferred,2024-11,"No permit, registry or incident-filing evidence since 2024-11 (24+ months). Inferred from the absence of recent evidence; incident filings only cover crashes, so this is not proof the program ended.",,
 NAVYA,Navya,"[""US""]",1,1,unknown,inferred,,"No dated permit, registry or incident-filing evidence.",,
 NIKOLA,Nikola,"[""AZ""]",1,1,active,inferred,2026-09,"Newest permit, registry or incident-filing evidence is from 2026-09.",,
 NISSAN,NISSAN,"[""CA""]",1,1,active,inferred,2026-09,"Newest permit, registry or incident-filing evidence is from 2026-09.",,
