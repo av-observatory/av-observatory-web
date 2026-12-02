@@ -5,13 +5,13 @@
   "source_api": "https://data.sf.gov/resource/vw6y-z8j6.json",
   "selection": "Exact service_name match: Autonomous Vehicle Complaints. Other city request types and unclassified AV mentions are excluded.",
   "limitations": "These are public 311 requests, not verified incidents. The published subtypes describe how SF311 classified a request, not the specific behavior alleged. Operator identity is unavailable; the AV category begins in April 2025.",
-  "source_data_as_of": "2026-12-01T01:00:00.000",
-  "total_records": 1125,
+  "source_data_as_of": "2026-12-02T01:00:00.000",
+  "total_records": 1128,
   "markets": [
     {
       "market": "San Francisco",
       "state": "CA",
-      "complaints": 1125
+      "complaints": 1128
     }
   ],
   "monthly": [
@@ -134,6 +134,12 @@
       "market": "San Francisco",
       "state": "CA",
       "complaints": 72
+    },
+    {
+      "month": "2026-12",
+      "market": "San Francisco",
+      "state": "CA",
+      "complaints": 3
     }
   ],
   "records": [
@@ -18136,6 +18142,54 @@
       "long": -122.40471662,
       "neighborhood": "Potrero Hill",
       "source_url": "https://data.sf.gov/resource/vw6y-z8j6.json?service_request_id=202000368949"
+    },
+    {
+      "id": "SF-202000373945",
+      "source_id": "202000373945",
+      "state": "CA",
+      "market": "San Francisco",
+      "requested_datetime": "2026-12-01T08:53:20.000",
+      "requested_date": "2026-12-01",
+      "month": "2026-12",
+      "type": "other",
+      "status": "Open",
+      "agency": "MTA - Autonomous Vehicles Complaints",
+      "lat": null,
+      "long": null,
+      "neighborhood": "",
+      "source_url": "https://data.sf.gov/resource/vw6y-z8j6.json?service_request_id=202000373945"
+    },
+    {
+      "id": "SF-202000374833",
+      "source_id": "202000374833",
+      "state": "CA",
+      "market": "San Francisco",
+      "requested_datetime": "2026-12-01T12:12:51.000",
+      "requested_date": "2026-12-01",
+      "month": "2026-12",
+      "type": "incident_report",
+      "status": "Open",
+      "agency": "MTA - Autonomous Vehicles Complaints",
+      "lat": 37.7930136136,
+      "long": -122.4161131565,
+      "neighborhood": "Nob Hill",
+      "source_url": "https://data.sf.gov/resource/vw6y-z8j6.json?service_request_id=202000374833"
+    },
+    {
+      "id": "SF-202000375792",
+      "source_id": "202000375792",
+      "state": "CA",
+      "market": "San Francisco",
+      "requested_datetime": "2026-12-01T15:20:14.000",
+      "requested_date": "2026-12-01",
+      "month": "2026-12",
+      "type": "incident_report",
+      "status": "Open",
+      "agency": "MTA - Autonomous Vehicles Complaints",
+      "lat": 37.7686021036,
+      "long": -122.4145401355,
+      "neighborhood": "Mission",
+      "source_url": "https://data.sf.gov/resource/vw6y-z8j6.json?service_request_id=202000375792"
     }
   ]
 }
