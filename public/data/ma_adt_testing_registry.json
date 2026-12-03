@@ -4,7 +4,7 @@
   "source_list_url": "https://www.mass.gov/lists/automated-driving-systems-in-massachusetts-documents-and-reports",
   "coverage": "Massachusetts -- companies ever approved to test ADS on public ways under this program",
   "important_caveat": "MassDOT's testing reports are narrative/PR documents, not structured data -- they contain no mileage, disengagement, or incident counts extractable into a metric. This registry is therefore a document/company roster (who tested, when, how many reports filed), not an activity dataset. 'status_basis' reflects only whether a report has been filed recently, per MassDOT's own public list as of the date this was captured -- it is not an independent confirmation of whether a company is still operating or testing in Massachusetts.",
-  "captured_at": "2026-09-22",
+  "captured_at": "2026-12-03",
   "companies": [
     {
       "company": "Motional",
@@ -135,7 +135,7 @@
         }
       ],
       "status_basis": "no_report_in_18mo",
-      "months_since_last_report": 26.8
+      "months_since_last_report": 29.1
     },
     {
       "company": "Optimus Ride",
@@ -206,7 +206,7 @@
         }
       ],
       "status_basis": "no_report_in_18mo",
-      "months_since_last_report": 59.8
+      "months_since_last_report": 62.2
     }
   ]
 }
