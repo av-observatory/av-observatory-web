@@ -201,5 +201,34 @@
     ],
     "source_url": "https://www.akleg.gov/basis/Bill/Detail/34?Root=HB%20217",
     "repository_url": "https://www.akleg.gov/basis/Bill/Detail/34?Root=HB%20217"
+  },
+  {
+    "id": "ms-sb2269-2026r",
+    "jurisdiction": "MS",
+    "number": "SB 2269",
+    "title": "MS Fully Autonomous Vehicle Enabling Act; extend repealer on law enforcement interaction plan submission to DPS.",
+    "summary": "Amends Section 63-35-7, Mississippi Code of 1972, to extend the date of the repealer on the provision requiring the operator of a fully autonomous vehicle to submit a law enforcement interaction plan to the Department of Public Safety. Approved by the Governor March 13, 2026 (Chapter 330); effective July 1, 2026.",
+    "takeaway": "Extends the repealer date on the requirement that fully autonomous vehicle operators submit a law enforcement interaction plan to the Department of Public Safety.",
+    "source_summary": "Official Mississippi Legislature bill status record for SB 2269 (2026 Regular Session).",
+    "summary_method": "Auto-collected from the official legislature record; no figures taken from news coverage",
+    "summary_quality": "reviewed_substantive",
+    "summary_reviewed_at": "2026-12-03",
+    "status": "enacted",
+    "measure_type": "bill",
+    "last_action_date": "2026-03-13",
+    "last_action": "Approved by Governor.",
+    "session": "2026",
+    "progress_stage": "law",
+    "stage_dates": {
+      "introduced": "2026-01-14",
+      "committee": "2026-01-14",
+      "floor": "2026-02-09",
+      "passed_legislature": "2026-03-05",
+      "executive": "2026-03-09",
+      "law": "2026-03-13"
+    },
+    "hearings": [],
+    "source_url": "https://billstatus.ls.state.ms.us/2026/pdf/history/SB/SB2269.xml",
+    "repository_url": "https://billstatus.ls.state.ms.us/2026/pdf/history/SB/SB2269.xml"
   }
 ]
