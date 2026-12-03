@@ -3863,6 +3863,28 @@
       "editorial_source_url": "https://www.leg.state.nv.us/division/Legal/LawLibrary/Statutes/83rd2025/Stats202501.html",
       "editorial_source_type": "official_enacted_text",
       "summary_reviewed_at": "2026-12-03"
+    },
+    {
+      "id": "va-ch179-180-atma-2026",
+      "level": "state",
+      "jurisdiction": "Virginia",
+      "title": "Chapters 179 and 180 · Autonomous work-zone truck pilot",
+      "summary": "Virginia authorizes a transportation department pilot for autonomous truck-mounted attenuators in active mobile work zones on state-maintained highways. The law requires approved testing, a leader-follower setup and continuous remote monitoring. A human driver must operate and occupy the vehicle outside those work zones.",
+      "takeaway": "Virginia authorizes a transportation department pilot for autonomous truck-mounted attenuators in active mobile work zones on state-maintained highways. The law requires approved testing, a leader-follower setup and continuous remote monitoring. A human driver must operate and occupy the vehicle outside those work zones.",
+      "instrument": "legislation",
+      "status": "in_effect",
+      "date": "2026-04-06",
+      "source_url": "https://law.lis.virginia.gov/vacode/title33.2/chapter2/section33.2-274.2/",
+      "verified_at": "2026-12-03",
+      "state": "VA",
+      "source_label": "Code of Virginia § 33.2-274.2",
+      "source_tier": "primary",
+      "date_precision": "day",
+      "editorial_source_url": "https://law.lis.virginia.gov/vacode/title33.2/chapter2/section33.2-274.2/",
+      "editorial_source_type": "official_enacted_text",
+      "summary_quality": "manual_primary_source_verified",
+      "summary_reviewed_at": "2026-12-03",
+      "editorial_status": "verified"
     }
   ],
   "city_events": [
