@@ -19,9 +19,13 @@
   "unreadable": "official-site search returned no AV bill pages (searched 0 pages)"
  },
  "AR": {
-  "attempted": "2026-11-16",
-  "searched": 0,
-  "unreadable": "official-site search returned no AV bill pages (searched 0 pages)"
+  "attempted": "2026-12-01",
+  "bills_found": [],
+  "checked": "2026-12-01",
+  "sources_read": [
+   "https://arkleg.state.ar.us/Bills/Detail?id=SB6"
+  ],
+  "unreadable": "official-domain search only; individual bill pages not all opened; no AV bills surfaced"
  },
  "AZ": {
   "attempted": "2026-11-16",
@@ -46,9 +50,17 @@
   "unreadable": "official-site search returned no AV bill pages (searched 0 pages)"
  },
  "CO": {
-  "attempted": "2026-11-16",
-  "searched": 0,
-  "unreadable": "official-site search returned no AV bill pages (searched 0 pages)"
+  "attempted": "2026-12-01",
+  "bills_found": [
+   "HB26-1286 (vetoed)",
+   "HB25-1122 (vetoed)"
+  ],
+  "checked": "2026-12-01",
+  "sources_read": [
+   "https://leg.colorado.gov/bills/hb26-1286",
+   "https://www.leg.colorado.gov/bills/hb25-1122"
+  ],
+  "unreadable": null
  },
  "CT": {
   "attempted": "2026-11-16",
@@ -64,9 +76,17 @@
   "unreadable": "official-site search returned no AV bill pages (searched 0 pages)"
  },
  "DE": {
-  "attempted": "2026-11-16",
-  "searched": 0,
-  "unreadable": "official-site search returned no AV bill pages (searched 0 pages)"
+  "attempted": "2026-12-01",
+  "bills_found": [
+   "SB 46",
+   "SB 258"
+  ],
+  "checked": "2026-12-01",
+  "sources_read": [
+   "https://legis.delaware.gov/BillDetail/141797",
+   "https://legis.delaware.gov/BillDetail/141164"
+  ],
+  "unreadable": null
  },
  "FL": {
   "attempted": "2026-11-16",
@@ -90,9 +110,13 @@
   "unreadable": "official-site search returned no AV bill pages (searched 0 pages)"
  },
  "HI": {
-  "attempted": "2026-11-16",
-  "searched": 0,
-  "unreadable": "official-site search returned no AV bill pages (searched 0 pages)"
+  "attempted": "2026-12-01",
+  "bills_found": [],
+  "checked": "2026-12-01",
+  "sources_read": [
+   "https://www.capitol.hawaii.gov/"
+  ],
+  "unreadable": "official-domain search only; individual bill pages not all opened; no 2026 AV bills surfaced"
  },
  "IA": {
   "attempted": "2026-11-16",
@@ -116,9 +140,21 @@
   "unreadable": "official-site search returned no AV bill pages (searched 0 pages)"
  },
  "IL": {
-  "attempted": "2026-11-16",
-  "searched": 1,
-  "unreadable": "official-site search returned no AV bill pages (searched 1 pages)"
+  "attempted": "2026-12-01",
+  "bills_found": [
+   "HB 1839",
+   "HB 3044",
+   "HB 4663",
+   "HB 5103",
+   "HB 5220",
+   "SB 3392"
+  ],
+  "checked": "2026-12-01",
+  "sources_read": [
+   "https://www.ilga.gov/Legislation/BillStatus/FullText?GAID=18&DocNum=3392&DocTypeID=SB&LegId=166310&SessionID=114",
+   "https://ilga.gov/Legislation/BillStatus?DocNum=3044&GAID=18&DocTypeID=HB&LegId=161321&SessionID=114"
+  ],
+  "unreadable": "official-domain search only; individual bill pages not all opened"
  },
  "IN": {
   "attempted": "2026-11-16",
@@ -134,9 +170,18 @@
   "unreadable": "official-site search returned no AV bill pages (searched 2 pages)"
  },
  "KY": {
-  "attempted": "2026-11-16",
-  "searched": 0,
-  "unreadable": "official-site search returned no AV bill pages (searched 0 pages)"
+  "attempted": "2026-12-01",
+  "bills_found": [
+   "HB 223",
+   "SB 241",
+   "HB 252"
+  ],
+  "checked": "2026-12-01",
+  "sources_read": [
+   "https://apps.legislature.ky.gov/record/26rs/hb223.html",
+   "https://apps.legislature.ky.gov/record/25RS/SB241.html"
+  ],
+  "unreadable": "official-domain search only; individual bill pages not all opened"
  },
  "LA": {
   "attempted": "2026-11-16",
@@ -157,9 +202,17 @@
   "unreadable": "official-site search returned no AV bill pages (searched 1 pages)"
  },
  "MD": {
-  "attempted": "2026-11-16",
-  "searched": 0,
-  "unreadable": "official-site search returned no AV bill pages (searched 0 pages)"
+  "attempted": "2026-12-01",
+  "bills_found": [
+   "HB 1295",
+   "SB 909"
+  ],
+  "checked": "2026-12-01",
+  "sources_read": [
+   "https://mgaleg.maryland.gov/mgawebsite/Legislation/Details/hb1295?ys=2026rs",
+   "https://mgaleg.maryland.gov/mgawebsite/Legislation/Details/sb0909"
+  ],
+  "unreadable": "official-domain search only; individual bill pages not all opened"
  },
  "ME": {
   "attempted": "2026-11-16",
@@ -177,9 +230,20 @@
   "unreadable": "official-site search returned no AV bill pages (searched 0 pages)"
  },
  "MN": {
-  "attempted": "2026-11-16",
-  "searched": 0,
-  "unreadable": "official-site search returned no AV bill pages (searched 0 pages)"
+  "attempted": "2026-12-01",
+  "bills_found": [
+   "HF 3513",
+   "HF 4112",
+   "SF 4010",
+   "SF 4381",
+   "SF 4618"
+  ],
+  "checked": "2026-12-01",
+  "sources_read": [
+   "https://www.revisor.mn.gov/bills/94/2026/0/HF/3513/",
+   "https://www.revisor.mn.gov/bills/94/2026/0/SF/4618/"
+  ],
+  "unreadable": "official-domain search only; individual bill pages not all opened"
  },
  "MO": {
   "attempted": "2026-11-16",
@@ -200,9 +264,15 @@
   "unreadable": "official-site search returned no AV bill pages (searched 0 pages)"
  },
  "MT": {
-  "attempted": "2026-11-16",
-  "searched": 0,
-  "unreadable": "official-site search returned no AV bill pages (searched 0 pages)"
+  "attempted": "2026-12-01",
+  "bills_found": [
+   "SB 67"
+  ],
+  "checked": "2026-12-01",
+  "sources_read": [
+   "https://leg.mt.gov/bills/2025/billhtml/SB0067.htm (redirects to archive.legmt.gov)"
+  ],
+  "unreadable": "archive.legmt.gov and bills.legmt.gov not resolvable from this session's network; SB 67 enacted status not re-read"
  },
  "NC": {
   "attempted": "2026-11-16",
@@ -222,9 +292,13 @@
   "unreadable": "official-site search returned no AV bill pages (searched 1 pages)"
  },
  "NE": {
-  "attempted": "2026-11-16",
-  "searched": 1,
-  "unreadable": "official-site search returned no AV bill pages (searched 1 pages)"
+  "attempted": "2026-12-01",
+  "bills_found": [],
+  "checked": "2026-12-01",
+  "sources_read": [
+   "https://nebraskalegislature.gov/"
+  ],
+  "unreadable": "official-domain search only; individual bill pages not all opened; only 2017-2023 AV bills surfaced"
  },
  "NH": {
   "attempted": "2026-11-16",
@@ -242,9 +316,13 @@
   "unreadable": "official-site search returned no AV bill pages (searched 0 pages)"
  },
  "NM": {
-  "attempted": "2026-11-16",
-  "searched": 1,
-  "unreadable": "official-site search returned no AV bill pages (searched 1 pages)"
+  "attempted": "2026-12-01",
+  "bills_found": [],
+  "checked": "2026-12-01",
+  "sources_read": [
+   "https://www.nmlegis.gov/Legislation/Legislation?chamber=H&legNo=148&legType=B&year=25"
+  ],
+  "unreadable": "official-domain search only; individual bill pages not all opened; only HB 148 (2025, died) surfaced"
  },
  "NV": {
   "attempted": "2026-11-16",
@@ -266,9 +344,13 @@
   "unreadable": "official-site search returned no AV bill pages (searched 1 pages)"
  },
  "OH": {
-  "attempted": "2026-11-16",
-  "searched": 0,
-  "unreadable": "official-site search returned no AV bill pages (searched 0 pages)"
+  "attempted": "2026-12-01",
+  "bills_found": [],
+  "checked": "2026-12-01",
+  "sources_read": [
+   "https://www.legislature.ohio.gov/"
+  ],
+  "unreadable": "official-domain search only; individual bill pages not all opened; no current-session AV bill surfaced"
  },
  "OK": {
   "attempted": "2026-11-16",
@@ -286,9 +368,15 @@
   "unreadable": "official-site search returned no AV bill pages (searched 0 pages)"
  },
  "PA": {
-  "attempted": "2026-11-16",
-  "searched": 0,
-  "unreadable": "official-site search returned no AV bill pages (searched 0 pages)"
+  "attempted": "2026-12-01",
+  "bills_found": [
+   "HB 1639"
+  ],
+  "checked": "2026-12-01",
+  "sources_read": [
+   "https://www.palegis.us/legislation/bills/text/PDF/2025/0/HB1639/PN1989"
+  ],
+  "unreadable": "official-domain search only; individual bill pages not all opened; co-sponsorship memos for unintroduced AV bills seen"
  },
  "RI": {
   "attempted": "2026-11-16",
@@ -306,9 +394,13 @@
   "unreadable": "official-site search returned no AV bill pages (searched 1 pages)"
  },
  "SD": {
-  "attempted": "2026-11-16",
-  "searched": 1,
-  "unreadable": "official-site search returned no AV bill pages (searched 1 pages)"
+  "attempted": "2026-12-01",
+  "bills_found": [],
+  "checked": "2026-12-01",
+  "sources_read": [
+   "https://sdlegislature.gov/"
+  ],
+  "unreadable": "sdlegislature.gov not resolvable from this session's network; 2026 HB 1302 relevance unconfirmed"
  },
  "TN": {
   "attempted": "2026-11-16",
@@ -328,9 +420,16 @@
   "unreadable": "official-site search returned no AV bill pages (searched 0 pages)"
  },
  "UT": {
-  "attempted": "2026-11-16",
-  "searched": 0,
-  "unreadable": "official-site search returned no AV bill pages (searched 0 pages)"
+  "attempted": "2026-12-01",
+  "bills_found": [
+   "HB 581",
+   "SB 292"
+  ],
+  "checked": "2026-12-01",
+  "sources_read": [
+   "https://le.utah.gov/Session/2026/bills/introduced/HB0581.pdf"
+  ],
+  "unreadable": "official-domain search only; individual bill pages not all opened"
  },
  "VA": {
   "attempted": "2026-11-16",
@@ -350,9 +449,17 @@
   "unreadable": "official-site search returned no AV bill pages (searched 0 pages)"
  },
  "WA": {
-  "attempted": "2026-11-16",
-  "searched": 0,
-  "unreadable": "official-site search returned no AV bill pages (searched 0 pages)"
+  "attempted": "2026-12-01",
+  "bills_found": [
+   "SB 6243 (stalled in committee; not added)",
+   "SB 5042 (stalled in committee; not added)"
+  ],
+  "checked": "2026-12-01",
+  "sources_read": [
+   "https://app.leg.wa.gov/billsummary?BillNumber=6243&Year=2025&Initiative=false",
+   "https://app.leg.wa.gov/billsummary?BillNumber=5042&Year=2025&Initiative=false"
+  ],
+  "unreadable": null
  },
  "WI": {
   "attempted": "2026-11-16",
@@ -374,8 +481,12 @@
   "unreadable": "official-site search returned no AV bill pages (searched 1 pages)"
  },
  "WY": {
-  "attempted": "2026-11-16",
-  "searched": 1,
-  "unreadable": "official-site search returned no AV bill pages (searched 1 pages)"
+  "attempted": "2026-12-01",
+  "bills_found": [],
+  "checked": "2026-12-01",
+  "sources_read": [
+   "https://wyoleg.gov/"
+  ],
+  "unreadable": "official-domain search only; individual bill pages not all opened; no current AV bill surfaced"
  }
 }
