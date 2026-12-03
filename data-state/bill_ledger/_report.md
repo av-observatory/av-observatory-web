@@ -1,11 +1,11 @@
-## Bill enumeration report (2026-12-02)
+## Bill enumeration report (2026-12-03)
 
-51/51 jurisdictions have an enumerator; 47 enumerated cleanly; 256426 bills in the ledgers; 191 AV candidate(s) awaiting analysis.
+51/51 jurisdictions have an enumerator; 47 enumerated cleanly; 256448 bills in the ledgers; 191 AV candidate(s) awaiting analysis.
 
 | State | Status | Bills | Titled | Scanned | Unreadable | AV candidates | Scan secs | Notes |
 |---|---|---:|---:|---:|---:|---:|---:|---|
 | AK | ok | 837 | 837 | 835 | 0 | 2 | 0 | 34 HB 391/391,HCR 32/32,HJR 46/46,HR 6/6,SB 290/290,SCR 36/36,SJR 31/31,SR 5/5 |
-| AL | FAILED | 2979 | 2979 | 0 | 0 | 2 | 0 | 2025rs: HTTPError: HTTP Error 308: Permanent Redirect; 2026rs: HTTPError: HTTP Error 308: Permanent Redirect |
+| AL | FAILED | 2979 | 2979 | 0 | 0 | 2 | 0 | 2026rs: HTTPError: HTTP Error 308: Permanent Redirect; 2025rs: HTTPError: HTTP Error 308: Permanent Redirect |
 | AR | ok | 2198 | 0 | 2198 | 0 | 0 | 0 | 2025R HB 1005/2005,HCR 11/1011,HJR 20/1020,HMR 13/1013,HR 120/1120,SB 647/647,SCR 8/8,SJR 24/24,SMR 5/5,SR 75/75; 2026F  |
 | AZ | ok | 4044 | 4044 | 4042 | 0 | 4 | 0 | 57th-1st-regular HB 974/2974,HCM 16/2016,HCR 60/2060,HM 1/2001,HR 8/2008,SB 750/1750,SCM 2/1002,SCR 42/1042,SR 1/1001; 5 |
 | CA | ok | 5041 | 5041 | 4760 | 0 | 8 | 0 | 2025 AB 2796/2796,ACA 24/24,ACR 235/235,AJR 35/35,GRP 1/1,HR 141/141,SB 1447/1447,SCA 5/5,SCR 198/198,SJR 19/19,SR 140/1 |
@@ -26,9 +26,9 @@
 | MA | ok | 12155 | 12155 | 11849 | 302 | 8 | 0 | 194 H 5733/5732,HD 1543/6610,S 3311/3311,SD 1551/4384 |
 | MD | ok | 5292 | 0 | 5286 | 6 | 6 | 0 | 2025RS HB 1558/1558,HJ 7/7,SB 1047/1047,SJ 5/5; 2026RS HB 1649/2102,HJ 10/10,SB 1011/2102,SJ 5/5 |
 | ME | ok | 2451 | 0 | 2451 | 0 | 0 | 0 | 16 HP 85/1525,LD 2242/2245,SP 124/925 |
-| MI | ok | 4312 | 4312 | 4115 | 197 | 0 | 0 | 2025-2026 HB 2489/6489,HCR 10/10,HR 374/374,SB 1234/1234,SCR 16/16,SR 147/147 |
+| MI | ok | 4334 | 4334 | 4115 | 197 | 0 | 0 | 2025-2026 HB 2492/6492,HCR 10/10,HR 393/393,SB 1234/1234,SCR 16/16,SR 147/147 |
 | MN | ok | 10570 | 0 | 10570 | 0 | 10 | 0 | 0942025 HC 2/2,HF 5152/5162,HR 12/12,SC 7/7,SF 5300/5310,SR 97/97 |
-| MO | partial | 5851 | 0 | 5845 | 6 | 7 | 0 | 251: ParseError: not well-formed (invalid token): line 11, column 130 |
+| MO | FAILED | 5851 | 0 | 5845 | 6 | 7 | 0 | 261: HTTPError: HTTP Error 503: Service Unavailable; 251: ParseError: not well-formed (invalid token): line 11, column 130 |
 | MS | ok | 7927 | 7927 | 7688 | 237 | 11 | 0 | 2025 HB 2012/4012,HC 70/70,HR 133/133,JR 3/202,SB 1290/3290,SC 44/544,SN 105/105,SR 154/154; 2026 HB 2184/4183,HC 65/65, |
 | MT | ok | 4495 | 4495 | 0 | 0 | 4 | 0 | 2025 HB 952/954,HJ 75/75,HR 9/9,LC 2736/4487,SB 564/566,SJ 50/50,SR 109/111 |
 | NC | ok | 2342 | 2342 | 2342 | 0 | 0 | 0 | 2025 H 1249/1249,S 1093/1093 |
@@ -38,7 +38,7 @@
 | NJ | ok | 23738 | 23683 | 0 | 0 | 12 | 0 | 2024 A 6119/6319,ACR 168/182,AJR 225/240,AR 199/208,S 4963/5041,SCR 131/141,SJR 162/173,SR 134/144; 2026 A 5751/5866,ACR |
 | NM | ok | 1868 | 0 | 1865 | 3 | 3 | 0 | 25%20Regular HB 623/623,SB 559/559; 26%20Regular HB 378/378,SB 308/313 |
 | NV | ok | 1210 | 0 | 1210 | 0 | 0 | 0 | 83rd2025 AB 623/601,ACR 4/4,AJR 16/14,AR 8/8,IP 1/1,SB 529/508,SCR 8/8,SJR 12/11,SR 9/9 |
-| NY | ok | 25485 | 19464 | 25422 | 58 | 24 | 11180 | 2025 A 11144/11735,E 9/183,J 2321/2385,K 1601/1624,S 10410/11145 |
+| NY | ok | 25485 | 19464 | 25422 | 58 | 24 | 0 | 2025 A 11144/11735,E 9/183,J 2321/2385,K 1601/1624,S 10410/11145 |
 | OH | ok | 2691 | 2690 | 2578 | 112 | 1 | 0 |  |
 | OK | ok | 9301 | 0 | 9298 | 3 | 0 | 0 | 2500 HB 1934/9999,HCR 18/1018,HJR 35/1035,HR 30/1030,SB 1195/9999,SCR 13/20,SJR 25/50,SR 23/34; 2600 HB 3515/9999,HCR 30 |
 | OR | ok | 3770 | 3770 | 3768 | 0 | 2 | 0 | 2025R1 HB 2037/5051,HCR 42/42,HJM 14/14,HJR 22/22,HR 3/3,SB 1267/5553,SCR 34/34,SJM 10/10,SJR 34/34,SR 3/3; 2026R1 HB 18 |
