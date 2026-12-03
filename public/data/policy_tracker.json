@@ -888,6 +888,26 @@
       "source_tier": "auto",
       "review_status": "auto_collected",
       "date_precision": "day"
+    },
+    {
+      "id": "fr-2026-23238",
+      "level": "federal",
+      "jurisdiction": "US",
+      "title": "Temporary vehicle safety exemptions · Part 555 information collection",
+      "summary": "NHTSA seeks comments on the information it collects to evaluate temporary exemptions from federal motor vehicle safety and bumper standards. The notice describes how manufacturers, including those using automated driving systems, would submit technical and operational evidence when seeking changes to the conditions of an existing exemption. Comments are due January 15, 2027.",
+      "takeaway": "NHTSA seeks comments on the information it collects to evaluate temporary exemptions from federal motor vehicle safety and bumper standards. The notice describes how manufacturers, including those using automated driving systems, would submit technical and operational evidence when seeking changes to the conditions of an existing exemption. Comments are due January 15, 2027.",
+      "instrument": "agency notice",
+      "status": "under_review",
+      "date": "2026-11-16",
+      "source_url": "https://www.federalregister.gov/d/2026-23238",
+      "verified_at": "2026-12-03",
+      "comment_deadline": "2027-01-15",
+      "summary_quality": "manual_primary_source_verified",
+      "summary_method": "Reviewed official Federal Register notice.",
+      "editorial_status": "verified",
+      "editorial_source_url": "https://www.federalregister.gov/d/2026-23238",
+      "editorial_source_type": "official_federal_register_notice",
+      "summary_reviewed_at": "2026-12-03"
     }
   ],
   "states": [
