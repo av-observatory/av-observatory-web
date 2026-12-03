@@ -2017,41 +2017,6 @@
    "title": "Relates to the operation of autonomous taxicabs in a city having a population of one million or more"
   }
  },
- "oh-hb-1034-136": {
-  "group": "state_bills",
-  "held_since": "2026-11-16",
-  "issues": [
-   "verbatim source abstract"
-  ],
-  "row": {
-   "hearings": [],
-   "id": "oh-hb-1034-136",
-   "jurisdiction": "OH",
-   "last_action": "Referred to committee",
-   "last_action_date": "2026-11-10",
-   "measure_type": "bill",
-   "number": "HB 1034",
-   "openstates_id": "ocd-bill/2403ded5-329c-4080-ac1d-23bc13412829",
-   "openstates_updated_at": "2026-11-11T05:22:21.975988+00:00",
-   "progress_stage": "committee",
-   "repository_url": "https://openstates.org/oh/bills/136/HB1034/",
-   "reviewed_at": "2026-11-16",
-   "session": "136",
-   "source_summary": "To amend sections 3942.01, 3942.02, and 4511.34 and to enact sections 4511.206, 4511.207, 4511.208, 4511.209, 4511.2010, and 4511.2011 of the Revised Code to authorize the operation of autonomous vehicles on public roads and highways.",
-   "source_url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb1034/",
-   "stage_dates": {
-    "committee": "2026-11-10",
-    "introduced": "2026-10-28"
-   },
-   "status": "introduced",
-   "summary": "To amend sections 3942.01, 3942.02, and 4511.34 and to enact sections 4511.206, 4511.207, 4511.208, 4511.209, 4511.2010, and 4511.2011 of the Revised Code to authorize the operation of autonomous vehicles on public roads and highways.",
-   "summary_method": "Source abstract condensed for substantive legislative effect",
-   "summary_quality": "source_abstract",
-   "summary_reviewed_at": null,
-   "takeaway": "To amend sections 3942.01, 3942.02, and 4511.34 and to enact sections 4511.206, 4511.207, 4511.208, 4511.209, 4511.2010, and 4511.2011 of the Revised Code to authorize the operation of autonomous vehicles on public roads and highways.",
-   "title": "Authorize operation of autonomous vehicles on public roads"
-  }
- },
  "tn-hb-1168-114": {
   "group": "state_bills",
   "held_since": "2026-10-18",
@@ -2220,7 +2185,7 @@
    "number": "SB 2253",
    "progress_stage": "law",
    "repository_url": "https://wapp.capitol.tn.gov/apps/BillInfo/Default?BillNumber=SB2253&GA=114",
-   "reviewed_at": "2026-10-17",
+   "reviewed_at": "2026-12-03",
    "session": "114",
    "source_feed": "manual_official",
    "source_summary": "Official Tennessee General Assembly bill page for SB 2253 (companion HB 2302).",

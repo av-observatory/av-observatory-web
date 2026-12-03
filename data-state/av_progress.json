@@ -782,6 +782,9 @@
   "hash": "26bb75ed540047c222f30008a469472b39ecd5f7b803997824d017cb0b1e0167",
   "url": "https://www.leg.state.nv.us/App/NELIS/REL/83rd2025/Bill/11944/Overview"
  },
+ "ny-a-10087-2025-2026": {
+  "url": "https://nyassembly.gov/leg/?default_fld=&leg_video=&bn=A10087&term=2025&Summary=Y&Actions=Y"
+ },
  "ny-a-11500-2025-2026": {
   "checked": "2026-11-16",
   "error": "extract:HTTPError",
