@@ -522,13 +522,13 @@
       "phase": "deployment",
       "activity_type": "deployment",
       "evidence_status": "current",
-      "status": "supervised_commercial",
+      "status": "driverless_commercial",
       "mode": "ridehail",
       "geometry_basis": "city_point_only",
-      "source_url": "https://motional.com/news/motional-robotaxis-now-available-uber-las-vegas",
-      "source_date": "2026-09-22",
+      "source_url": "https://motional.com/news/motional-robotaxis-now-fully-driverless-uber-las-vegas",
+      "source_date": "2026-12-02",
       "verification_status": "verified_current_market",
-      "note": "Current market/status verified; exact current ODD boundary may be narrower than the market label."
+      "note": "Driverless rides are bookable through Uber in active service areas. The city point indicates the market."
     },
     {
       "company": "Motional",
@@ -538,14 +538,14 @@
       "lon": -115.1398,
       "phase": "testing",
       "activity_type": "testing",
-      "evidence_status": "current",
+      "evidence_status": "historical",
       "status": "driverless_testing",
       "mode": "ridehail",
       "geometry_basis": "city_point_only",
       "source_url": "https://motional.com/news",
       "source_date": "2026-09-22",
-      "verification_status": "source_verified_current",
-      "note": "Motional reports driverless testing underway in Las Vegas, separate from its supervised public Uber service."
+      "verification_status": "source_verified_historical",
+      "note": "Motional documented driverless testing in Las Vegas before the December 2026 commercial driverless launch."
     },
     {
       "company": "Nuro",
@@ -1494,10 +1494,10 @@
       "status": "testing",
       "mode": "ridehail",
       "geometry_basis": "city_point_only",
-      "source_url": "https://zoox.com/common/files/global-202603-zoox-press-kit-backgrounder.pdf",
-      "source_date": "2026-09-22",
+      "source_url": "https://zoox.com/journal/zoox-robotaxi-in-los-angeles",
+      "source_date": "2026-11-19",
       "verification_status": "source_verified_current",
-      "note": "Zoox's 2026 backgrounder identifies this city as a testing-fleet market. No exact current test ODD polygon is asserted here."
+      "note": "Zoox reports its purpose-built robotaxis driving on Los Angeles streets. The city point indicates the testing market."
     },
     {
       "company": "Zoox",
@@ -1613,10 +1613,10 @@
       "status": "testing",
       "mode": "ridehail",
       "geometry_basis": "city_point_only",
-      "source_url": "https://zoox.com/common/files/global-202603-zoox-press-kit-backgrounder.pdf",
-      "source_date": "2026-09-22",
+      "source_url": "https://zoox.com/journal/atlanta-expansion-robotaxi",
+      "source_date": "2026-11-13",
       "verification_status": "source_verified_current",
-      "note": "Zoox's 2026 backgrounder identifies this city as a testing-fleet market. No exact current test ODD polygon is asserted here."
+      "note": "Zoox reports its robotaxis driving in Atlanta and announced a future early rider program."
     },
     {
       "company": "Zoox",

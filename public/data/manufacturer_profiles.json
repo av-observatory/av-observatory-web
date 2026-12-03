@@ -9,6 +9,14 @@
       "source": "https://waymo.com/waymo-on-uber/",
       "developments": [
         {
+          "date": "2026-11-25",
+          "headline": "Waymo resumes Bay Area rides after a weather pause",
+          "summary": "Waymo said it was gradually resuming Bay Area rides after suspending service during severe rain and coastal flooding forecasts.",
+          "source": "https://waymo.com/blog/shorts/sfbasevereweather/",
+          "publisher": "Waymo",
+          "kind": "activity evidence"
+        },
+        {
           "date": "2026-09-01",
           "headline": "Waymo begins welcoming riders in Denver, Tampa, and San Diego",
           "summary": "The company's service notice distinguishes gradual rider access from general availability.",
@@ -57,6 +65,14 @@
       "source": "https://maymobility.com/posts/may-mobility-first-publicly-listed-pure-play-autonomous-ride-hail-technology-company-acp-holdings-acquisition-corp/",
       "developments": [
         {
+          "date": "2026-11-12",
+          "headline": "May Mobility announces plans for Volkswagen ID. Buzz robotaxis",
+          "summary": "May Mobility announced plans to integrate its automated driving technology with Volkswagen ID. Buzz vehicles for robotaxi platforms.",
+          "source": "https://maymobility.com/en/news/may-mobility-plans-to-bring-autonomous-volkswagen-id-buzz-vehicles-to-global-robotaxi-platforms/",
+          "publisher": "May Mobility",
+          "kind": "announcement"
+        },
+        {
           "date": "2025-09-10",
           "headline": "May Mobility and Lyft launch an Atlanta fleet",
           "summary": "The partners describe their first autonomous fleet on the Lyft platform.",
@@ -96,6 +112,22 @@
       "partnerships": "Operates its own rider app; this profile does not identify a third-party ridehail distributor.",
       "source": "https://zoox.com/journal/las-vegas",
       "developments": [
+        {
+          "date": "2026-11-19",
+          "headline": "Zoox brings its purpose-built robotaxi to Los Angeles",
+          "summary": "Zoox reported that its purpose-built robotaxis had begun driving on Los Angeles streets.",
+          "source": "https://zoox.com/journal/zoox-robotaxi-in-los-angeles",
+          "publisher": "Zoox",
+          "kind": "activity evidence"
+        },
+        {
+          "date": "2026-11-13",
+          "headline": "Zoox announces an early rider program for Atlanta",
+          "summary": "Zoox said it planned to open an Atlanta waitlist before launching its Explorers early rider program.",
+          "source": "https://zoox.com/journal/atlanta-expansion-robotaxi",
+          "publisher": "Zoox",
+          "kind": "announcement"
+        },
         {
           "date": "2026-07-30",
           "headline": "NHTSA grants temporary commercial vehicle exemption",
@@ -179,11 +211,19 @@
       ]
     },
     "Motional": {
-      "service": "IONIQ 5-based passenger robotaxis in Las Vegas.",
+      "service": "Fully driverless commercial IONIQ 5 robotaxi rides through Uber in Las Vegas.",
       "approach": "Develops an automated driving system for a commercial ridehail fleet; rider access depends on the market and phase.",
       "partnerships": "Uber distributes Motional rides in Las Vegas; Hyundai Motor Group is Motional's majority owner and vehicle partner.",
-      "source": "https://motional.com/news/uber-and-motional-launch-robotaxi-service-las-vegas",
+      "source": "https://motional.com/news/motional-robotaxis-now-fully-driverless-uber-las-vegas",
       "developments": [
+        {
+          "date": "2026-12-02",
+          "headline": "Motional launches driverless Uber rides in Las Vegas",
+          "summary": "Motional removed the onboard operator from commercial rides on Uber in active Las Vegas service areas. Eligible app requests can be matched to a Motional robotaxi.",
+          "source": "https://motional.com/news/motional-robotaxis-now-fully-driverless-uber-las-vegas",
+          "publisher": "Motional",
+          "kind": "activity evidence"
+        },
         {
           "date": "2026-03-13",
           "headline": "Uber and Motional launch Las Vegas robotaxi service",
