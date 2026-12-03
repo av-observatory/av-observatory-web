@@ -34,13 +34,16 @@ def quarantine_legislation():
 
     A bill that fails the audit is replaced by its last committed (audited) version when there is one;
     otherwise it is withheld from the index and parked in data-state/editorial_quarantine.json until the
-    editorial pipeline verifies it. Policy records get the same treatment (e.g. while the editorial API is
-    unavailable) so new unverified items are held back instead of blocking every other dataset; NHTSA feeds
-    are never quarantined: they keep failing the run.
+    editorial pipeline verifies it. Existing policy frameworks and NHTSA records can also fall back
+    to their last audited versions. New framework and NHTSA records must pass the audit before release.
     """
     held=json.loads(QUARANTINE.read_text()) if QUARANTINE.exists() else {}
-    for filename,groups in (("legislation_tracker.json",("federal","state_bills")),
-                            ("policy_tracker.json",("federal","federal_oversight","state_events","city_events"))):
+    for filename, groups, required_groups in (
+        ("legislation_tracker.json", ("federal", "state_bills"), ()),
+        ("policy_tracker.json", ("federal", "federal_oversight", "state_events", "city_events", "states"), ("states",)),
+        ("nhtsa_investigations.json", ("investigations",), ("investigations",)),
+        ("nhtsa_av_recalls.json", ("recalls",), ("recalls",)),
+    ):
         path=ROOT/"public"/"data"/filename
         if not path.exists():continue
         data=json.loads(path.read_text())
@@ -48,19 +51,23 @@ def quarantine_legislation():
             prior=json.loads(subprocess.run(["git","show","HEAD:public/data/"+filename],capture_output=True,text=True,check=True,cwd=ROOT).stdout)
         except Exception:
             prior={}
-        old={r.get("id"):r for g in groups for r in prior.get(g,[]) if isinstance(r,dict)}
         changed=False
         for group in groups:
+            old = {r.get("id") or r.get("code"): r for r in prior.get(group, [])}
             keep=[]
             for row in data.get(group,[]):
                 issues=audit([row],group)
-                ident=row.get("id")
+                ident=row.get("id") or row.get("code")
                 if not issues:
                     held.pop(ident,None);keep.append(row);continue
-                changed=True
                 if ident in old and not audit([old[ident]],group):
-                    print(f"QUARANTINE: {ident} reverted to its last audited version ({issues[0].split(': ',1)[-1]})");keep.append(old[ident])
+                    changed=True
+                    print(f"QUARANTINE: {ident} reverted to its last audited version ({issues[0].split(': ',1)[-1]})")
+                    keep.append(old[ident])
+                elif group in required_groups:
+                    keep.append(row)
                 else:
+                    changed=True
                     print(f"QUARANTINE: {ident} withheld from the index ({issues[0].split(': ',1)[-1]})")
                     held[ident]={"group":group,"issues":[i.split(": ",1)[-1] for i in issues],"held_since":held.get(ident,{}).get("held_since") or time.strftime("%Y-%m-%d",time.gmtime()),"row":row}
             data[group]=keep

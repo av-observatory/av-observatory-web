@@ -100,22 +100,26 @@ def main() -> int:
         rec = progress.setdefault(bill["id"], {})
         text, kind = scan_fetch(url) if url else ("", "no_url")
         done += 1
-        rec["checked"], rec["url"] = TODAY, url
+        rec["url"] = url
         if not text:
             rec["error"] = kind
             continue
         rec.pop("error", None)
         digest = hashlib.sha256(text.encode()).hexdigest()
         if rec.get("hash") == digest:
+            rec["checked"] = TODAY
             continue
-        rec["hash"] = digest
         try:
             found = extract(ed, bill, text)
+        except ed.EditorialProviderUnavailable as exc:
+            print(f"Editorial provider unavailable; remaining bills stay due: {exc}", flush=True)
+            break
         except Exception as exc:
             rec["error"] = f"extract:{type(exc).__name__}"
             continue
         if not found:
             continue
+        rec["checked"], rec["hash"] = TODAY, digest
         before = {k: rec.get(k, bill.get(k)) for k in ("status", "progress_stage", "last_action", "last_action_date")}
         rec.update(found)
         newer = (found.get("last_action_date") or "") > (before.get("last_action_date") or "")

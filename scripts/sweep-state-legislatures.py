@@ -228,6 +228,7 @@ def main() -> int:
         return 0
     editorial = runpy.run_path(str(Path(__file__).resolve().parent / "ai-policy-editorial.py"))
     invoke, summarize = editorial["invoke"], editorial["summarize"]
+    provider_unavailable = editorial["EditorialProviderUnavailable"]
     done = 0
     pending = sorted((k for k, b in bills.items() if b.get("stage") in ("discovered", "extracted")),
                      key=lambda k: bills[k].get("discovered", ""))
@@ -243,6 +244,9 @@ def main() -> int:
                 print(f"  {key}: page unreadable; stays queued", flush=True)
                 continue
             record = extract(invoke, entry, stub["source_url"], text, stub["number"]) if RELEVANT.search(text[:6000]) else None
+        except provider_unavailable as exc:
+            print(f"Editorial provider unavailable; remaining bills stay queued: {exc}", flush=True)
+            break
         except Exception as exc:
             print(f"  {key}: extraction error {type(exc).__name__}", flush=True)
             continue
@@ -258,6 +262,9 @@ def main() -> int:
             continue
         try:
             result = summarize(record, "state_bill")
+        except provider_unavailable as exc:
+            print(f"Editorial provider unavailable; remaining bills stay queued: {exc}", flush=True)
+            break
         except Exception as exc:
             result, record["editorial_failure_reason"] = "error", f"{type(exc).__name__}: {str(exc)[:160]}"
         stage = "verified" if result == "updated" and record.get("editorial_status") == "verified" else "extracted"

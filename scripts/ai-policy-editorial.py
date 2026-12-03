@@ -20,6 +20,10 @@ MODEL=os.getenv("POLICY_EDITORIAL_MODEL","claude-sonnet-5-5")
 EDITORIAL_VERSION="full-text-extract-v2"
 MAX_NEW=int(os.getenv("POLICY_EDITORIAL_MAX_NEW","300"))
 
+class EditorialProviderUnavailable(RuntimeError):
+    """The provider rejected the account or its credentials for this run."""
+
+
 def invoke(messages):
     """One Claude call; returns the JSON object the model was asked to produce."""
     system="\n\n".join(m["content"] for m in messages if m["role"]=="system")
@@ -37,6 +41,8 @@ def invoke(messages):
         except Exception as exc:
             detail=exc.read()[:300].decode("utf-8","replace") if hasattr(exc,"read") else ""
             print(f"Anthropic call attempt {i+1}/4 failed: {type(exc).__name__} {exc} {detail}",file=sys.stderr,flush=True)
+            if getattr(exc, "code", None) in (401, 403) or "credit balance is too low" in detail.lower():
+                raise EditorialProviderUnavailable(detail or str(exc)) from exc
             if i==3:raise
             time.sleep(min(60,4**i))
 
@@ -259,16 +265,22 @@ def main():
         actual_kind="fmvss" if kind=="policy_rule" and "FMVSS" in row.get("instrument","") else kind
         # Existing verified records are reconsidered to detect changed sources.
         was_verified=row.get("editorial_status")=="verified"
-        before=copy.deepcopy(row) if was_verified else None
+        before=copy.deepcopy(row)
         try:
             result=summarize(row,actual_kind)
+        except EditorialProviderUnavailable as exc:
+            row.clear()
+            row.update(before)
+            counts["error"] = counts.get("error", 0) + 1
+            print(f"Editorial provider unavailable; remaining records stay queued: {exc}", file=sys.stderr)
+            break
         except Exception as exc:
             # One unavailable jurisdiction or throttled source must not
             # prevent verified corrections for other records being saved.
             result="error"
             row["editorial_status"]="needs_review"
             row["editorial_failure_reason"]=f"{type(exc).__name__}: {str(exc)[:160]}"
-        if before is not None and result in ("missing","rejected","error"):
+        if was_verified and result in ("missing","rejected","error"):
             # A failed re-check (blocked source, throttling, stricter second opinion) must not demote text that was
             # already verified against its source: keep the verified record and note the failed re-check instead.
             reason=row.get("editorial_failure_reason")
