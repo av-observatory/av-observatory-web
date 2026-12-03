@@ -1,6 +1,6 @@
 ## Bill enumeration report (2026-12-03)
 
-51/51 jurisdictions have an enumerator; 47 enumerated cleanly; 256448 bills in the ledgers; 191 AV candidate(s) awaiting analysis.
+51/51 jurisdictions have an enumerator; 48 enumerated cleanly; 256448 bills in the ledgers; 191 AV candidate(s) awaiting analysis.
 
 | State | Status | Bills | Titled | Scanned | Unreadable | AV candidates | Scan secs | Notes |
 |---|---|---:|---:|---:|---:|---:|---:|---|
@@ -20,7 +20,7 @@
 | ID | ok | 1475 | 1475 | 1472 | 3 | 0 | 0 | 2025 H 446/488,HCR 19/19,HJM 8/8,HJR 6/6,HR 18/18,S 184/1220,SCR 13/113,SJM 5/105,SJR 1/101,SR 12/112; 2026 H 462/978,HC |
 | IL | ok | 12424 | 0 | 12239 | 185 | 13 | 106 | 104 EO 16/2608,HB 5844/5844,HC 28/28,HJ 72/72,HR 1121/1121,JS 3/3,SB 4245/4245,SC 11/11,SJ 69/69,SR 1015/1015 |
 | IN | ok | 2427 | 0 | 2057 | 370 | 1 | 0 | 124/2025 HB 708/1714,HC 47/47,HJ 5/5,HR 69/69,SB 521/543,SC 47/47,SJ 19/24,SR 76/76; 124/2026 HB 452/1460,HC 25/25,HJ 4/ |
-| KS | FAILED | 1483 | 1483 | 1396 | 87 | 0 | 0 | b2025_26: HTTPError: HTTP Error 403: Forbidden |
+| KS | ok | 1483 | 1483 | 1483 | 0 | 0 | 2407 | b2025_26 HB 800/2800,HCR 36/5036,HR 47/6047,SB 536/536,SCR 26/1626,SR 38/1738 |
 | KY | ok | 3178 | 0 | 3178 | 0 | 6 | 0 | 25rs HB 814/814,HCR 17/92,HJR 33/70,HR 43/93,SB 266/313,SCR 21/250,SJR 16/74,SR 231/273; 26rs HB 939/939,HCR 25/137,HJR  |
 | LA | ok | 4305 | 0 | 4305 | 0 | 0 | 0 | 25RS HB 696/696,HCR 83/83,HR 383/383,SB 248/248,SCR 70/70,SR 211/211; 26RS HB 1259/1259,HCR 120/120,HR 410/410,SB 525/52 |
 | MA | ok | 12155 | 12155 | 11849 | 302 | 8 | 7840 | 194 H 5733/5732,HD 1543/6610,S 3311/3311,SD 1551/4384 |
