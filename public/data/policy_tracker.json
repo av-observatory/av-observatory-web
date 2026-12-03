@@ -3821,6 +3821,28 @@
       "summary_quality": "manual_primary_source_verified",
       "editorial_status": "verified",
       "summary_reviewed_at": "2026-12-03"
+    },
+    {
+      "id": "nv-ab523-2025",
+      "level": "state",
+      "jurisdiction": "Nevada",
+      "title": "AB 523 · Monitored autonomous vehicle insurance",
+      "summary": "Nevada Chapter 5 reduced the minimum transportation network company liability coverage for monitored autonomous vehicles from $1.5 million to $1 million per accident or motor vehicle crash. The coverage requirement applies while the provider operates the monitored autonomous vehicle.",
+      "takeaway": "Nevada Chapter 5 reduced the minimum transportation network company liability coverage for monitored autonomous vehicles from $1.5 million to $1 million per accident or motor vehicle crash. The coverage requirement applies while the provider operates the monitored autonomous vehicle.",
+      "instrument": "legislation",
+      "status": "in_effect",
+      "date": "2025-05-19",
+      "source_url": "https://www.leg.state.nv.us/division/Legal/LawLibrary/Statutes/83rd2025/Stats202501.html",
+      "verified_at": "2026-12-03",
+      "state": "NV",
+      "source_label": "Nevada Legislature, Chapter 5",
+      "source_tier": "primary",
+      "date_precision": "day",
+      "summary_quality": "manual_primary_source_verified",
+      "editorial_status": "verified",
+      "editorial_source_url": "https://www.leg.state.nv.us/division/Legal/LawLibrary/Statutes/83rd2025/Stats202501.html",
+      "editorial_source_type": "official_enacted_text",
+      "summary_reviewed_at": "2026-12-03"
     }
   ],
   "city_events": [
