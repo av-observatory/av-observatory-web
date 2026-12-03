@@ -1272,7 +1272,7 @@
       "code": "MS",
       "name": "Mississippi",
       "framework": "General driverless operating pathway",
-      "analysis": "Mississippi's MS FAVE Act (HB 1003, 2023, effective July 1, 2023) allows fully autonomous vehicles without a human driver, with proof of financial responsibility, state registration and titling, and a law enforcement interaction plan whose section is written to be repealed July 1, 2026. State agencies and localities may not add AV-specific taxes, fees or requirements.",
+      "analysis": "Mississippi's MS FAVE Act (HB 1003, 2023, effective July 1, 2023) allows fully autonomous vehicles without a human driver, with proof of financial responsibility, state registration and titling, and a law enforcement interaction plan whose requirement is scheduled to be repealed July 1, 2029 under SB 2269. State agencies and localities may not add AV-specific taxes, fees or requirements.",
       "oversight": "State traffic, registration, and safety requirements.",
       "enacted_legislation": true,
       "executive_order_history": false,
@@ -2472,8 +2472,8 @@
       "level": "state",
       "jurisdiction": "Mississippi",
       "title": "Enacted AV Statute · Current Framework",
-      "summary": "Mississippi's MS FAVE Act (HB 1003, 2023, effective July 1, 2023) allows fully autonomous vehicles on public roads without a human driver when the system is engaged, with proof of financial responsibility filed with the Department of Public Safety and registration and titling in the state. Operators must submit a law enforcement interaction plan, though that section is written to be repealed on July 1, 2026. State agencies and localities may not add AV-specific taxes, fees or requirements.",
-      "takeaway": "Mississippi's MS FAVE Act (HB 1003, 2023, effective July 1, 2023) allows fully autonomous vehicles on public roads without a human driver when the system is engaged, with proof of financial responsibility filed with the Department of Public Safety and registration and titling in the state. Operators must submit a law enforcement interaction plan, though that section is written to be repealed on July 1, 2026. State agencies and localities may not add AV-specific taxes, fees or requirements.",
+      "summary": "Mississippi's MS FAVE Act (HB 1003, 2023, effective July 1, 2023) allows fully autonomous vehicles on public roads without a human driver when the system is engaged, with proof of financial responsibility filed with the Department of Public Safety and registration and titling in the state. Operators must submit a law enforcement interaction plan, and SB 2269 extended the scheduled repeal of that requirement to July 1, 2029. State agencies and localities may not add AV-specific taxes, fees or requirements.",
+      "takeaway": "Mississippi's MS FAVE Act (HB 1003, 2023, effective July 1, 2023) allows fully autonomous vehicles on public roads without a human driver when the system is engaged, with proof of financial responsibility filed with the Department of Public Safety and registration and titling in the state. Operators must submit a law enforcement interaction plan, and SB 2269 extended the scheduled repeal of that requirement to July 1, 2029. State agencies and localities may not add AV-specific taxes, fees or requirements.",
       "instrument": "legislation",
       "status": "in_effect",
       "date": null,
@@ -3733,6 +3733,24 @@
         "at": "2026-11-16",
         "reason": "Automated retrieval did not produce usable verified source text; this does not establish that the document is unavailable"
       }
+    },
+    {
+      "id": "auto-ms-sb2269-2026",
+      "level": "state",
+      "jurisdiction": "Mississippi",
+      "title": "SB 2269: extends AV law enforcement interaction plan repealer",
+      "summary": "Mississippi SB 2269 extends the scheduled repeal of the requirement for fully autonomous vehicle operators to submit a law enforcement interaction plan to the Department of Public Safety from July 1, 2026, to July 1, 2029. The governor signed the bill on March 13, 2026, and it took effect July 1, 2026.",
+      "takeaway": "Extends Mississippi’s AV law enforcement interaction plan requirement through June 30, 2029.",
+      "instrument": "legislation",
+      "status": "in_effect",
+      "date": "2026-03-13",
+      "source_url": "https://billstatus.ls.state.ms.us/documents/2026/pdf/SB/2200-2299/SB2269SG.pdf",
+      "verified_at": "2026-12-03",
+      "state": "MS",
+      "source_label": "Mississippi Legislature, signed SB 2269",
+      "source_tier": "auto",
+      "review_status": "auto_collected",
+      "date_precision": "day"
     }
   ],
   "city_events": [

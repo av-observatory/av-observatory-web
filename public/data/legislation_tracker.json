@@ -3235,6 +3235,35 @@
       "summary_reviewed_at": null,
       "openstates_id": "ocd-bill/c1f332fa-a8a1-4bea-9521-80b75f26f867",
       "openstates_updated_at": "2026-03-17T22:15:33.564702+00:00"
+    },
+    {
+      "id": "ms-sb2269-2026r",
+      "jurisdiction": "MS",
+      "number": "SB 2269",
+      "title": "MS Fully Autonomous Vehicle Enabling Act; extend repealer on law enforcement interaction plan submission to DPS.",
+      "summary": "Mississippi SB 2269 extends the scheduled repeal of the requirement for fully autonomous vehicle operators to submit a law enforcement interaction plan to the Department of Public Safety from July 1, 2026, to July 1, 2029. The governor signed the bill on March 13, 2026, and it took effect July 1, 2026.",
+      "takeaway": "Extends Mississippi’s AV law enforcement interaction plan requirement through June 30, 2029.",
+      "source_summary": "Signed Mississippi SB 2269 and the official 2026 session summary.",
+      "summary_method": "Maintainer-reviewed against the signed bill and the official session summary.",
+      "summary_quality": "reviewed_substantive",
+      "summary_reviewed_at": "2026-12-03",
+      "status": "enacted",
+      "measure_type": "bill",
+      "last_action_date": "2026-03-13",
+      "last_action": "Approved by Governor.",
+      "session": "2026",
+      "progress_stage": "law",
+      "stage_dates": {
+        "introduced": "2026-01-14",
+        "committee": "2026-01-14",
+        "floor": "2026-02-09",
+        "passed_legislature": "2026-03-05",
+        "executive": "2026-03-09",
+        "law": "2026-03-13"
+      },
+      "hearings": [],
+      "source_url": "https://billstatus.ls.state.ms.us/documents/2026/pdf/SB/2200-2299/SB2269SG.pdf",
+      "repository_url": "https://billstatus.ls.state.ms.us/2026/pdf/history/SB/SB2269.xml"
     }
   ],
   "states": [
