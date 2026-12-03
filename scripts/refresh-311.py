@@ -51,6 +51,8 @@ def build_sf(rows):
 
 def build_austin(features):
     records = {}
+    current_date = datetime.now(timezone.utc).date().isoformat()
+    future_source_rows = 0
     for feature in features:
         raw = feature['attributes']
         ident = raw.get('OBJECTID')
@@ -60,6 +62,9 @@ def build_austin(features):
                 continue  # A blank ArcGIS placeholder is not a report.
             raise ValueError('Austin incident missing object ID or date')
         date = datetime.fromtimestamp(timestamp / 1000, timezone.utc).strftime('%Y-%m-%d')
+        if date > current_date:
+            future_source_rows += 1
+            continue
         source_type = str(raw.get('Type') or 'Unspecified').strip()
         records[ident] = {"id": f"ATX-{ident}", "source_id": str(ident), "market": "Austin", "state": "TX",
             "reported_date": date, "month": date[:7], "reporter_type": source_type,
@@ -75,8 +80,11 @@ def build_austin(features):
         "dashboard_url": "https://austin.maps.arcgis.com/apps/dashboards/dbd59d9b20634de1afad32a8267b739b",
         "source_item": AUSTIN_ITEM, "source_api": AUSTIN_LAYER + '/query',
         "selection": "Austin's public TPW AV incident feature layer. Resident complaints are exactly Type=Resident Feedback (case-insensitive); other Type values are city department or responder reports and are kept separate.",
-        "limitations": "Austin compiles unvalidated reports received from residents, City departments, and other sources, including 311. The Resident Feedback label does not prove every record entered via 311. This series differs from San Francisco's dedicated 311 AV category and their raw counts should not be compared as rates. Public narrative and precise location are omitted from Observatory exports.",
-        "total_city_reports": len(records), "blank_source_rows_excluded": len(features) - len(records), "resident_feedback_count": len(feedback),
+        "limitations": "Austin compiles unvalidated reports received from residents, City departments, and other sources, including 311. The Resident Feedback label does not prove every record entered via 311. This series differs from San Francisco's dedicated 311 AV category and their raw counts should not be compared as rates. Reports dated after the refresh date are excluded. Public narrative and precise location are omitted from Observatory exports.",
+        "total_city_reports": len(records),
+        "blank_source_rows_excluded": len(features) - len(records) - future_source_rows,
+        "future_source_rows_excluded": future_source_rows,
+        "resident_feedback_count": len(feedback),
         "latest_reported_date": max((r['reported_date'] for r in records), default=''),
         "reporter_types": [{"type": t,"reports": n} for t, n in sorted(Counter(r['reporter_type'] for r in records).items(),key=lambda x:(-x[1],x[0]))],
         "monthly": monthly, "resident_issues": issues, "records": records}
