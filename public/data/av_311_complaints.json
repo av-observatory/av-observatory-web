@@ -5,13 +5,13 @@
   "source_api": "https://data.sf.gov/resource/vw6y-z8j6.json",
   "selection": "Exact service_name match: Autonomous Vehicle Complaints. Other city request types and unclassified AV mentions are excluded.",
   "limitations": "These are public 311 requests, not verified incidents. The published subtypes describe how SF311 classified a request, not the specific behavior alleged. Operator identity is unavailable; the AV category begins in April 2025.",
-  "source_data_as_of": "2026-12-02T01:00:00.000",
-  "total_records": 1128,
+  "source_data_as_of": "2026-12-03T01:00:00.000",
+  "total_records": 1129,
   "markets": [
     {
       "market": "San Francisco",
       "state": "CA",
-      "complaints": 1128
+      "complaints": 1129
     }
   ],
   "monthly": [
@@ -139,7 +139,7 @@
       "month": "2026-12",
       "market": "San Francisco",
       "state": "CA",
-      "complaints": 3
+      "complaints": 4
     }
   ],
   "records": [
@@ -18190,6 +18190,22 @@
       "long": -122.4145401355,
       "neighborhood": "Mission",
       "source_url": "https://data.sf.gov/resource/vw6y-z8j6.json?service_request_id=202000375792"
+    },
+    {
+      "id": "SF-202000378237",
+      "source_id": "202000378237",
+      "state": "CA",
+      "market": "San Francisco",
+      "requested_datetime": "2026-12-02T10:20:33.000",
+      "requested_date": "2026-12-02",
+      "month": "2026-12",
+      "type": "incident_report",
+      "status": "Open",
+      "agency": "MTA - Autonomous Vehicles Complaints",
+      "lat": 37.7899515063,
+      "long": -122.4104332987,
+      "neighborhood": "Lower Nob Hill",
+      "source_url": "https://data.sf.gov/resource/vw6y-z8j6.json?service_request_id=202000378237"
     }
   ]
 }
