@@ -458,5 +458,36 @@
     "source_url": "https://lis.virginia.gov/bill-details/20261/SB320/text/CHAP0180",
     "repository_url": "https://lis.virginia.gov/bill-details/20261/SB320/text/CHAP0180",
     "source_feed": "manual_official"
+  },
+  {
+    "id": "ak-sb148-34",
+    "jurisdiction": "AK",
+    "number": "SB 148",
+    "title": "Autonomous vehicles",
+    "summary": "An Act regulating autonomous vehicles; and providing for an effective date. Introduced in the Senate 3/28/2025 and referred to Transportation then State Affairs. Senate Transportation heard and held the bill on 4/21/2026; no further action appears on the official record. The record carries no official summary.",
+    "takeaway": "Alaska Senate bill regulating autonomous vehicles; heard and held in Senate Transportation with no further recorded action.",
+    "source_summary": "Official Alaska Legislature bill detail page (34th Legislature).",
+    "summary_method": "Auto-collected from the official legislature record; no figures taken from news coverage",
+    "summary_quality": "reviewed_substantive",
+    "summary_reviewed_at": "2026-12-05",
+    "status": "introduced",
+    "measure_type": "bill",
+    "last_action_date": "2026-04-21",
+    "last_action": "(S) TRANSPORTATION; (S) Heard & Held",
+    "session": "34",
+    "progress_stage": "committee",
+    "stage_dates": {
+      "introduced": "2025-03-28",
+      "committee": "2025-03-28"
+    },
+    "hearings": [
+      {
+        "date": "2026-04-21",
+        "description": "Senate Transportation, heard and held",
+        "source_url": "https://www.akleg.gov/basis/Bill/Detail/34?Root=SB%20148"
+      }
+    ],
+    "source_url": "https://www.akleg.gov/basis/Bill/Detail/34?Root=SB%20148",
+    "repository_url": "https://www.akleg.gov/basis/Bill/Detail/34?Root=SB%20148"
   }
 ]
