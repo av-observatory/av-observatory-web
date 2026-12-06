@@ -14,9 +14,13 @@
   "unreadable": "official-site search returned no AV bill pages (searched 0 pages)"
  },
  "AL": {
-  "attempted": "2026-12-05",
+  "attempted": "2026-12-06",
+  "bills_found_unverified": [
+   "SB 222 (already tracked)",
+   "HB 560 (candidate; not verified)"
+  ],
   "searched": 0,
-  "unreadable": "official-site search returned no AV bill pages (searched 0 pages)"
+  "unreadable": "Official bill-text search surfaced HB 560 but alaleg.gov (redirect target of alison.legislature.state.al.us) is not reachable from this environment, so its status could not be read; not added"
  },
  "AR": {
   "attempted": "2026-12-05",
@@ -41,9 +45,9 @@
   "unreadable": "official-site search returned no AV bill pages (searched 0 pages)"
  },
  "CA": {
-  "attempted": "2026-12-05",
+  "attempted": "2026-12-06",
   "searched": 0,
-  "unreadable": "official-site search returned no AV bill pages (searched 0 pages)"
+  "unreadable": "Only a web search restricted to the official legislature domain was possible; no full-text search of the official site was run, so this is not recorded as a completed check"
  },
  "CO": {
   "attempted": "2026-12-05",
@@ -59,9 +63,9 @@
   "unreadable": "official-site search returned no AV bill pages (searched 0 pages)"
  },
  "DC": {
-  "attempted": "2026-12-05",
+  "attempted": "2026-12-06",
   "searched": 0,
-  "unreadable": "official-site search returned no AV bill pages (searched 0 pages)"
+  "unreadable": "Only a web search restricted to the official legislature domain was possible; no full-text search of the official site was run, so this is not recorded as a completed check"
  },
  "DE": {
   "attempted": "2026-12-05",
@@ -85,9 +89,9 @@
   "unreadable": "official-site search returned no AV bill pages (searched 0 pages)"
  },
  "GA": {
-  "attempted": "2026-12-05",
+  "attempted": "2026-12-06",
   "searched": 0,
-  "unreadable": "official-site search returned no AV bill pages (searched 0 pages)"
+  "unreadable": "Only a web search restricted to the official legislature domain was possible; no full-text search of the official site was run, so this is not recorded as a completed check"
  },
  "HI": {
   "attempted": "2026-12-05",
@@ -111,9 +115,9 @@
   "unreadable": "official-site search returned no AV bill pages (searched 0 pages)"
  },
  "ID": {
-  "attempted": "2026-12-05",
+  "attempted": "2026-12-06",
   "searched": 0,
-  "unreadable": "official-site search returned no AV bill pages (searched 0 pages)"
+  "unreadable": "Only a web search restricted to the official legislature domain was possible; no full-text search of the official site was run, so this is not recorded as a completed check"
  },
  "IL": {
   "attempted": "2026-12-05",
@@ -129,9 +133,9 @@
   "unreadable": "official-site search returned no AV bill pages (searched 0 pages)"
  },
  "KS": {
-  "attempted": "2026-12-05",
+  "attempted": "2026-12-06",
   "searched": 0,
-  "unreadable": "official-site search returned no AV bill pages (searched 0 pages)"
+  "unreadable": "Only a web search restricted to the official legislature domain was possible; no full-text search of the official site was run, so this is not recorded as a completed check"
  },
  "KY": {
   "attempted": "2026-12-05",
@@ -152,9 +156,9 @@
   "unreadable": "official-site search returned no AV bill pages (searched 0 pages)"
  },
  "MA": {
-  "attempted": "2026-12-05",
+  "attempted": "2026-12-06",
   "searched": 0,
-  "unreadable": "official-site search returned no AV bill pages (searched 0 pages)"
+  "unreadable": "Only a web search restricted to the official legislature domain was possible; no full-text search of the official site was run, so this is not recorded as a completed check"
  },
  "MD": {
   "attempted": "2026-12-05",
@@ -172,9 +176,9 @@
   "unreadable": "official-site search returned no AV bill pages (searched 0 pages)"
  },
  "MI": {
-  "attempted": "2026-12-05",
+  "attempted": "2026-12-06",
   "searched": 0,
-  "unreadable": "official-site search returned no AV bill pages (searched 0 pages)"
+  "unreadable": "Only a web search restricted to the official legislature domain was possible; no full-text search of the official site was run, so this is not recorded as a completed check"
  },
  "MN": {
   "attempted": "2026-12-05",
@@ -195,9 +199,9 @@
   "unreadable": "official-site search returned no AV bill pages (searched 0 pages)"
  },
  "MS": {
-  "attempted": "2026-12-05",
+  "attempted": "2026-12-06",
   "searched": 0,
-  "unreadable": "official-site search returned no AV bill pages (searched 0 pages)"
+  "unreadable": "Only a web search restricted to the official legislature domain was possible; no full-text search of the official site was run, so this is not recorded as a completed check"
  },
  "MT": {
   "attempted": "2026-12-05",
@@ -217,9 +221,9 @@
   "unreadable": "official-site search returned no AV bill pages (searched 0 pages)"
  },
  "ND": {
-  "attempted": "2026-12-05",
+  "attempted": "2026-12-06",
   "searched": 0,
-  "unreadable": "official-site search returned no AV bill pages (searched 0 pages)"
+  "unreadable": "Only a web search restricted to the official legislature domain was possible; no full-text search of the official site was run, so this is not recorded as a completed check"
  },
  "NE": {
   "attempted": "2026-12-05",
@@ -237,9 +241,9 @@
   "unreadable": "official-site search returned no AV bill pages (searched 0 pages)"
  },
  "NJ": {
-  "attempted": "2026-12-05",
+  "attempted": "2026-12-06",
   "searched": 0,
-  "unreadable": "official-site search returned no AV bill pages (searched 0 pages)"
+  "unreadable": "Only a web search restricted to the official legislature domain was possible; no full-text search of the official site was run, so this is not recorded as a completed check"
  },
  "NM": {
   "attempted": "2026-12-05",
@@ -261,9 +265,9 @@
   "unreadable": "official-site search returned no AV bill pages (searched 0 pages)"
  },
  "NY": {
-  "attempted": "2026-12-05",
+  "attempted": "2026-12-06",
   "searched": 0,
-  "unreadable": "official-site search returned no AV bill pages (searched 0 pages)"
+  "unreadable": "Only a web search restricted to the official legislature domain was possible; no full-text search of the official site was run, so this is not recorded as a completed check"
  },
  "OH": {
   "attempted": "2026-12-05",
@@ -281,9 +285,9 @@
   "unreadable": "official-site search returned no AV bill pages (searched 0 pages)"
  },
  "OR": {
-  "attempted": "2026-12-05",
+  "attempted": "2026-12-06",
   "searched": 0,
-  "unreadable": "official-site search returned no AV bill pages (searched 0 pages)"
+  "unreadable": "Only a web search restricted to the official legislature domain was possible; no full-text search of the official site was run, so this is not recorded as a completed check"
  },
  "PA": {
   "attempted": "2026-12-05",
@@ -301,9 +305,9 @@
   "unreadable": "insufficient_official_html /sso/UI/Login; insufficient_official_html /user/login (searched 4 pages)"
  },
  "SC": {
-  "attempted": "2026-12-05",
+  "attempted": "2026-12-06",
   "searched": 0,
-  "unreadable": "official-site search returned no AV bill pages (searched 0 pages)"
+  "unreadable": "Only a web search restricted to the official legislature domain was possible; no full-text search of the official site was run, so this is not recorded as a completed check"
  },
  "SD": {
   "attempted": "2026-12-05",
@@ -323,9 +327,9 @@
   "unreadable": "official-site search returned no AV bill pages (searched 0 pages)"
  },
  "TX": {
-  "attempted": "2026-12-05",
+  "attempted": "2026-12-06",
   "searched": 0,
-  "unreadable": "official-site search returned no AV bill pages (searched 0 pages)"
+  "unreadable": "Only a web search restricted to the official legislature domain was possible; no full-text search of the official site was run, so this is not recorded as a completed check"
  },
  "UT": {
   "attempted": "2026-12-05",
@@ -345,9 +349,12 @@
   "unreadable": "official-site search returned no AV bill pages (searched 0 pages)"
  },
  "VT": {
-  "attempted": "2026-12-05",
+  "attempted": "2026-12-06",
   "searched": 0,
-  "unreadable": "official-site search returned no AV bill pages (searched 0 pages)"
+  "sources_read": [
+   "https://legislature.vermont.gov/bill/status/2026/H.851"
+  ],
+  "unreadable": "Only a web search restricted to the official legislature domain was possible; no full-text search of the official site was run, so this is not recorded as a completed check"
  },
  "WA": {
   "attempted": "2026-12-05",
@@ -369,9 +376,12 @@
   "unreadable": "official-site search returned no AV bill pages (searched 0 pages)"
  },
  "WV": {
-  "attempted": "2026-12-05",
+  "attempted": "2026-12-06",
   "searched": 0,
-  "unreadable": "official-site search returned no AV bill pages (searched 0 pages)"
+  "sources_read": [
+   "https://www.wvlegislature.gov/Bill_Status/bills_history.cfm?INPUT=4053&year=2026&sessiontype=RS"
+  ],
+  "unreadable": "Only a web search restricted to the official legislature domain was possible; no full-text search of the official site was run, so this is not recorded as a completed check"
  },
  "WY": {
   "attempted": "2026-12-05",
