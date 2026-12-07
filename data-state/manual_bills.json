@@ -458,5 +458,30 @@
     "source_url": "https://lis.virginia.gov/bill-details/20261/SB320/text/CHAP0180",
     "repository_url": "https://lis.virginia.gov/bill-details/20261/SB320/text/CHAP0180",
     "source_feed": "manual_official"
+  },
+  {
+    "id": "wa-sb6243-2026r",
+    "jurisdiction": "WA",
+    "number": "SB 6243",
+    "title": "Concerning the operation of autonomous motor vehicles.",
+    "summary": "Washington SB 6243 (Sen. Boehnke) is titled \"Concerning the operation of autonomous motor vehicles.\" The official record shows it was read for the first time on January 20, 2026 and referred to the Senate Transportation Committee; no hearing or later action is listed.",
+    "takeaway": "Washington SB 6243 would address the operation of autonomous motor vehicles; it was referred to the Senate Transportation Committee on January 20, 2026 with no later action listed.",
+    "source_summary": "Official Washington Legislature bill summary page (title, sponsor, status, history).",
+    "summary_method": "Maintainer-written from the official Washington Legislature bill summary; no figures taken from news coverage",
+    "summary_quality": "reviewed_substantive",
+    "summary_reviewed_at": "2026-12-07",
+    "status": "introduced",
+    "measure_type": "bill",
+    "last_action_date": "2026-01-20",
+    "last_action": "First reading, referred to Transportation.",
+    "session": "2025-26",
+    "progress_stage": "committee",
+    "stage_dates": {
+      "introduced": "2026-01-20",
+      "committee": "2026-01-20"
+    },
+    "hearings": [],
+    "source_url": "https://app.leg.wa.gov/billsummary?BillNumber=6243&Year=2025",
+    "repository_url": "https://app.leg.wa.gov/billsummary?BillNumber=6243&Year=2025"
   }
 ]
