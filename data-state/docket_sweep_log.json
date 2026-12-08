@@ -6,12 +6,12 @@
    "SB 148 (stalled in committee)"
   ],
   "checked": "2026-10-15",
-  "searched": 8,
+  "searched": 0,
   "sources_read": [
    "https://www.akleg.gov/basis/Bill/Detail/34?Root=HB%20217",
    "https://www.akleg.gov/basis/Bill/Detail/34?Root=SB+148"
   ],
-  "unreadable": "HTTPError /PersonalProperty/ppInfo/; HTTPError /st-louis-county-departments/revenue/collector-of-; HTTPError /st-louis-county-government/county-assessor/person; TimeoutError /government/departments/collector/personal-propert; insufficient_official_html / (searched 8 pages)"
+  "unreadable": "official-site search returned no AV bill pages (searched 0 pages)"
  },
  "AL": {
   "attempted": "2026-12-08",
@@ -302,8 +302,8 @@
  },
  "SC": {
   "attempted": "2026-12-08",
-  "searched": 1,
-  "unreadable": "official-site search returned no AV bill pages (searched 1 pages)"
+  "searched": 0,
+  "unreadable": "official-site search returned no AV bill pages (searched 0 pages)"
  },
  "SD": {
   "attempted": "2026-12-08",
@@ -370,8 +370,8 @@
  },
  "WV": {
   "attempted": "2026-12-08",
-  "searched": 1,
-  "unreadable": "official-site search returned no AV bill pages (searched 1 pages)"
+  "searched": 0,
+  "unreadable": "official-site search returned no AV bill pages (searched 0 pages)"
  },
  "WY": {
   "attempted": "2026-12-08",
