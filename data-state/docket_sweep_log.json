@@ -14,9 +14,9 @@
   "unreadable": "official-site search returned no AV bill pages (searched 0 pages)"
  },
  "AL": {
-  "attempted": "2026-12-08",
+  "attempted": "2026-12-09",
   "searched": 0,
-  "unreadable": "official-site search returned no AV bill pages (searched 0 pages)"
+  "unreadable": "official-site full-text search not readable with available tools (JS-rendered or not reached)"
  },
  "AR": {
   "attempted": "2026-12-08",
@@ -41,9 +41,9 @@
   "unreadable": "official-site search returned no AV bill pages (searched 0 pages)"
  },
  "CA": {
-  "attempted": "2026-12-08",
+  "attempted": "2026-12-09",
   "searched": 0,
-  "unreadable": "official-site search returned no AV bill pages (searched 0 pages)"
+  "unreadable": "leginfo.legislature.ca.gov returned HTTP 403"
  },
  "CO": {
   "attempted": "2026-12-08",
@@ -59,9 +59,9 @@
   "unreadable": "official-site search returned no AV bill pages (searched 0 pages)"
  },
  "DC": {
-  "attempted": "2026-12-08",
+  "attempted": "2026-12-09",
   "searched": 0,
-  "unreadable": "official-site search returned no AV bill pages (searched 0 pages)"
+  "unreadable": "lims.dccouncil.gov page content did not render via fetch; B26-0684 already tracked"
  },
  "DE": {
   "attempted": "2026-12-08",
@@ -85,9 +85,9 @@
   "unreadable": "official-site search returned no AV bill pages (searched 0 pages)"
  },
  "GA": {
-  "attempted": "2026-12-08",
+  "attempted": "2026-12-09",
   "searched": 0,
-  "unreadable": "official-site search returned no AV bill pages (searched 0 pages)"
+  "unreadable": "official-site full-text search not readable with available tools (JS-rendered or not reached)"
  },
  "HI": {
   "attempted": "2026-12-08",
@@ -111,9 +111,9 @@
   "unreadable": "official-site search returned no AV bill pages (searched 0 pages)"
  },
  "ID": {
-  "attempted": "2026-12-08",
+  "attempted": "2026-12-09",
   "searched": 0,
-  "unreadable": "official-site search returned no AV bill pages (searched 0 pages)"
+  "unreadable": "official-site full-text search not readable with available tools (JS-rendered or not reached)"
  },
  "IL": {
   "attempted": "2026-12-08",
@@ -129,9 +129,9 @@
   "unreadable": "official-site search returned no AV bill pages (searched 0 pages)"
  },
  "KS": {
-  "attempted": "2026-12-08",
+  "attempted": "2026-12-09",
   "searched": 0,
-  "unreadable": "official-site search returned no AV bill pages (searched 0 pages)"
+  "unreadable": "official-site full-text search not readable with available tools (JS-rendered or not reached)"
  },
  "KY": {
   "attempted": "2026-12-08",
@@ -152,9 +152,22 @@
   "unreadable": "official-site search returned no AV bill pages (searched 0 pages)"
  },
  "MA": {
-  "attempted": "2026-12-08",
+  "attempted": "2026-12-09",
+  "bills_found": [
+   "H.3669",
+   "S.2393",
+   "H.1280",
+   "H.3649",
+   "H.3634",
+   "S.2379"
+  ],
+  "checked": "2026-12-09",
   "searched": 0,
-  "unreadable": "official-site search returned no AV bill pages (searched 0 pages)"
+  "sources_read": [
+   "https://malegislature.gov/Bills/Search?SearchTerms=autonomous+vehicle",
+   "https://malegislature.gov/Bills/194/H3669"
+  ],
+  "unreadable": null
  },
  "MD": {
   "attempted": "2026-12-08",
@@ -172,9 +185,9 @@
   "unreadable": "official-site search returned no AV bill pages (searched 0 pages)"
  },
  "MI": {
-  "attempted": "2026-12-08",
+  "attempted": "2026-12-09",
   "searched": 0,
-  "unreadable": "official-site search returned no AV bill pages (searched 0 pages)"
+  "unreadable": "legislature.mi.gov search returned HTTP 400"
  },
  "MN": {
   "attempted": "2026-12-08",
@@ -195,9 +208,9 @@
   "unreadable": "official-site search returned no AV bill pages (searched 0 pages)"
  },
  "MS": {
-  "attempted": "2026-12-08",
+  "attempted": "2026-12-09",
   "searched": 0,
-  "unreadable": "official-site search returned no AV bill pages (searched 0 pages)"
+  "unreadable": "official-site full-text search not readable with available tools (JS-rendered or not reached)"
  },
  "MT": {
   "attempted": "2026-12-08",
@@ -217,9 +230,9 @@
   "unreadable": "official-site search returned no AV bill pages (searched 0 pages)"
  },
  "ND": {
-  "attempted": "2026-12-08",
+  "attempted": "2026-12-09",
   "searched": 0,
-  "unreadable": "official-site search returned no AV bill pages (searched 0 pages)"
+  "unreadable": "official-site full-text search not readable with available tools (JS-rendered or not reached)"
  },
  "NE": {
   "attempted": "2026-12-08",
@@ -237,9 +250,9 @@
   "unreadable": "official-site search returned no AV bill pages (searched 0 pages)"
  },
  "NJ": {
-  "attempted": "2026-12-08",
+  "attempted": "2026-12-09",
   "searched": 0,
-  "unreadable": "official-site search returned no AV bill pages (searched 0 pages)"
+  "unreadable": "njleg search is JS-rendered; results did not load"
  },
  "NM": {
   "attempted": "2026-12-08",
@@ -261,9 +274,9 @@
   "unreadable": "official-site search returned no AV bill pages (searched 0 pages)"
  },
  "NY": {
-  "attempted": "2026-12-08",
+  "attempted": "2026-12-09",
   "searched": 0,
-  "unreadable": "official-site search returned no AV bill pages (searched 0 pages)"
+  "unreadable": "nysenate.gov search is JS-rendered; results did not load"
  },
  "OH": {
   "attempted": "2026-12-08",
@@ -281,9 +294,9 @@
   "unreadable": "official-site search returned no AV bill pages (searched 0 pages)"
  },
  "OR": {
-  "attempted": "2026-12-08",
+  "attempted": "2026-12-09",
   "searched": 0,
-  "unreadable": "official-site search returned no AV bill pages (searched 0 pages)"
+  "unreadable": "olis.oregonlegislature.gov timed out"
  },
  "PA": {
   "attempted": "2026-12-08",
@@ -301,9 +314,9 @@
   "unreadable": "official-site search returned no AV bill pages (searched 0 pages)"
  },
  "SC": {
-  "attempted": "2026-12-08",
+  "attempted": "2026-12-09",
   "searched": 0,
-  "unreadable": "official-site search returned no AV bill pages (searched 0 pages)"
+  "unreadable": "scstatehouse.gov search reported it could not be completed"
  },
  "SD": {
   "attempted": "2026-12-08",
@@ -323,9 +336,9 @@
   "unreadable": "official-site search returned no AV bill pages (searched 0 pages)"
  },
  "TX": {
-  "attempted": "2026-12-08",
+  "attempted": "2026-12-09",
   "searched": 0,
-  "unreadable": "official-site search returned no AV bill pages (searched 0 pages)"
+  "unreadable": "capitol.texas.gov is not reachable from this session (network allowlist); only search snippets seen, no official bill pages read"
  },
  "UT": {
   "attempted": "2026-12-08",
@@ -345,9 +358,9 @@
   "unreadable": "official-site search returned no AV bill pages (searched 0 pages)"
  },
  "VT": {
-  "attempted": "2026-12-08",
+  "attempted": "2026-12-09",
   "searched": 0,
-  "unreadable": "official-site search returned no AV bill pages (searched 0 pages)"
+  "unreadable": "official search page returned no results via fetch (JS-rendered); only H.851 status page read, not an AV bill (EV pilot/transit)"
  },
  "WA": {
   "attempted": "2026-12-08",
@@ -369,9 +382,9 @@
   "unreadable": "official-site search returned no AV bill pages (searched 0 pages)"
  },
  "WV": {
-  "attempted": "2026-12-08",
+  "attempted": "2026-12-09",
   "searched": 0,
-  "unreadable": "official-site search returned no AV bill pages (searched 0 pages)"
+  "unreadable": "wvlegislature.gov keyword search returned 404; no full-text sweep possible"
  },
  "WY": {
   "attempted": "2026-12-08",
