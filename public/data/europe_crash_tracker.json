@@ -626,8 +626,17 @@
     }
   ],
   "country_scope_note": "Coverage registry includes sovereign states conventionally treated as wholly or partly European, plus Kosovo. Inclusion in the registry is geographic/editorial and does not imply EU membership or a position on political status.",
-  "media_watch_checked_at": "2026-12-08",
+  "media_watch_checked_at": "2026-12-09",
   "media_watch": [
+    {
+      "title": "Mate Rimac responds after Verne robotaxi involved in Zagreb crash",
+      "publisher": "Croatia Week",
+      "published": "2026-12-09",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBIbWRpdi1HdmEwa1lKTVNBTWVWUml0Zk1OZHR5bGJUVHdLWVJfX1RYdlM4cEhoME9lTUU2dEh5M2MxNHFGTHRvUHJmOEtYVkNTZHdMTng3RENiemkxR1F2UGJLeF9JMEdGSHpZZzE4akItTHNmYlE?oc=5",
+      "query_language": "en-GB",
+      "first_seen": "2026-12-09",
+      "status": "unverified media headline; not counted as a crash"
+    },
     {
       "title": "Police cruiser slams into Waymo after crash in Miami. A passenger was taken to the hospital after a crash involving a Waymo autonomous vehicle, a police cruiser and another car in Miami. Waymo says its vehicle was stopped at a traffic light when the collision",
       "publisher": "Facebook",
