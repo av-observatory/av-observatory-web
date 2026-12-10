@@ -458,5 +458,83 @@
     "source_url": "https://lis.virginia.gov/bill-details/20261/SB320/text/CHAP0180",
     "repository_url": "https://lis.virginia.gov/bill-details/20261/SB320/text/CHAP0180",
     "source_feed": "manual_official"
+  },
+  {
+    "id": "wa-sb6243-2026",
+    "jurisdiction": "WA",
+    "number": "SB 6243",
+    "title": "Concerning the operation of autonomous motor vehicles.",
+    "summary": "Washington SB 6243 (Sen. Boehnke) concerns the operation of autonomous motor vehicles. Per the official record it was read the first time on January 20, 2026 and referred to the Senate Transportation Committee; no hearing or further action is listed.",
+    "takeaway": "Washington SB 6243 on autonomous vehicle operation was referred to Senate Transportation on January 20, 2026 with no further action listed.",
+    "source_summary": "Official Washington State Legislature bill summary page (title, sponsors and action history only).",
+    "summary_method": "Auto-collected from the official legislature record; no figures taken from news coverage",
+    "summary_quality": "auto_collected",
+    "status": "introduced",
+    "measure_type": "bill",
+    "last_action_date": "2026-01-20",
+    "last_action": "First reading, referred to Transportation.",
+    "session": "2025-26",
+    "progress_stage": "committee",
+    "stage_dates": {
+      "introduced": "2026-01-20",
+      "committee": "2026-01-20"
+    },
+    "hearings": [],
+    "source_url": "https://app.leg.wa.gov/billsummary?BillNumber=6243&Year=2026",
+    "repository_url": "https://app.leg.wa.gov/billsummary?BillNumber=6243&Year=2026"
+  },
+  {
+    "id": "wa-hb1984-2025",
+    "jurisdiction": "WA",
+    "number": "HB 1984",
+    "title": "Concerning vehicle and operator requirements for autonomous vehicles.",
+    "summary": "Washington HB 1984 concerns vehicle and operator requirements for autonomous vehicles. Per the official record it was read the first time on February 17, 2025, referred to House Transportation, heard on February 24, 2025, and retained in present status on January 12, 2026.",
+    "takeaway": "Washington HB 1984 on autonomous vehicle and operator requirements had a House Transportation hearing in February 2025 and was retained in present status in January 2026.",
+    "source_summary": "Official Washington State Legislature bill summary page (title, sponsors and action history only).",
+    "summary_method": "Auto-collected from the official legislature record; no figures taken from news coverage",
+    "summary_quality": "auto_collected",
+    "status": "introduced",
+    "measure_type": "bill",
+    "last_action_date": "2026-01-12",
+    "last_action": "Reintroduced and retained in present status by resolution.",
+    "session": "2025-26",
+    "progress_stage": "committee",
+    "stage_dates": {
+      "introduced": "2025-02-17",
+      "committee": "2025-02-17"
+    },
+    "hearings": [
+      {
+        "date": "2025-02-24",
+        "description": "Public hearing, House Transportation Committee",
+        "source_url": "https://app.leg.wa.gov/billsummary?BillNumber=1984&Year=2025"
+      }
+    ],
+    "source_url": "https://app.leg.wa.gov/billsummary?BillNumber=1984&Year=2025",
+    "repository_url": "https://app.leg.wa.gov/billsummary?BillNumber=1984&Year=2025"
+  },
+  {
+    "id": "wa-sb5042-2025",
+    "jurisdiction": "WA",
+    "number": "SB 5042",
+    "title": "Concerning vehicle and operator requirements for autonomous vehicles.",
+    "summary": "Washington SB 5042 (Sen. Lovick and others) concerns vehicle and operator requirements for autonomous vehicles. Per the official record it was read the first time on January 13, 2025, referred to Senate Transportation, and retained in present status on January 12, 2026; no committee action is listed.",
+    "takeaway": "Washington SB 5042 on autonomous vehicle and operator requirements was referred to Senate Transportation in January 2025 and retained in present status in January 2026.",
+    "source_summary": "Official Washington State Legislature bill summary page (title, sponsors and action history only).",
+    "summary_method": "Auto-collected from the official legislature record; no figures taken from news coverage",
+    "summary_quality": "auto_collected",
+    "status": "introduced",
+    "measure_type": "bill",
+    "last_action_date": "2026-01-12",
+    "last_action": "Reintroduced and retained in present status by resolution.",
+    "session": "2025-26",
+    "progress_stage": "committee",
+    "stage_dates": {
+      "introduced": "2025-01-13",
+      "committee": "2025-01-13"
+    },
+    "hearings": [],
+    "source_url": "https://app.leg.wa.gov/billsummary?BillNumber=5042&Year=2025",
+    "repository_url": "https://app.leg.wa.gov/billsummary?BillNumber=5042&Year=2025"
   }
 ]

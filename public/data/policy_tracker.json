@@ -908,6 +908,42 @@
       "editorial_source_url": "https://www.federalregister.gov/d/2026-23238",
       "editorial_source_type": "official_federal_register_notice",
       "summary_reviewed_at": "2026-12-03"
+    },
+    {
+      "id": "auto-fr-2026-21794",
+      "level": "federal",
+      "jurisdiction": "US",
+      "title": "NHTSA proposed rule · FMVSS No. 108 lighting modernization for ADS-equipped vehicles",
+      "summary": "NHTSA proposes amending FMVSS No. 108 (lamps, reflective devices and associated equipment) to remove unnecessary requirements and add design flexibility, including limiting certain turn signal, hazard, beam-switching and telltale requirements to vehicles with manually operated driving controls and allowing optional cyan marker lamps for vehicles with automated driving systems. The proposed rule was published October 26, 2026; comments were originally due November 25, 2026.",
+      "takeaway": "NHTSA proposes amending FMVSS No. 108 (lamps, reflective devices and associated equipment) to remove unnecessary requirements and add design flexibility, including limiting certain turn signal, hazard, beam-switching and telltale requirements to vehicles with manually operated driving controls and allowing optional cyan marker lamps for vehicles with automated driving systems. The proposed rule was published October 26, 2026; comments were originally due November 25, 2026.",
+      "instrument": "agency notice",
+      "status": "under_review",
+      "date": "2026-10-26",
+      "source_url": "https://www.federalregister.gov/documents/2026/10/26/2026-21794/federal-motor-vehicle-safety-standards-modernization-of-fmvss-no-108-to-accommodate-ads-equipped",
+      "verified_at": "2026-12-10",
+      "review_status": "auto_collected",
+      "source_tier": "auto",
+      "summary_method": "Auto-collected from the Federal Register API record (abstract and comment dates).",
+      "summary_quality": "auto_collected",
+      "comment_deadline": "2026-11-25"
+    },
+    {
+      "id": "auto-fr-2026-23239",
+      "level": "federal",
+      "jurisdiction": "US",
+      "title": "NHTSA comment-period extension · FMVSS No. 108 proposal for ADS-equipped vehicles",
+      "summary": "NHTSA extended by 15 days, to December 10, 2026, the comment period on its October 26, 2026 proposal to modernize FMVSS No. 108 for ADS-equipped vehicles, following requests from the Alliance for Automotive Innovation, SAE International and Gatik AI Inc.",
+      "takeaway": "NHTSA extended by 15 days, to December 10, 2026, the comment period on its October 26, 2026 proposal to modernize FMVSS No. 108 for ADS-equipped vehicles, following requests from the Alliance for Automotive Innovation, SAE International and Gatik AI Inc.",
+      "instrument": "agency notice",
+      "status": "under_review",
+      "date": "2026-11-16",
+      "source_url": "https://www.federalregister.gov/documents/2026/11/16/2026-23239/federal-motor-vehicle-safety-standards-modernization-of-fmvss-no-108-to-accommodate-ads-equipped",
+      "verified_at": "2026-12-10",
+      "review_status": "auto_collected",
+      "source_tier": "auto",
+      "summary_method": "Auto-collected from the Federal Register API record (abstract and comment dates).",
+      "summary_quality": "auto_collected",
+      "comment_deadline": "2026-12-10"
     }
   ],
   "states": [
