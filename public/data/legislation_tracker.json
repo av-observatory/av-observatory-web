@@ -173,6 +173,40 @@
   ],
   "state_bills": [
     {
+      "id": "ak-hb217-34",
+      "jurisdiction": "AK",
+      "number": "HB 217",
+      "title": "Commercial motor vehicle licensing examinations; autonomous vehicles",
+      "summary": "An Act relating to commercial motor vehicle licensing examinations and regulating autonomous vehicles. Passed the House 39-1 on 4/30/2026; Senate Transportation and State Affairs reported the bill and it was referred to Senate Rules on 5/17/2026. No Senate floor vote or enactment appears on the official record. The record carries no official summary.",
+      "takeaway": "Alaska bill regulating autonomous vehicles that passed the House and sits in Senate Rules with no further recorded action.",
+      "source_summary": "Official Alaska Legislature bill detail page (34th Legislature).",
+      "summary_method": "Auto-collected from the official legislature record; no figures taken from news coverage",
+      "summary_quality": "reviewed_substantive",
+      "summary_reviewed_at": "2026-10-15",
+      "status": "engrossed",
+      "measure_type": "bill",
+      "last_action_date": "2026-05-17",
+      "last_action": "(S) STA RPT SCS(TRA) 2DNP 1DP; (S) REFERRED TO RULES",
+      "session": "34",
+      "progress_stage": "floor",
+      "stage_dates": {
+        "introduced": "2025-05-02",
+        "committee": "2026-03-24",
+        "floor": "2026-04-30"
+      },
+      "hearings": [
+        {
+          "date": "2026-05-14",
+          "description": "Senate State Affairs, heard and held",
+          "source_url": "https://www.akleg.gov/basis/Bill/Detail/34?Root=HB%20217"
+        }
+      ],
+      "source_url": "https://www.akleg.gov/basis/Bill/Detail/34?Root=HB%20217",
+      "repository_url": "https://www.akleg.gov/basis/Bill/Detail/34?Root=HB%20217",
+      "reviewed_at": "2026-12-11",
+      "source_feed": "manual_official"
+    },
+    {
       "summary_method": "official_senate_passed_and_house_substitute_comparison",
       "editorial_source_url": "https://alison.legislature.state.al.us/files/pdf/SearchableInstruments/2026RS/MSN861H-1.pdf",
       "editorial_source_type": "official_legislative_committee_substitute",
@@ -232,7 +266,7 @@
       "hearings": [],
       "source_url": "https://apps.azleg.gov/BillStatus/BillOverview?SessionId=129&BillNumber=SB1320",
       "repository_url": "https://apps.azleg.gov/BillStatus/BillOverview?SessionId=129&BillNumber=SB1320",
-      "reviewed_at": "2026-12-10",
+      "reviewed_at": "2026-12-11",
       "source_feed": "manual_official"
     },
     {
@@ -532,7 +566,7 @@
       "summary_reviewed_at": "2026-10-17",
       "takeaway": "This bill would prohibit driving a commercial motor vehicle with an automated driving system unless a person holding a commercial driver's license is aboard, monitoring and intervening if needed; that person would have to sit in the driver's seat when hazardous materials are carried. Penalties would start at $1,000, and the prohibition would be repealed September 1, 2031. The state patrol chief would report by November 1, 2030.",
       "title": "Automated Driving System Commercial Vehicles",
-      "reviewed_at": "2026-12-10"
+      "reviewed_at": "2026-12-11"
     },
     {
       "id": "dc-b26-0684-26",
@@ -564,7 +598,7 @@
       ],
       "source_url": "https://lims.dccouncil.gov/Legislation/B26-0684",
       "repository_url": "https://lims.dccouncil.gov/Legislation/B26-0684",
-      "reviewed_at": "2026-12-10",
+      "reviewed_at": "2026-12-11",
       "source_feed": "manual_official"
     },
     {
@@ -750,7 +784,7 @@
       ],
       "source_url": "https://www.legis.iowa.gov/legislation/BillBook?ba=HF2673&ga=91",
       "repository_url": "https://www.legis.iowa.gov/legislation/BillBook?ba=HF2673&ga=91",
-      "reviewed_at": "2026-12-10",
+      "reviewed_at": "2026-12-11",
       "source_feed": "manual_official"
     },
     {
@@ -1014,7 +1048,7 @@
       "hearings": [],
       "source_url": "https://www.ilga.gov/Legislation/BillStatus?DocNum=3044&DocTypeID=HB&GAID=18&LegId=161321&SessionID=114",
       "repository_url": "https://www.ilga.gov/Legislation/BillStatus?DocNum=3044&DocTypeID=HB&GAID=18&LegId=161321&SessionID=114",
-      "reviewed_at": "2026-12-10",
+      "reviewed_at": "2026-12-11",
       "source_feed": "manual_official",
       "progress_checked": "2026-10-17",
       "progress_source": "official_site"
@@ -1426,7 +1460,7 @@
       "hearings": [],
       "source_url": "https://www.legis.la.gov/legis/BillInfo.aspx?s=26RS&b=SB133&sbi=y",
       "repository_url": "https://www.legis.la.gov/legis/BillInfo.aspx?s=26RS&b=SB133&sbi=y",
-      "reviewed_at": "2026-12-10",
+      "reviewed_at": "2026-12-11",
       "source_feed": "manual_official"
     },
     {
@@ -2179,6 +2213,37 @@
       "openstates_updated_at": "2026-10-27T07:12:17.309976+00:00"
     },
     {
+      "id": "ms-sb2269-2026r",
+      "jurisdiction": "MS",
+      "number": "SB 2269",
+      "title": "MS Fully Autonomous Vehicle Enabling Act; extend repealer on law enforcement interaction plan submission to DPS.",
+      "summary": "Mississippi SB 2269 extends the scheduled repeal of the requirement for fully autonomous vehicle operators to submit a law enforcement interaction plan to the Department of Public Safety from July 1, 2026, to July 1, 2029. The governor signed the bill on March 13, 2026, and it took effect July 1, 2026.",
+      "takeaway": "Extends Mississippi’s AV law enforcement interaction plan requirement through June 30, 2029.",
+      "source_summary": "Signed Mississippi SB 2269 and the official 2026 session summary.",
+      "summary_method": "Maintainer-reviewed against the signed bill and the official session summary.",
+      "summary_quality": "reviewed_substantive",
+      "summary_reviewed_at": "2026-12-03",
+      "status": "enacted",
+      "measure_type": "bill",
+      "last_action_date": "2026-03-13",
+      "last_action": "Approved by Governor.",
+      "session": "2026",
+      "progress_stage": "law",
+      "stage_dates": {
+        "introduced": "2026-01-14",
+        "committee": "2026-01-14",
+        "floor": "2026-02-09",
+        "passed_legislature": "2026-03-05",
+        "executive": "2026-03-09",
+        "law": "2026-03-13"
+      },
+      "hearings": [],
+      "source_url": "https://billstatus.ls.state.ms.us/documents/2026/pdf/SB/2200-2299/SB2269SG.pdf",
+      "repository_url": "https://billstatus.ls.state.ms.us/2026/pdf/history/SB/SB2269.xml",
+      "reviewed_at": "2026-12-11",
+      "source_feed": "manual_official"
+    },
+    {
       "id": "mt-lc-1344-2025",
       "jurisdiction": "MT",
       "number": "LC 1344",
@@ -2369,7 +2434,7 @@
       "source_url": "https://www.njleg.state.nj.us/bill-search/2026/A1639",
       "repository_url": "https://www.njleg.state.nj.us/bill-search/2026/A1639",
       "source_feed": "manual_official",
-      "reviewed_at": "2026-12-10"
+      "reviewed_at": "2026-12-11"
     },
     {
       "summary_method": "official_latest_bill_text_analysis",
@@ -2540,7 +2605,7 @@
       "source_url": "https://www.njleg.state.nj.us/bill-search/2026/S2324",
       "repository_url": "https://www.njleg.state.nj.us/bill-search/2026/S2324",
       "source_feed": "manual_official",
-      "reviewed_at": "2026-12-10"
+      "reviewed_at": "2026-12-11"
     },
     {
       "id": "nv-ab-523-83",
@@ -2569,7 +2634,7 @@
       "source_url": "https://www.leg.state.nv.us/division/Legal/LawLibrary/Statutes/83rd2025/Stats202501.html",
       "repository_url": "https://www.leg.state.nv.us/division/Legal/LawLibrary/Statutes/83rd2025/Stats202501.html",
       "source_feed": "manual_official",
-      "reviewed_at": "2026-12-10"
+      "reviewed_at": "2026-12-11"
     },
     {
       "summary_method": "official_enacted_bill_part_e_checked",
@@ -2636,7 +2701,7 @@
       "source_url": "https://www.nysenate.gov/legislation/bills/2025/A10087/amendment/A",
       "repository_url": "https://www.nysenate.gov/legislation/bills/2025/A10087/amendment/A",
       "source_feed": "manual_official",
-      "reviewed_at": "2026-12-10"
+      "reviewed_at": "2026-12-11"
     },
     {
       "summary_method": "official_full_bill_text_review",
@@ -3094,7 +3159,7 @@
       "source_url": "https://www.nysenate.gov/legislation/bills/2025/S9038/amendment/A",
       "repository_url": "https://www.nysenate.gov/legislation/bills/2025/S9038/amendment/A",
       "source_feed": "manual_official",
-      "reviewed_at": "2026-12-10"
+      "reviewed_at": "2026-12-11"
     },
     {
       "summary_method": "Reviewed official bill text and legislative status.",
@@ -3414,7 +3479,7 @@
       "source_url": "https://lis.blob.core.windows.net/files/1216677.PDF",
       "repository_url": "https://lis.blob.core.windows.net/files/1216677.PDF",
       "source_feed": "manual_official",
-      "reviewed_at": "2026-12-10"
+      "reviewed_at": "2026-12-11"
     },
     {
       "id": "va-sb320-2026r",
@@ -3443,7 +3508,7 @@
       "source_url": "https://lis.virginia.gov/bill-details/20261/SB320/text/CHAP0180",
       "repository_url": "https://lis.virginia.gov/bill-details/20261/SB320/text/CHAP0180",
       "source_feed": "manual_official",
-      "reviewed_at": "2026-12-10"
+      "reviewed_at": "2026-12-11"
     },
     {
       "id": "va-sb-670-2026",
