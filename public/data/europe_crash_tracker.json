@@ -626,8 +626,26 @@
     }
   ],
   "country_scope_note": "Coverage registry includes sovereign states conventionally treated as wholly or partly European, plus Kosovo. Inclusion in the registry is geographic/editorial and does not imply EU membership or a position on political status.",
-  "media_watch_checked_at": "2026-12-09",
+  "media_watch_checked_at": "2026-12-11",
   "media_watch": [
+    {
+      "title": "Waymo Swiss Re Study: 95.2% Fewer Injury Claims",
+      "publisher": "explainx.ai",
+      "published": "2026-12-10",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOOHhnT1FfVXllamNhaDVndFNXbjNPZzdqbXp3UVJwc2hzajlNUXVBYVlJSDRPN091OS04LWFDcWZLdllGdWFQdGN1V1FVZWpiUEl6RmZ5M29jODdZUnVJODdUNWxLendBamItdlozMFhpaVkzT2dndnNzaEg3MC1WdFZsbU01Y2xGTDZyV1hTSVBQVm51cGxrQ2IwaXZJVkJKX3VWdg?oc=5",
+      "query_language": "en-GB",
+      "first_seen": "2026-12-11",
+      "status": "unverified media headline; not counted as a crash"
+    },
+    {
+      "title": "Studie: Menschen verursachen viel mehr Unfallschäden als selbstfahrende Autos",
+      "publisher": "Watson",
+      "published": "2026-12-10",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNVVlXdlZRNUQ4SVBoN1c4VHZEYUFuVUhCcnVjWFFqTDhWeUg0S1pzUXVmbWR1RWZDVVVCNHpLYVo2MjZXeFdKZGdYdEh6MDVveEctYzhYNnVUREMwaGpCcXZ2a3kzcWduRW1ndUNTNjFaQ241ajhuYjVxVUxwdkloZmU0d0hUWUJ6TC1KUWNRZWI5OXlvMV9tZVc2RjI1S0FuSmc?oc=5",
+      "query_language": "de",
+      "first_seen": "2026-12-11",
+      "status": "unverified media headline; not counted as a crash"
+    },
     {
       "title": "Mate Rimac responds after Verne robotaxi involved in Zagreb crash",
       "publisher": "Croatia Week",
