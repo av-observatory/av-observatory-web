@@ -458,5 +458,30 @@
     "source_url": "https://lis.virginia.gov/bill-details/20261/SB320/text/CHAP0180",
     "repository_url": "https://lis.virginia.gov/bill-details/20261/SB320/text/CHAP0180",
     "source_feed": "manual_official"
+  },
+  {
+    "id": "dc-b26-0323-26",
+    "jurisdiction": "DC",
+    "number": "B26-0323",
+    "title": "Autonomous Vehicles Amendment Act of 2025",
+    "summary": "As introduced, Bill 26-323 would amend the Autonomous Vehicle Act of 2012 to establish a framework for autonomous vehicle operations, including commercial operations, within the District of Columbia. It was introduced by Councilmember McDuffie and referred to the Committee on Transportation and the Environment, with comments from the Committee on Judiciary and Public Safety and the Committee on Business and Economic Development.",
+    "takeaway": "Would amend D.C.'s Autonomous Vehicle Act of 2012 to set a framework for autonomous vehicle operations, including commercial operations.",
+    "source_summary": "Official D.C. Council LIMS bill summary and introduced bill text (as introduced).",
+    "summary_method": "Maintainer-written from the official D.C. Council LIMS record; no figures taken from news coverage",
+    "summary_quality": "reviewed_substantive",
+    "summary_reviewed_at": "2026-12-12",
+    "status": "introduced",
+    "measure_type": "bill",
+    "last_action_date": "2025-07-18",
+    "last_action": "Notice of Intent to Act on B26-0323 published in the District of Columbia Register.",
+    "session": "26",
+    "progress_stage": "committee",
+    "stage_dates": {
+      "introduced": "2025-07-11",
+      "committee": "2025-07-14"
+    },
+    "hearings": [],
+    "source_url": "https://lims.dccouncil.gov/Legislation/B26-0323",
+    "repository_url": "https://lims.dccouncil.gov/Legislation/B26-0323"
   }
 ]
