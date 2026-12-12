@@ -1,11 +1,11 @@
 {
- "generated": "2026-12-11",
+ "generated": "2026-12-12",
  "jurisdictions": {
   "AK": {
-   "primary_bills": 0
+   "primary_bills": 2
   },
   "AL": {
-   "primary_bills": 1
+   "primary_bills": 2
   },
   "AR": {
    "primary_bills": 0
@@ -29,22 +29,22 @@
    "primary_bills": 2
   },
   "FL": {
-   "primary_bills": 2
+   "primary_bills": 3
   },
   "GA": {
-   "primary_bills": 0
+   "primary_bills": 1
   },
   "HI": {
    "primary_bills": 1
   },
   "IA": {
-   "primary_bills": 3
+   "primary_bills": 4
   },
   "ID": {
    "primary_bills": 0
   },
   "IL": {
-   "primary_bills": 11
+   "primary_bills": 14
   },
   "IN": {
    "primary_bills": 0
@@ -59,10 +59,10 @@
    "primary_bills": 0
   },
   "MA": {
-   "primary_bills": 10
+   "primary_bills": 16
   },
   "MD": {
-   "primary_bills": 2
+   "primary_bills": 6
   },
   "ME": {
    "primary_bills": 0
@@ -74,37 +74,37 @@
    "primary_bills": 10
   },
   "MO": {
-   "primary_bills": 1
+   "primary_bills": 7
   },
   "MS": {
-   "primary_bills": 0
+   "primary_bills": 2
   },
   "MT": {
-   "primary_bills": 4
+   "primary_bills": 8
   },
   "NC": {
    "primary_bills": 0
   },
   "ND": {
-   "primary_bills": 0
+   "primary_bills": 2
   },
   "NE": {
-   "primary_bills": 0
+   "primary_bills": 1
   },
   "NH": {
    "primary_bills": 0
   },
   "NJ": {
-   "primary_bills": 5
+   "primary_bills": 8
   },
   "NM": {
-   "primary_bills": 0
+   "primary_bills": 1
   },
   "NV": {
-   "primary_bills": 0
+   "primary_bills": 1
   },
   "NY": {
-   "primary_bills": 13
+   "primary_bills": 29
   },
   "OH": {
    "primary_bills": 1
@@ -128,10 +128,10 @@
    "primary_bills": 0
   },
   "TN": {
-   "primary_bills": 0
+   "primary_bills": 4
   },
   "TX": {
-   "primary_bills": 0
+   "primary_bills": 1
   },
   "UT": {
    "primary_bills": 2
@@ -156,14 +156,11 @@
   }
  },
  "manual_added": [
-  "ms-sb2269-2026r",
   "dc-b26-0684-26",
   "il-hb3044-104",
   "la-sb133-2026rs",
-  "tn-sb2253-114",
   "az-sb1320-57-1r",
   "ia-hf2673-91",
-  "ak-hb217-34",
   "nv-ab-523-83",
   "ny-a-10087-2025-2026",
   "ny-s-9038-2025-2026",
@@ -174,8 +171,11 @@
   "co-hb26-1286-2026-regular-session"
  ],
  "manual_retired": [
+  "ms-sb2269-2026r",
+  "tn-sb2253-114",
+  "ak-hb217-34",
   "oh-hb-1034-136",
   "co-hb25-1122-2025-regular-session"
  ],
- "progress_applied": 27
+ "progress_applied": 55
 }
