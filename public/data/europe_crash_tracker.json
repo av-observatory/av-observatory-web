@@ -626,8 +626,17 @@
     }
   ],
   "country_scope_note": "Coverage registry includes sovereign states conventionally treated as wholly or partly European, plus Kosovo. Inclusion in the registry is geographic/editorial and does not imply EU membership or a position on political status.",
-  "media_watch_checked_at": "2026-12-13",
+  "media_watch_checked_at": "2026-12-15",
   "media_watch": [
+    {
+      "title": "À seulement trois jours de sa première à Miami, ils entrent en collision avec un robotaxi de Tesla et la police précise qui a provoqué l'accident",
+      "publisher": "CiberCuba",
+      "published": "2026-12-13",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPcVlNLW1xVmdPdmJDVHYtYVpqeVk0YWpjOWZheFItNmc3TUp6LXg4OXJBb05TcWtwN3NVUjdzQmNhWDNtX2ZQUVR4eURCMVFxeXotY3BNcXMxZ016aVZQaHlFcWZkWDViZ3p2X1ZnenBJWVR2NXZhTFd2U2djU1JKSG1memdtTnQ5b3JibmtBa2pRaDZ6cmxMUUt4M0cwdENWR1h6cXlKc0JLaDEyU2FxRFRESFQtYnBHbVNBN19Xd0duZw?oc=5",
+      "query_language": "fr",
+      "first_seen": "2026-12-15",
+      "status": "unverified media headline; not counted as a crash"
+    },
     {
       "title": "Waymo Swiss Re Study: 95.2% Fewer Injury Claims",
       "publisher": "explainx.ai",
