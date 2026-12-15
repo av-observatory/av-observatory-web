@@ -16,7 +16,7 @@
  "AL": {
   "attempted": "2026-12-15",
   "searched": 0,
-  "unreadable": "official-site search returned no AV bill pages (searched 0 pages)"
+  "unreadable": "legislature.alabama.gov did not resolve; alison.legislature.state.al.us redirects to alaleg.gov which the network blocks (403). Not searched."
  },
  "AR": {
   "attempted": "2026-12-15",
@@ -43,7 +43,7 @@
  "CA": {
   "attempted": "2026-12-15",
   "searched": 0,
-  "unreadable": "official-site search returned no AV bill pages (searched 0 pages)"
+  "unreadable": "leginfo.legislature.ca.gov returned HTTP 403. Not searched."
  },
  "CO": {
   "attempted": "2026-12-15",
@@ -61,7 +61,7 @@
  "DC": {
   "attempted": "2026-12-15",
   "searched": 0,
-  "unreadable": "official-site search returned no AV bill pages (searched 0 pages)"
+  "unreadable": "lims.dccouncil.gov is a JavaScript app shell with no bill data in fetch; search not possible. B26-0684 already tracked."
  },
  "DE": {
   "attempted": "2026-12-15",
@@ -87,7 +87,7 @@
  "GA": {
   "attempted": "2026-12-15",
   "searched": 0,
-  "unreadable": "official-site search returned no AV bill pages (searched 0 pages)"
+  "unreadable": "legis.ga.gov blocked (403); www.legis.ga.gov search is JavaScript-rendered. Only the 2026 enacted-statutes summary PDF read (no AV match). Unverified lead: HR 1371 study committee (resolution)."
  },
  "HI": {
   "attempted": "2026-12-15",
@@ -112,8 +112,14 @@
  },
  "ID": {
   "attempted": "2026-12-15",
-  "searched": 0,
-  "unreadable": "official-site search returned no AV bill pages (searched 0 pages)"
+  "bills_found": [],
+  "checked": "2026-12-15",
+  "searched": 2,
+  "sources_read": [
+   "https://legislature.idaho.gov/sessioninfo/2026/legislation/",
+   "https://legislature.idaho.gov/sessioninfo/2025/legislation/"
+  ],
+  "unreadable": "Title/subject-level check of full 2025 and 2026 bill lists only; full-text search not run."
  },
  "IL": {
   "attempted": "2026-12-15",
@@ -131,7 +137,7 @@
  "KS": {
   "attempted": "2026-12-15",
   "searched": 0,
-  "unreadable": "official-site search returned no AV bill pages (searched 0 pages)"
+  "unreadable": "kslegislature.gov measures list is JavaScript-rendered (\"Loading...\"); search endpoint 404."
  },
  "KY": {
   "attempted": "2026-12-15",
@@ -153,8 +159,22 @@
  },
  "MA": {
   "attempted": "2026-12-15",
-  "searched": 0,
-  "unreadable": "official-site search returned no AV bill pages (searched 0 pages)"
+  "bills_found": [
+   "H.1280",
+   "H.3634",
+   "H.3649",
+   "H.3669",
+   "S.2379",
+   "S.2393",
+   "S.3245 (study order)"
+  ],
+  "checked": "2026-12-15",
+  "searched": 2,
+  "sources_read": [
+   "https://malegislature.gov/Bills/Search?SearchTerms=autonomous+vehicle&Page=1",
+   "https://malegislature.gov/Bills/194/S3245"
+  ],
+  "unreadable": "Official keyword search read; economic-development bills mentioning \"autonomous systems\" not opened."
  },
  "MD": {
   "attempted": "2026-12-15",
@@ -174,7 +194,7 @@
  "MI": {
   "attempted": "2026-12-15",
   "searched": 0,
-  "unreadable": "official-site search returned no AV bill pages (searched 0 pages)"
+  "unreadable": "legislature.mi.gov search returned HTTP 400."
  },
  "MN": {
   "attempted": "2026-12-15",
@@ -196,8 +216,17 @@
  },
  "MS": {
   "attempted": "2026-12-15",
-  "searched": 0,
-  "unreadable": "official-site search returned no AV bill pages (searched 0 pages)"
+  "bills_found": [
+   "SB 2269",
+   "HB 1770 (died in committee)"
+  ],
+  "checked": "2026-12-15",
+  "searched": 2,
+  "sources_read": [
+   "https://billstatus.ls.state.ms.us/2026/pdf/history/HB/HB1770.xml",
+   "https://billstatus.ls.state.ms.us/documents/2026/html/SB/2200-2299/SB2269PS.htm"
+  ],
+  "unreadable": "No full-text search; bill-status records read."
  },
  "MT": {
   "attempted": "2026-12-15",
@@ -219,7 +248,7 @@
  "ND": {
   "attempted": "2026-12-15",
   "searched": 0,
-  "unreadable": "official-site search returned no AV bill pages (searched 0 pages)"
+  "unreadable": "ndlegis.gov host not resolvable from the session network (ENOTFOUND). No 2026 session (odd-year legislature)."
  },
  "NE": {
   "attempted": "2026-12-15",
@@ -239,7 +268,7 @@
  "NJ": {
   "attempted": "2026-12-15",
   "searched": 0,
-  "unreadable": "official-site search returned no AV bill pages (searched 0 pages)"
+  "unreadable": "njleg.state.nj.us host not resolvable from the session network (ENOTFOUND). Unverified candidates not in tracker: A2135, S4786, A5948, A2667, S4830."
  },
  "NM": {
   "attempted": "2026-12-15",
@@ -263,7 +292,7 @@
  "NY": {
   "attempted": "2026-12-15",
   "searched": 0,
-  "unreadable": "official-site search returned no AV bill pages (searched 0 pages)"
+  "unreadable": "nysenate.gov search form returned empty; only S9008 page read. Full-text search not run."
  },
  "OH": {
   "attempted": "2026-12-15",
@@ -303,7 +332,7 @@
  "SC": {
   "attempted": "2026-12-15",
   "searched": 0,
-  "unreadable": "official-site search returned no AV bill pages (searched 0 pages)"
+  "unreadable": "scstatehouse.gov has only a bill-number lookup, no keyword/full-text search; guessed endpoints 404."
  },
  "SD": {
   "attempted": "2026-12-15",
@@ -325,7 +354,7 @@
  "TX": {
   "attempted": "2026-12-15",
   "searched": 0,
-  "unreadable": "official-site search returned no AV bill pages (searched 0 pages)"
+  "unreadable": "capitol.texas.gov host not resolvable from the session network (ENOTFOUND). Unverified: 89R SB 2425, HB 4402; 90R prefiles not checked."
  },
  "UT": {
   "attempted": "2026-12-15",
@@ -347,7 +376,7 @@
  "VT": {
   "attempted": "2026-12-15",
   "searched": 0,
-  "unreadable": "official-site search returned no AV bill pages (searched 0 pages)"
+  "unreadable": "legislature.vermont.gov search results are JavaScript-loaded; /bill/all/2026 404."
  },
  "WA": {
   "attempted": "2026-12-15",
@@ -371,7 +400,7 @@
  "WV": {
   "attempted": "2026-12-15",
   "searched": 0,
-  "unreadable": "official-site search returned no AV bill pages (searched 0 pages)"
+  "unreadable": "wvlegislature.gov bill-status search returned an error page; menu URL 404."
  },
  "WY": {
   "attempted": "2026-12-15",
