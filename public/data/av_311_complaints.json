@@ -5,13 +5,13 @@
   "source_api": "https://data.sf.gov/resource/vw6y-z8j6.json",
   "selection": "Exact service_name match: Autonomous Vehicle Complaints. Other city request types and unclassified AV mentions are excluded.",
   "limitations": "These are public 311 requests, not verified incidents. The published subtypes describe how SF311 classified a request, not the specific behavior alleged. Operator identity is unavailable; the AV category begins in April 2025.",
-  "source_data_as_of": "2026-12-13T01:00:00.000",
-  "total_records": 1168,
+  "source_data_as_of": "2026-12-14T01:00:00.000",
+  "total_records": 1170,
   "markets": [
     {
       "market": "San Francisco",
       "state": "CA",
-      "complaints": 1168
+      "complaints": 1170
     }
   ],
   "monthly": [
@@ -139,7 +139,7 @@
       "month": "2026-12",
       "market": "San Francisco",
       "state": "CA",
-      "complaints": 43
+      "complaints": 45
     }
   ],
   "records": [
@@ -18830,6 +18830,38 @@
       "long": -122.4260703754,
       "neighborhood": "Hayes Valley",
       "source_url": "https://data.sf.gov/resource/vw6y-z8j6.json?service_request_id=202000414651"
+    },
+    {
+      "id": "SF-202000417286",
+      "source_id": "202000417286",
+      "state": "CA",
+      "market": "San Francisco",
+      "requested_datetime": "2026-12-13T16:54:40.000",
+      "requested_date": "2026-12-13",
+      "month": "2026-12",
+      "type": "other",
+      "status": "Open",
+      "agency": "MTA - Autonomous Vehicles Complaints",
+      "lat": null,
+      "long": null,
+      "neighborhood": "",
+      "source_url": "https://data.sf.gov/resource/vw6y-z8j6.json?service_request_id=202000417286"
+    },
+    {
+      "id": "SF-202000417785",
+      "source_id": "202000417785",
+      "state": "CA",
+      "market": "San Francisco",
+      "requested_datetime": "2026-12-13T21:43:00.000",
+      "requested_date": "2026-12-13",
+      "month": "2026-12",
+      "type": "incident_report",
+      "status": "Open",
+      "agency": "MTA - Autonomous Vehicles Complaints",
+      "lat": 37.7084839923,
+      "long": -122.414145308,
+      "neighborhood": "Visitacion Valley",
+      "source_url": "https://data.sf.gov/resource/vw6y-z8j6.json?service_request_id=202000417785"
     }
   ]
 }
