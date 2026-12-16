@@ -10,6 +10,7 @@
     "FL",
     "GA",
     "IN",
+    "LA",
     "MA",
     "MI",
     "MN",
@@ -73,7 +74,7 @@
     }
   ],
   "manufacturer_count": 74,
-  "total_permit_entries": 204,
+  "total_permit_entries": 206,
   "manufacturers": [
     {
       "manufacturer_key": "WAYMO",
@@ -85,7 +86,9 @@
         "DC",
         "FL",
         "GA",
+        "LA",
         "MI",
+        "MN",
         "NV",
         "PA",
         "TN",
@@ -93,12 +96,12 @@
         "US",
         "WA"
       ],
-      "state_count": 13,
-      "permit_count": 25,
+      "state_count": 15,
+      "permit_count": 27,
       "company_status": "active",
       "status_confidence": "inferred",
-      "last_evidence_date": "2026-09",
-      "status_basis": "Newest permit, registry or incident-filing evidence is from 2026-09.",
+      "last_evidence_date": "2026-11",
+      "status_basis": "Newest permit, registry or incident-filing evidence is from 2026-11.",
       "permits": [
         {
           "agency": "California DMV",
@@ -229,7 +232,7 @@
           "permit_id": null,
           "approved_locations": null,
           "source_url": "https://www.nhtsa.gov/standing-general-order-crash-reporting",
-          "captured_at": "2026-09-01",
+          "captured_at": "2026-11-01",
           "source_category": "operational_evidence"
         },
         {
@@ -241,7 +244,7 @@
           "permit_id": null,
           "approved_locations": null,
           "source_url": "https://www.nhtsa.gov/standing-general-order-crash-reporting",
-          "captured_at": "2026-09-01",
+          "captured_at": "2026-10-01",
           "source_category": "operational_evidence"
         },
         {
@@ -253,7 +256,7 @@
           "permit_id": null,
           "approved_locations": null,
           "source_url": "https://www.nhtsa.gov/standing-general-order-crash-reporting",
-          "captured_at": "2026-09-01",
+          "captured_at": "2026-10-01",
           "source_category": "operational_evidence"
         },
         {
@@ -265,7 +268,7 @@
           "permit_id": null,
           "approved_locations": null,
           "source_url": "https://www.nhtsa.gov/standing-general-order-crash-reporting",
-          "captured_at": "2026-09-01",
+          "captured_at": "2026-10-01",
           "source_category": "operational_evidence"
         },
         {
@@ -289,7 +292,7 @@
           "permit_id": null,
           "approved_locations": null,
           "source_url": "https://www.nhtsa.gov/standing-general-order-crash-reporting",
-          "captured_at": "2026-09-01",
+          "captured_at": "2026-10-01",
           "source_category": "operational_evidence"
         },
         {
@@ -301,7 +304,7 @@
           "permit_id": null,
           "approved_locations": null,
           "source_url": "https://www.nhtsa.gov/standing-general-order-crash-reporting",
-          "captured_at": "2026-09-01",
+          "captured_at": "2026-10-01",
           "source_category": "operational_evidence"
         },
         {
@@ -313,7 +316,7 @@
           "permit_id": null,
           "approved_locations": null,
           "source_url": "https://www.nhtsa.gov/standing-general-order-crash-reporting",
-          "captured_at": "2026-09-01",
+          "captured_at": "2026-10-01",
           "source_category": "operational_evidence"
         },
         {
@@ -325,7 +328,7 @@
           "permit_id": null,
           "approved_locations": null,
           "source_url": "https://www.nhtsa.gov/standing-general-order-crash-reporting",
-          "captured_at": "2026-09-01",
+          "captured_at": "2026-10-01",
           "source_category": "operational_evidence"
         },
         {
@@ -337,7 +340,7 @@
           "permit_id": null,
           "approved_locations": null,
           "source_url": "https://www.nhtsa.gov/standing-general-order-crash-reporting",
-          "captured_at": "2026-08-01",
+          "captured_at": "2026-10-01",
           "source_category": "operational_evidence"
         },
         {
@@ -350,6 +353,30 @@
           "approved_locations": null,
           "source_url": "https://www.nhtsa.gov/standing-general-order-crash-reporting",
           "captured_at": "2026-08-01",
+          "source_category": "operational_evidence"
+        },
+        {
+          "state": "LA",
+          "agency": "NHTSA SGO (incident filing evidence)",
+          "company": "Waymo LLC",
+          "permit_type_raw": "Incident report filed for this state",
+          "permit_type_normalized": "federal_disclosure",
+          "permit_id": null,
+          "approved_locations": null,
+          "source_url": "https://www.nhtsa.gov/standing-general-order-crash-reporting",
+          "captured_at": "2026-10-01",
+          "source_category": "operational_evidence"
+        },
+        {
+          "state": "MN",
+          "agency": "NHTSA SGO (incident filing evidence)",
+          "company": "Waymo LLC",
+          "permit_type_raw": "Incident report filed for this state",
+          "permit_type_normalized": "federal_disclosure",
+          "permit_id": null,
+          "approved_locations": null,
+          "source_url": "https://www.nhtsa.gov/standing-general-order-crash-reporting",
+          "captured_at": "2026-10-01",
           "source_category": "operational_evidence"
         },
         {
@@ -420,8 +447,8 @@
       "permit_count": 10,
       "company_status": "active",
       "status_confidence": "inferred",
-      "last_evidence_date": "2026-10",
-      "status_basis": "Newest permit, registry or incident-filing evidence is from 2026-10.",
+      "last_evidence_date": "2026-11",
+      "status_basis": "Newest permit, registry or incident-filing evidence is from 2026-11.",
       "permits": [
         {
           "agency": "California DMV",
@@ -516,7 +543,7 @@
           "permit_id": null,
           "approved_locations": null,
           "source_url": "https://www.nhtsa.gov/standing-general-order-crash-reporting",
-          "captured_at": "2026-09-01",
+          "captured_at": "2026-11-01",
           "source_category": "operational_evidence"
         },
         {
@@ -744,8 +771,8 @@
       "permit_count": 11,
       "company_status": "active",
       "status_confidence": "inferred",
-      "last_evidence_date": "2026-09",
-      "status_basis": "Newest permit, registry or incident-filing evidence is from 2026-09.",
+      "last_evidence_date": "2026-10",
+      "status_basis": "Newest permit, registry or incident-filing evidence is from 2026-10.",
       "permits": [
         {
           "agency": "California DMV",
@@ -840,7 +867,7 @@
           "permit_id": null,
           "approved_locations": null,
           "source_url": "https://www.nhtsa.gov/standing-general-order-crash-reporting",
-          "captured_at": "2026-09-01",
+          "captured_at": "2026-10-01",
           "source_category": "operational_evidence"
         },
         {
@@ -852,7 +879,7 @@
           "permit_id": null,
           "approved_locations": null,
           "source_url": "https://www.nhtsa.gov/standing-general-order-crash-reporting",
-          "captured_at": "2026-07-01",
+          "captured_at": "2026-10-01",
           "source_category": "operational_evidence"
         },
         {
@@ -895,8 +922,8 @@
       "permit_count": 5,
       "company_status": "active",
       "status_confidence": "inferred",
-      "last_evidence_date": "2026-09",
-      "status_basis": "Newest permit, registry or incident-filing evidence is from 2026-09.",
+      "last_evidence_date": "2026-11",
+      "status_basis": "Newest permit, registry or incident-filing evidence is from 2026-11.",
       "permits": [
         {
           "agency": "California DMV",
@@ -943,7 +970,7 @@
           "permit_id": null,
           "approved_locations": null,
           "source_url": "https://www.nhtsa.gov/standing-general-order-crash-reporting",
-          "captured_at": "2026-05-01",
+          "captured_at": "2026-11-01",
           "source_category": "operational_evidence"
         },
         {
@@ -1981,8 +2008,8 @@
       "permit_count": 3,
       "company_status": "active",
       "status_confidence": "inferred",
-      "last_evidence_date": "2026-10",
-      "status_basis": "Newest permit, registry or incident-filing evidence is from 2026-10.",
+      "last_evidence_date": "2026-11",
+      "status_basis": "Newest permit, registry or incident-filing evidence is from 2026-11.",
       "permits": [
         {
           "agency": "Arizona DOT",
@@ -2005,7 +2032,7 @@
           "permit_id": null,
           "approved_locations": null,
           "source_url": "https://www.nhtsa.gov/standing-general-order-crash-reporting",
-          "captured_at": "2026-10-01",
+          "captured_at": "2026-11-01",
           "source_category": "operational_evidence"
         },
         {
@@ -2087,8 +2114,8 @@
       "permit_count": 3,
       "company_status": "active",
       "status_confidence": "inferred",
-      "last_evidence_date": "2026-09",
-      "status_basis": "Newest permit, registry or incident-filing evidence is from 2026-09.",
+      "last_evidence_date": "2026-11",
+      "status_basis": "Newest permit, registry or incident-filing evidence is from 2026-11.",
       "permits": [
         {
           "agency": "Arizona DOT",
@@ -2123,7 +2150,7 @@
           "permit_id": null,
           "approved_locations": null,
           "source_url": "https://www.nhtsa.gov/standing-general-order-crash-reporting",
-          "captured_at": "2026-09-01",
+          "captured_at": "2026-11-01",
           "source_category": "operational_evidence"
         }
       ]
@@ -2812,8 +2839,8 @@
       "permit_count": 1,
       "company_status": "active",
       "status_confidence": "inferred",
-      "last_evidence_date": "2026-09",
-      "status_basis": "Newest permit, registry or incident-filing evidence is from 2026-09.",
+      "last_evidence_date": "2026-10",
+      "status_basis": "Newest permit, registry or incident-filing evidence is from 2026-10.",
       "permits": [
         {
           "state": "TX",
@@ -2824,7 +2851,7 @@
           "permit_id": null,
           "approved_locations": null,
           "source_url": "https://www.nhtsa.gov/standing-general-order-crash-reporting",
-          "captured_at": "2026-09-01",
+          "captured_at": "2026-10-01",
           "source_category": "operational_evidence"
         }
       ]
@@ -4976,7 +5003,7 @@
       "permit_id": null,
       "approved_locations": null,
       "source_url": "https://www.nhtsa.gov/standing-general-order-crash-reporting",
-      "captured_at": "2026-10-01",
+      "captured_at": "2026-11-01",
       "source_category": "operational_evidence"
     },
     {
@@ -5012,7 +5039,7 @@
       "permit_id": null,
       "approved_locations": null,
       "source_url": "https://www.nhtsa.gov/standing-general-order-crash-reporting",
-      "captured_at": "2026-09-01",
+      "captured_at": "2026-11-01",
       "source_category": "operational_evidence"
     },
     {
@@ -5024,7 +5051,7 @@
       "permit_id": null,
       "approved_locations": null,
       "source_url": "https://www.nhtsa.gov/standing-general-order-crash-reporting",
-      "captured_at": "2026-09-01",
+      "captured_at": "2026-10-01",
       "source_category": "operational_evidence"
     },
     {
@@ -5036,7 +5063,7 @@
       "permit_id": null,
       "approved_locations": null,
       "source_url": "https://www.nhtsa.gov/standing-general-order-crash-reporting",
-      "captured_at": "2026-09-01",
+      "captured_at": "2026-10-01",
       "source_category": "operational_evidence"
     },
     {
@@ -5048,7 +5075,7 @@
       "permit_id": null,
       "approved_locations": null,
       "source_url": "https://www.nhtsa.gov/standing-general-order-crash-reporting",
-      "captured_at": "2026-09-01",
+      "captured_at": "2026-10-01",
       "source_category": "operational_evidence"
     },
     {
@@ -5072,7 +5099,7 @@
       "permit_id": null,
       "approved_locations": null,
       "source_url": "https://www.nhtsa.gov/standing-general-order-crash-reporting",
-      "captured_at": "2026-09-01",
+      "captured_at": "2026-10-01",
       "source_category": "operational_evidence"
     },
     {
@@ -5084,7 +5111,7 @@
       "permit_id": null,
       "approved_locations": null,
       "source_url": "https://www.nhtsa.gov/standing-general-order-crash-reporting",
-      "captured_at": "2026-09-01",
+      "captured_at": "2026-10-01",
       "source_category": "operational_evidence"
     },
     {
@@ -5096,7 +5123,7 @@
       "permit_id": null,
       "approved_locations": null,
       "source_url": "https://www.nhtsa.gov/standing-general-order-crash-reporting",
-      "captured_at": "2026-09-01",
+      "captured_at": "2026-10-01",
       "source_category": "operational_evidence"
     },
     {
@@ -5108,7 +5135,7 @@
       "permit_id": null,
       "approved_locations": null,
       "source_url": "https://www.nhtsa.gov/standing-general-order-crash-reporting",
-      "captured_at": "2026-09-01",
+      "captured_at": "2026-10-01",
       "source_category": "operational_evidence"
     },
     {
@@ -5120,7 +5147,7 @@
       "permit_id": null,
       "approved_locations": null,
       "source_url": "https://www.nhtsa.gov/standing-general-order-crash-reporting",
-      "captured_at": "2026-08-01",
+      "captured_at": "2026-10-01",
       "source_category": "operational_evidence"
     },
     {
@@ -5133,6 +5160,30 @@
       "approved_locations": null,
       "source_url": "https://www.nhtsa.gov/standing-general-order-crash-reporting",
       "captured_at": "2026-08-01",
+      "source_category": "operational_evidence"
+    },
+    {
+      "state": "LA",
+      "agency": "NHTSA SGO (incident filing evidence)",
+      "company": "Waymo LLC",
+      "permit_type_raw": "Incident report filed for this state",
+      "permit_type_normalized": "federal_disclosure",
+      "permit_id": null,
+      "approved_locations": null,
+      "source_url": "https://www.nhtsa.gov/standing-general-order-crash-reporting",
+      "captured_at": "2026-10-01",
+      "source_category": "operational_evidence"
+    },
+    {
+      "state": "MN",
+      "agency": "NHTSA SGO (incident filing evidence)",
+      "company": "Waymo LLC",
+      "permit_type_raw": "Incident report filed for this state",
+      "permit_type_normalized": "federal_disclosure",
+      "permit_id": null,
+      "approved_locations": null,
+      "source_url": "https://www.nhtsa.gov/standing-general-order-crash-reporting",
+      "captured_at": "2026-10-01",
       "source_category": "operational_evidence"
     },
     {
@@ -5408,7 +5459,7 @@
       "permit_id": null,
       "approved_locations": null,
       "source_url": "https://www.nhtsa.gov/standing-general-order-crash-reporting",
-      "captured_at": "2026-09-01",
+      "captured_at": "2026-11-01",
       "source_category": "operational_evidence"
     },
     {
@@ -5564,7 +5615,7 @@
       "permit_id": null,
       "approved_locations": null,
       "source_url": "https://www.nhtsa.gov/standing-general-order-crash-reporting",
-      "captured_at": "2026-05-01",
+      "captured_at": "2026-11-01",
       "source_category": "operational_evidence"
     },
     {
@@ -5672,7 +5723,7 @@
       "permit_id": null,
       "approved_locations": null,
       "source_url": "https://www.nhtsa.gov/standing-general-order-crash-reporting",
-      "captured_at": "2026-09-01",
+      "captured_at": "2026-10-01",
       "source_category": "operational_evidence"
     },
     {
@@ -5684,7 +5735,7 @@
       "permit_id": null,
       "approved_locations": null,
       "source_url": "https://www.nhtsa.gov/standing-general-order-crash-reporting",
-      "captured_at": "2026-07-01",
+      "captured_at": "2026-10-01",
       "source_category": "operational_evidence"
     },
     {
@@ -5816,7 +5867,7 @@
       "permit_id": null,
       "approved_locations": null,
       "source_url": "https://www.nhtsa.gov/standing-general-order-crash-reporting",
-      "captured_at": "2026-09-01",
+      "captured_at": "2026-10-01",
       "source_category": "operational_evidence"
     },
     {
@@ -5888,7 +5939,7 @@
       "permit_id": null,
       "approved_locations": null,
       "source_url": "https://www.nhtsa.gov/standing-general-order-crash-reporting",
-      "captured_at": "2026-09-01",
+      "captured_at": "2026-11-01",
       "source_category": "operational_evidence"
     },
     {

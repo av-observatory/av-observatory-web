@@ -300,7 +300,6 @@ year,month,reporting_entity,incident_count
 2025,5,PACCAR Incorporated,1
 2025,5,Waymo LLC,61
 2025,5,"Zoox, Inc.",5
-2025,6,Avride Inc.,1
 2025,6,"Beep, Inc.",1
 2025,6,Motional,1
 2025,6,Nuro,1
@@ -335,11 +334,11 @@ year,month,reporting_entity,incident_count
 2025,11,Motional,1
 2025,11,Waymo LLC,42
 2025,11,"Zoox, Inc.",2
-2025,12,Avride Inc.,7
+2025,12,Avride Inc.,5
 2025,12,May Mobility,3
 2025,12,Waymo LLC,39
 2025,12,"Zoox, Inc.",2
-2026,1,Avride Inc.,4
+2026,1,Avride Inc.,3
 2026,1,"Beep, Inc.",1
 2026,1,Nuro,1
 2026,1,Waymo LLC,33
@@ -353,7 +352,7 @@ year,month,reporting_entity,incident_count
 2026,3,May Mobility,1
 2026,3,Waymo LLC,43
 2026,3,"Zoox, Inc.",4
-2026,4,Avride Inc.,9
+2026,4,Avride Inc.,7
 2026,4,May Mobility,1
 2026,4,Motional,1
 2026,4,"Tesla, Inc.",2
@@ -369,12 +368,12 @@ year,month,reporting_entity,incident_count
 2026,5,"Tesla, Inc.",1
 2026,5,Waymo LLC,58
 2026,5,"Zoox, Inc.",2
-2026,6,Avride Inc.,7
+2026,6,Avride Inc.,6
 2026,6,Motional,1
 2026,6,"Tesla, Inc.",4
 2026,6,Waymo LLC,46
 2026,6,"Zoox, Inc.",3
-2026,7,Avride Inc.,4
+2026,7,Avride Inc.,3
 2026,7,Gatik AI Inc.,1
 2026,7,Motional,1
 2026,7,Nuro,2
@@ -399,9 +398,17 @@ year,month,reporting_entity,incident_count
 2026,9,"TORC Robotics, Inc.",1
 2026,9,"Tesla, Inc.",8
 2026,9,Waabi,1
-2026,9,Waymo LLC,67
+2026,9,Waymo LLC,68
 2026,9,"Zoox, Inc.",10
+2026,10,Avride Inc.,2
 2026,10,Bot Auto,1
 2026,10,Gatik AI Inc.,1
 2026,10,May Mobility,1
-2026,10,"Tesla, Inc.",3
+2026,10,"Tesla, Inc.",8
+2026,10,Waymo LLC,88
+2026,10,"Zoox, Inc.",4
+2026,11,"Aurora Operations, Inc.",1
+2026,11,May Mobility,2
+2026,11,"Tesla, Inc.",9
+2026,11,Waabi,1
+2026,11,Waymo LLC,1

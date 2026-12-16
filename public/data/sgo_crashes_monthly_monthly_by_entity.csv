@@ -475,7 +475,7 @@ year,month,incident_count,reporting_entity
 2026,8,1,"TORC Robotics, Inc."
 2026,8,10,"Tesla, Inc."
 2026,8,2,Waabi
-2026,8,97,Waymo LLC
+2026,8,98,Waymo LLC
 2026,8,8,"Zoox, Inc."
 2026,9,8,Avride Inc.
 2026,9,1,Bot Auto
@@ -485,7 +485,16 @@ year,month,incident_count,reporting_entity
 2026,9,1,Nuro
 2026,9,1,Stack AV
 2026,9,6,"Tesla, Inc."
-2026,9,126,Waymo LLC
+2026,9,127,Waymo LLC
 2026,9,15,"Zoox, Inc."
-2026,10,17,Waymo LLC
-2026,10,1,"Zoox, Inc."
+2026,10,1,"Aurora Operations, Inc."
+2026,10,2,Avride Inc.
+2026,10,2,May Mobility
+2026,10,1,Nuro
+2026,10,21,"Tesla, Inc."
+2026,10,1,Waabi
+2026,10,151,Waymo LLC
+2026,10,5,"Zoox, Inc."
+2026,11,2,"Tesla, Inc."
+2026,11,31,Waymo LLC
+2026,11,2,"Zoox, Inc."

@@ -3,9 +3,9 @@
   "source": "NHTSA Standing General Order 2021-01 ADS incident reports",
   "coverage": "United States \u2014 ADS reports under SGO 2021-01",
   "notes": "One crash per NHTSA Same Incident ID, including six audited cross-entity report-ID matches. Remaining missing IDs fall back to Report ID. Monthly counts use incident month, not filing month; undated crashes remain in the overall crash count.",
-  "report_row_count": 3644,
-  "crash_count": 3258,
-  "same_incident_id_crash_count": 3252,
+  "report_row_count": 3847,
+  "crash_count": 3461,
+  "same_incident_id_crash_count": 3455,
   "report_id_fallback_crash_count": 6,
   "confirmed_cross_entity_matches": 6,
   "states_represented": [
@@ -21,6 +21,7 @@
     "MI",
     "MN",
     "MS",
+    "NC",
     "NM",
     "NV",
     "OH",
@@ -396,17 +397,22 @@
     {
       "year": 2026,
       "month": 8,
-      "incident_count": 129
+      "incident_count": 130
     },
     {
       "year": 2026,
       "month": 9,
-      "incident_count": 162
+      "incident_count": 163
     },
     {
       "year": 2026,
       "month": 10,
-      "incident_count": 18
+      "incident_count": 184
+    },
+    {
+      "year": 2026,
+      "month": 11,
+      "incident_count": 35
     }
   ],
   "monthly_by_state": [
@@ -2291,7 +2297,7 @@
     {
       "year": 2026,
       "month": 8,
-      "incident_count": 1,
+      "incident_count": 2,
       "state": "CO"
     },
     {
@@ -2375,7 +2381,7 @@
     {
       "year": 2026,
       "month": 9,
-      "incident_count": 8,
+      "incident_count": 9,
       "state": "GA"
     },
     {
@@ -2417,31 +2423,115 @@
     {
       "year": 2026,
       "month": 10,
-      "incident_count": 2,
+      "incident_count": 14,
       "state": "AZ"
     },
     {
       "year": 2026,
       "month": 10,
-      "incident_count": 8,
+      "incident_count": 80,
       "state": "CA"
     },
     {
       "year": 2026,
       "month": 10,
-      "incident_count": 4,
+      "incident_count": 1,
+      "state": "CO"
+    },
+    {
+      "year": 2026,
+      "month": 10,
+      "incident_count": 14,
+      "state": "FL"
+    },
+    {
+      "year": 2026,
+      "month": 10,
+      "incident_count": 14,
       "state": "GA"
     },
     {
       "year": 2026,
       "month": 10,
+      "incident_count": 2,
+      "state": "LA"
+    },
+    {
+      "year": 2026,
+      "month": 10,
+      "incident_count": 2,
+      "state": "MN"
+    },
+    {
+      "year": 2026,
+      "month": 10,
       "incident_count": 1,
+      "state": "NC"
+    },
+    {
+      "year": 2026,
+      "month": 10,
+      "incident_count": 8,
       "state": "NV"
     },
     {
       "year": 2026,
       "month": 10,
+      "incident_count": 1,
+      "state": "PA"
+    },
+    {
+      "year": 2026,
+      "month": 10,
       "incident_count": 3,
+      "state": "TN"
+    },
+    {
+      "year": 2026,
+      "month": 10,
+      "incident_count": 44,
+      "state": "TX"
+    },
+    {
+      "year": 2026,
+      "month": 11,
+      "incident_count": 3,
+      "state": "AZ"
+    },
+    {
+      "year": 2026,
+      "month": 11,
+      "incident_count": 15,
+      "state": "CA"
+    },
+    {
+      "year": 2026,
+      "month": 11,
+      "incident_count": 1,
+      "state": "CO"
+    },
+    {
+      "year": 2026,
+      "month": 11,
+      "incident_count": 2,
+      "state": "FL"
+    },
+    {
+      "year": 2026,
+      "month": 11,
+      "incident_count": 2,
+      "state": "GA"
+    },
+    {
+      "year": 2026,
+      "month": 11,
+      "incident_count": 1,
+      "state": "LA"
+    },
+    {
+      "year": 2026,
+      "month": 11,
+      "incident_count": 11,
       "state": "TX"
     }
   ],
@@ -5305,7 +5395,7 @@
     {
       "year": 2026,
       "month": 8,
-      "incident_count": 97,
+      "incident_count": 98,
       "reporting_entity": "Waymo LLC"
     },
     {
@@ -5365,7 +5455,7 @@
     {
       "year": 2026,
       "month": 9,
-      "incident_count": 126,
+      "incident_count": 127,
       "reporting_entity": "Waymo LLC"
     },
     {
@@ -5377,13 +5467,67 @@
     {
       "year": 2026,
       "month": 10,
-      "incident_count": 17,
-      "reporting_entity": "Waymo LLC"
+      "incident_count": 1,
+      "reporting_entity": "Aurora Operations, Inc."
+    },
+    {
+      "year": 2026,
+      "month": 10,
+      "incident_count": 2,
+      "reporting_entity": "Avride Inc."
+    },
+    {
+      "year": 2026,
+      "month": 10,
+      "incident_count": 2,
+      "reporting_entity": "May Mobility"
     },
     {
       "year": 2026,
       "month": 10,
       "incident_count": 1,
+      "reporting_entity": "Nuro"
+    },
+    {
+      "year": 2026,
+      "month": 10,
+      "incident_count": 21,
+      "reporting_entity": "Tesla, Inc."
+    },
+    {
+      "year": 2026,
+      "month": 10,
+      "incident_count": 1,
+      "reporting_entity": "Waabi"
+    },
+    {
+      "year": 2026,
+      "month": 10,
+      "incident_count": 151,
+      "reporting_entity": "Waymo LLC"
+    },
+    {
+      "year": 2026,
+      "month": 10,
+      "incident_count": 5,
+      "reporting_entity": "Zoox, Inc."
+    },
+    {
+      "year": 2026,
+      "month": 11,
+      "incident_count": 2,
+      "reporting_entity": "Tesla, Inc."
+    },
+    {
+      "year": 2026,
+      "month": 11,
+      "incident_count": 31,
+      "reporting_entity": "Waymo LLC"
+    },
+    {
+      "year": 2026,
+      "month": 11,
+      "incident_count": 2,
       "reporting_entity": "Zoox, Inc."
     }
   ],
@@ -5943,7 +6087,7 @@
     {
       "year": 2026,
       "month": 8,
-      "incident_count": 124,
+      "incident_count": 125,
       "vehicle_class": "light_duty"
     },
     {
@@ -5955,7 +6099,7 @@
     {
       "year": 2026,
       "month": 9,
-      "incident_count": 160,
+      "incident_count": 161,
       "vehicle_class": "light_duty"
     },
     {
@@ -5967,7 +6111,19 @@
     {
       "year": 2026,
       "month": 10,
-      "incident_count": 18,
+      "incident_count": 183,
+      "vehicle_class": "light_duty"
+    },
+    {
+      "year": 2026,
+      "month": 10,
+      "incident_count": 1,
+      "vehicle_class": "trucking"
+    },
+    {
+      "year": 2026,
+      "month": 11,
+      "incident_count": 35,
       "vehicle_class": "light_duty"
     }
   ],
@@ -6959,7 +7115,7 @@
     {
       "year": 2026,
       "month": 8,
-      "incident_count": 112,
+      "incident_count": 113,
       "program_type": "commercial"
     },
     {
@@ -6977,7 +7133,7 @@
     {
       "year": 2026,
       "month": 9,
-      "incident_count": 134,
+      "incident_count": 135,
       "program_type": "commercial"
     },
     {
@@ -6995,13 +7151,31 @@
     {
       "year": 2026,
       "month": 10,
-      "incident_count": 17,
+      "incident_count": 175,
       "program_type": "commercial"
     },
     {
       "year": 2026,
       "month": 10,
+      "incident_count": 8,
+      "program_type": "testing"
+    },
+    {
+      "year": 2026,
+      "month": 10,
       "incident_count": 1,
+      "program_type": "unknown"
+    },
+    {
+      "year": 2026,
+      "month": 11,
+      "incident_count": 33,
+      "program_type": "commercial"
+    },
+    {
+      "year": 2026,
+      "month": 11,
+      "incident_count": 2,
       "program_type": "testing"
     }
   ]
