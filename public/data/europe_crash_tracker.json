@@ -626,8 +626,26 @@
     }
   ],
   "country_scope_note": "Coverage registry includes sovereign states conventionally treated as wholly or partly European, plus Kosovo. Inclusion in the registry is geographic/editorial and does not imply EU membership or a position on political status.",
-  "media_watch_checked_at": "2026-12-15",
+  "media_watch_checked_at": "2026-12-16",
   "media_watch": [
+    {
+      "title": "Responsabilité en cas d’accident, modèle économique, cadre réglementaire… Qu’est-ce qui bloque encore pour les voitures autonomes",
+      "publisher": "Le Parisien",
+      "published": "2026-12-15",
+      "url": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxObGRRVTVRLUdhQ19yR3pXYlVvMEdOMFltZ18xdGpCdXdxcXBjaEFBZ0xXcFhtOW5JNWNZci1NbG5TdmZlZWgweGJMQXhKZG93NnVEenZDd19hVkFlYVY3RnlLT0tCZ0JSTmptZTlpU0hNdXJVLXlHbXFDWEd3TUI3ZHBZalZXdUtQYW5oMTU4SFBuTENMbFU3eXFjYUxUSGg5bHFNZkppc0ZmY0FMZVdHMXMyZVV4bWVoNUwxZjlHVFVJd2F5Tm43OXZxbnJhalBhTVdHQ2xYalhScmo4WDN5MUY5aFZhY0RnekpucWdscy1mTkxnWWdZRElFem5qSVQxM2lvd0YxUE84eXVRY3BWeloxa2JBejJDZG9LTkQ2YmtVRWxrSGU0R1hNdw?oc=5",
+      "query_language": "fr",
+      "first_seen": "2026-12-16",
+      "status": "unverified media headline; not counted as a crash"
+    },
+    {
+      "title": "Tesla reconnaît qu'un enfant de 12 ans est mort dans un accident sous aide à la conduite autonome",
+      "publisher": "Frandroid",
+      "published": "2026-12-15",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPUmFNbGo5cGl5d3ZfWmdnVFpLNXpIWGI3NjhScmdhMUNZeU8zNjd3NVNIenNzd3AteVNPdTgwX3oycldUN1dIWlhvOTdQMzh2dUtGWHV6cUFxbk9ERXNiYlZJOGp0em1HYzJOSkVHOW1PazhwQmxndV85blUyaW01YkdaaHByeXhzeTNkaWlHaDUzU3RWYzBZZlh4UHdFcnI4ZGtjNG44QW5NMk1oeDMxM2twMmNIZkFkLUJxbkxmWldxcUlYc1RLdXdoZ2laazNJUUlTMV9wRGxmQjBJ?oc=5",
+      "query_language": "fr",
+      "first_seen": "2026-12-16",
+      "status": "unverified media headline; not counted as a crash"
+    },
     {
       "title": "À seulement trois jours de sa première à Miami, ils entrent en collision avec un robotaxi de Tesla et la police précise qui a provoqué l'accident",
       "publisher": "CiberCuba",
