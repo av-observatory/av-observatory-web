@@ -5,7 +5,7 @@
 | State | Status | Bills | Titled | Scanned | Unreadable | AV candidates | Scan secs | Notes |
 |---|---|---:|---:|---:|---:|---:|---:|---|
 | AK | ok | 837 | 837 | 835 | 0 | 2 | 0 | 34 HB 391/391,HCR 32/32,HJR 46/46,HR 6/6,SB 290/290,SCR 36/36,SJR 31/31,SR 5/5 |
-| AL | FAILED | 2979 | 2979 | 0 | 0 | 2 | 0 | 2026rs: HTTPError: HTTP Error 308: Permanent Redirect; 2025rs: HTTPError: HTTP Error 308: Permanent Redirect |
+| AL | FAILED | 2979 | 2979 | 0 | 0 | 2 | 0 | 2025rs: HTTPError: HTTP Error 308: Permanent Redirect; 2026rs: HTTPError: HTTP Error 308: Permanent Redirect |
 | AR | ok | 2198 | 0 | 2198 | 0 | 0 | 0 | 2025R HB 1002/2005,HCR 11/1011,HJR 20/1020,HMR 13/1013,HR 120/1120,SB 647/647,SCR 8/8,SJR 24/24,SMR 5/5,SR 75/75; 2026F  |
 | AZ | ok | 4044 | 4044 | 4042 | 0 | 4 | 0 | 57th-1st-regular HB 974/2974,HCM 16/2016,HCR 60/2060,HM 1/2001,HR 8/2008,SB 750/1750,SCM 2/1002,SCR 42/1042,SR 1/1001; 5 |
 | CA | ok | 5041 | 5041 | 4760 | 0 | 8 | 0 | 2025 AB 2796/2796,ACA 24/24,ACR 235/235,AJR 35/35,GRP 1/1,HR 141/141,SB 1447/1447,SCA 5/5,SCR 198/198,SJR 19/19,SR 140/1 |
@@ -26,7 +26,7 @@
 | MA | ok | 12202 | 12202 | 11895 | 303 | 8 | 0 | 194 H 5742/5741,HD 1553/6639,S 3315/3315,SD 1572/4401 |
 | MD | ok | 5292 | 0 | 5286 | 6 | 6 | 0 | 2025RS HB 1558/1558,HJ 7/7,SB 1047/1047,SJ 5/5; 2026RS HB 1649/2102,HJ 10/10,SB 1011/2102,SJ 5/5 |
 | ME | ok | 2451 | 0 | 2451 | 0 | 0 | 0 | 16 HP 85/1525,LD 2242/2245,SP 124/925 |
-| MI | ok | 4479 | 4479 | 2809 | 1592 | 0 | 0 | 2025-2026 HB 2567/6567,HCR 10/10,HR 412/412,SB 1267/1267,SCR 16/16,SR 164/164 |
+| MI | ok | 4479 | 4479 | 2930 | 1549 | 0 | 1868 | 2025-2026 HB 2567/6567,HCR 10/10,HR 412/412,SB 1267/1267,SCR 16/16,SR 164/164 |
 | MN | ok | 10570 | 0 | 10570 | 0 | 10 | 0 | 0942025 HC 2/2,HF 5152/5162,HR 12/12,SC 7/7,SF 5300/5310,SR 97/97 |
 | MO | partial | 5851 | 0 | 4078 | 1773 | 7 | 0 | 251: ParseError: not well-formed (invalid token): line 11, column 130 |
 | MS | ok | 7927 | 7927 | 7688 | 237 | 11 | 0 | 2025 HB 2012/4012,HC 70/70,HR 133/133,JR 3/202,SB 1290/3290,SC 44/544,SN 105/105,SR 154/154; 2026 HB 2184/4183,HC 65/65, |
