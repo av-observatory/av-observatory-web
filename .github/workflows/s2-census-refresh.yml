@@ -1,5 +1,5 @@
 name: Build S2 Census context
-# retry 7
+# retry 8
 
 on:
   push:
@@ -35,13 +35,13 @@ jobs:
           import csv, json
           c=json.load(open("public/data/waymo_s2_census_2024.json"))
           assert c["cell_count"] >= 2100, c["cell_count"]
-          assert c["latest_waymo_vintage"] == "202606", c["latest_waymo_vintage"]
+          assert c["latest_waymo_vintage"] == "202609", c["latest_waymo_vintage"]
           cells=list(c["cells"].values())
           assert sum(1 for x in cells if x["estimated_population"] > 0) > 1800
           assert sum(1 for x in cells if x["household_weighted_bg_median_income"] is not None) > 1800
           h=json.load(open("public/data/waymo_s2_market_history.json"))
-          assert len(h["markets"]) >= 5, h["markets"].keys()
-          assert h["vintages"][-1] == "202606"
+          assert len(h["markets"]) >= 11, h["markets"].keys()
+          assert h["vintages"][-1] == "202609"
           assert all(series and series[-1]["cumulative_miles"] >= 0 for series in h["markets"].values())
           rows=list(csv.DictReader(open("public/data/waymo_s2_bg_crosswalk_2024.csv")))
           assert len(rows) > c["cell_count"]

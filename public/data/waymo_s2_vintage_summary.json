@@ -2,7 +2,7 @@
   "dataset": "Waymo S2 vintage progression",
   "source": "Waymo self-published safety benchmark data",
   "phase": "deployment",
-  "latest_vintage": "202606",
+  "latest_vintage": "202609",
   "vintages": [
     {
       "vintage_end": "202407",
@@ -152,30 +152,70 @@
     {
       "vintage_end": "202606",
       "vintage_start": "202009",
-      "cell_count": 2209,
-      "cumulative_miles": 268488633.8,
-      "incremental_miles_vs_prior_release": 49667481.1,
-      "negative_revision_cells": 11,
+      "cell_count": 2379,
+      "cumulative_miles": 271329378.6,
+      "incremental_miles_vs_prior_release": 52508225.9,
+      "negative_revision_cells": 125,
       "states": [
         {
           "state": "California",
           "cumulative_miles": 149519112.8,
-          "cell_count": 1102
+          "cell_count": 1240
         },
         {
           "state": "Arizona",
           "cumulative_miles": 92121323.8,
-          "cell_count": 615
+          "cell_count": 642
         },
         {
           "state": "Texas",
           "cumulative_miles": 21064489.3,
-          "cell_count": 268
+          "cell_count": 273
         },
         {
           "state": "Georgia",
-          "cumulative_miles": 5783708.0,
+          "cumulative_miles": 8624452.7,
           "cell_count": 224
+        }
+      ]
+    },
+    {
+      "vintage_end": "202609",
+      "vintage_start": "202009",
+      "cell_count": 3661,
+      "cumulative_miles": 339101659.2,
+      "incremental_miles_vs_prior_release": 67772280.6,
+      "negative_revision_cells": 10,
+      "states": [
+        {
+          "state": "California",
+          "cumulative_miles": 181566437.0,
+          "cell_count": 1287
+        },
+        {
+          "state": "Arizona",
+          "cumulative_miles": 102125626.2,
+          "cell_count": 777
+        },
+        {
+          "state": "Texas",
+          "cumulative_miles": 33656286.4,
+          "cell_count": 707
+        },
+        {
+          "state": "Georgia",
+          "cumulative_miles": 12012636.6,
+          "cell_count": 295
+        },
+        {
+          "state": "Florida",
+          "cumulative_miles": 7344632.6,
+          "cell_count": 430
+        },
+        {
+          "state": "Tennessee",
+          "cumulative_miles": 2396040.5,
+          "cell_count": 165
         }
       ]
     }

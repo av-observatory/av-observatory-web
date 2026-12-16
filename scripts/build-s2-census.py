@@ -55,11 +55,18 @@ COUNTIES = {
     ("California", "Santa Clara"): ("06", "085", "San Francisco Bay Area"),
     ("California", "Los Angeles"): ("06", "037", "Los Angeles"),
     ("Texas", "Travis"): ("48", "453", "Austin"),
+    ("Texas", "Dallas"): ("48", "113", "Dallas"),
+    ("Texas", "Harris"): ("48", "201", "Houston"),
+    ("Texas", "Bexar"): ("48", "029", "San Antonio"),
     ("Georgia", "Fulton"): ("13", "121", "Atlanta"),
     ("Georgia", "DeKalb"): ("13", "089", "Atlanta"),
+    ("Georgia", "Clayton"): ("13", "063", "Atlanta"),
+    ("Florida", "Miami-Dade"): ("12", "086", "Miami"),
+    ("Florida", "Orange"): ("12", "095", "Orlando"),
+    ("Tennessee", "Davidson"): ("47", "037", "Nashville"),
 }
 
-STATE_NAMES = {"04": "Arizona", "06": "California", "13": "Georgia", "48": "Texas"}
+STATE_NAMES = {"04": "Arizona", "06": "California", "12": "Florida", "13": "Georgia", "47": "Tennessee", "48": "Texas"}
 
 ACS_VARS = {
     "population": "B03002_001E",
@@ -260,7 +267,13 @@ def dedupe_s2_universe() -> gpd.GeoDataFrame:
         "San Francisco Bay Area": "California",
         "Los Angeles": "California",
         "Austin": "Texas",
+        "Dallas": "Texas",
+        "Houston": "Texas",
+        "San Antonio": "Texas",
         "Atlanta": "Georgia",
+        "Miami": "Florida",
+        "Orlando": "Florida",
+        "Nashville": "Tennessee",
     }
 
     for path_s in glob.glob(str(DATA / "waymo_s2_*.csv")):
@@ -513,7 +526,13 @@ def build_market_history():
             "San Francisco Bay Area": "San Francisco, San Mateo, and Santa Clara counties, California",
             "Los Angeles": "Los Angeles County, California",
             "Austin": "Travis County, Texas",
-            "Atlanta": "Fulton and DeKalb counties, Georgia",
+            "Dallas": "Dallas County, Texas",
+            "Houston": "Harris County, Texas",
+            "San Antonio": "Bexar County, Texas",
+            "Atlanta": "Fulton, DeKalb, and Clayton counties, Georgia",
+            "Miami": "Miami-Dade County, Florida",
+            "Orlando": "Orange County, Florida",
+            "Nashville": "Davidson County, Tennessee",
         },
         "vintages": all_vintages,
         "markets": markets,

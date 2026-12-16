@@ -216,7 +216,13 @@ function marketNameForFeature(p:S2Feature["properties"]){
   if(state==="California"&&["San Francisco","San Mateo","Santa Clara"].includes(county))return {market:"San Francisco Bay Area",state:"CA"};
   if(state==="California"&&county==="Los Angeles")return {market:"Los Angeles",state:"CA"};
   if(state==="Texas"&&county==="Travis")return {market:"Austin",state:"TX"};
-  if(state==="Georgia"&&["Fulton","DeKalb"].includes(county))return {market:"Atlanta",state:"GA"};
+  if(state==="Texas"&&county==="Dallas")return {market:"Dallas",state:"TX"};
+  if(state==="Texas"&&county==="Harris")return {market:"Houston",state:"TX"};
+  if(state==="Texas"&&county==="Bexar")return {market:"San Antonio",state:"TX"};
+  if(state==="Georgia"&&["Fulton","DeKalb","Clayton"].includes(county))return {market:"Atlanta",state:"GA"};
+  if(state==="Florida"&&county==="Miami-Dade")return {market:"Miami",state:"FL"};
+  if(state==="Florida"&&county==="Orange")return {market:"Orlando",state:"FL"};
+  if(state==="Tennessee"&&county==="Davidson")return {market:"Nashville",state:"TN"};
   const legacy=county.toUpperCase().replaceAll(" ","_");
   if(legacy==="PHOENIX")return {market:"Phoenix",state:"AZ"};
   if(legacy==="SAN_FRANCISCO")return {market:"San Francisco Bay Area",state:"CA"};
