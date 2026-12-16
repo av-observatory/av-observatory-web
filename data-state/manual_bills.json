@@ -458,5 +458,61 @@
     "source_url": "https://lis.virginia.gov/bill-details/20261/SB320/text/CHAP0180",
     "repository_url": "https://lis.virginia.gov/bill-details/20261/SB320/text/CHAP0180",
     "source_feed": "manual_official"
+  },
+  {
+    "id": "wa-sb6243-2026",
+    "jurisdiction": "WA",
+    "number": "SB 6243",
+    "title": "Concerning the operation of autonomous motor vehicles.",
+    "summary": "As introduced, SB 6243 (Sen. Boehnke) would add a new framework to chapter 46.92 RCW allowing autonomous motor vehicles (SAE level 3, 4 or 5) to operate on public roadways when the automated driving system is engaged, subject to conditions including minimal-risk-condition capability, compliance with traffic laws, federal certification labeling where required, and liability insurance. Operators would obtain an authorization from the department and provide a first responder action plan. The automated driving system would be treated as the driver for traffic-law compliance, and collision reporting (including NHTSA Standing General Order reports) would be required. It also amends RCW 46.30.050 and repeals RCW 46.92.010.",
+    "takeaway": "Would create a Washington authorization framework for autonomous motor vehicles, with insurance, first responder plan and crash-reporting requirements.",
+    "source_summary": "Official Washington State Legislature bill page and bill text (as introduced).",
+    "summary_method": "Maintainer-written from the official Washington State Legislature bill text; no figures taken from news coverage",
+    "summary_quality": "reviewed_substantive",
+    "summary_reviewed_at": "2026-12-16",
+    "status": "introduced",
+    "measure_type": "bill",
+    "last_action_date": "2026-01-20",
+    "last_action": "First reading, referred to Transportation.",
+    "session": "2025-2026",
+    "progress_stage": "committee",
+    "stage_dates": {
+      "introduced": "2026-01-20",
+      "committee": "2026-01-20"
+    },
+    "hearings": [],
+    "source_url": "https://app.leg.wa.gov/billsummary?BillNumber=6243&Year=2025&Initiative=false",
+    "repository_url": "https://app.leg.wa.gov/billsummary?BillNumber=6243&Year=2025&Initiative=false"
+  },
+  {
+    "id": "wa-hb1984-25",
+    "jurisdiction": "WA",
+    "number": "HB 1984",
+    "title": "Concerning vehicle and operator requirements for autonomous vehicles.",
+    "summary": "As introduced, HB 1984 (Reps. Kloba, Doglio and others) would require autonomous vehicles registered in Washington to meet federal motor vehicle standards and would prohibit operating an autonomous vehicle on a highway to transport passengers or goods unless a human safety operator is physically present to monitor and intervene. It also amends RCW 46.92.010. The official record shows it was reintroduced and retained in present status on January 12, 2026.",
+    "takeaway": "Would require a human safety operator physically present in autonomous vehicles transporting passengers or goods on Washington highways.",
+    "source_summary": "Official Washington State Legislature bill page and bill text (as introduced).",
+    "summary_method": "Maintainer-written from the official Washington State Legislature bill text; no figures taken from news coverage",
+    "summary_quality": "reviewed_substantive",
+    "summary_reviewed_at": "2026-12-16",
+    "status": "introduced",
+    "measure_type": "bill",
+    "last_action_date": "2026-01-12",
+    "last_action": "Reintroduced by resolution and retained in present status.",
+    "session": "2025-2026",
+    "progress_stage": "committee",
+    "stage_dates": {
+      "introduced": "2025-02-17",
+      "committee": "2025-02-17"
+    },
+    "hearings": [
+      {
+        "date": "2025-02-24",
+        "description": "Public hearing scheduled, House Committee on Transportation, 1:30 PM",
+        "source_url": "https://app.leg.wa.gov/billsummary/?BillNumber=1984&Year=2025&Initiative=false"
+      }
+    ],
+    "source_url": "https://app.leg.wa.gov/billsummary/?BillNumber=1984&Year=2025&Initiative=false",
+    "repository_url": "https://app.leg.wa.gov/billsummary/?BillNumber=1984&Year=2025&Initiative=false"
   }
 ]

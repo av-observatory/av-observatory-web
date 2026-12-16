@@ -908,6 +908,23 @@
       "editorial_source_url": "https://www.federalregister.gov/d/2026-23238",
       "editorial_source_type": "official_federal_register_notice",
       "summary_reviewed_at": "2026-12-03"
+    },
+    {
+      "id": "auto-fr-2026-23239",
+      "level": "federal",
+      "jurisdiction": "US",
+      "title": "NHTSA extends comment period on FMVSS 108 proposal for ADS-equipped vehicles",
+      "summary": "NHTSA extended the comment period on its October 26, 2026 proposed rule to modernize Federal Motor Vehicle Safety Standard No. 108 (lamps, reflective devices and associated equipment) for vehicles equipped with automated driving systems. The proposal would distinguish how the rules apply to vehicles with and without manually operated driving controls. The extension, requested by the Alliance for Automotive Innovation, SAE International and Gatik, moved the deadline from November 25, 2026 to December 10, 2026.",
+      "takeaway": "NHTSA extended the comment period on its October 26, 2026 proposed rule to modernize Federal Motor Vehicle Safety Standard No. 108 (lamps, reflective devices and associated equipment) for vehicles equipped with automated driving systems. The proposal would distinguish how the rules apply to vehicles with and without manually operated driving controls. The extension, requested by the Alliance for Automotive Innovation, SAE International and Gatik, moved the deadline from November 25, 2026 to December 10, 2026.",
+      "instrument": "agency notice",
+      "status": "historical_status_unverified",
+      "date": "2026-11-16",
+      "source_url": "https://www.federalregister.gov/documents/2026/11/16/2026-23239/federal-motor-vehicle-safety-standards-modernization-of-fmvss-no-108-to-accommodate-ads-equipped",
+      "verified_at": "2026-12-16",
+      "source_label": "Federal Register 2026-23239",
+      "source_tier": "auto",
+      "review_status": "auto_collected",
+      "date_precision": "day"
     }
   ],
   "states": [
