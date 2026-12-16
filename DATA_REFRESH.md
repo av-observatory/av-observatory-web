@@ -22,6 +22,10 @@ The Waymo tab's crash-rate analysis joins Waymo's hub crash list (CSV2, which gi
 
 The parent repository's Waymo discovery archives CSV1 to CSV3 under `raw/Waymo_hub/` alongside CSV4.
 
+## Tesla Robotaxi page
+
+`python3 scripts/build-tesla-robotaxi.py` rebuilds `public/data/tesla_robotaxi.json` from NHTSA's SGO ADS files (all versions of Tesla's reports; pass `--current` and `--archive` for local copies) and checks it against `sgo_incidents.csv`. The parent repository's sync runs it after each SGO refresh. Safety-monitor status comes from the driver/operator field and the crash narrative. Tesla's mileage is the `TESLA_REPORT` block in the script, from Tesla's Robotaxi Safety Report; update it, with sources, when Tesla publishes a new report. The Pages build warns, but does not fail, when the file is stale.
+
 ## Waymo map
 
 `python3 scripts/build-waymo-explorer.py` takes the latest reviewed S2 GeoJSON snapshot and generates both `public/data/waymo_s2_explorer.csv` and the standalone `public/waymo-s2-explorer/index.html`. The HTML embeds its starting CSV and requires network access only for Leaflet, PapaParse, and the OpenStreetMap map tiles. Rows with the same S2 Cell in multiple counties have their mileage summed for one polygon, and county names are retained. The Level 13 geometry decoder lives in the single HTML file without an S2 CDN. Run `python3 scripts/build-waymo-explorer.py --check` before publishing. The CSV and other top-level `public/data` files are included in the parent repository's R2 snapshot.

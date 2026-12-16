@@ -1,0 +1,10 @@
+group,bound,crashes,miles,rate_per_million,ci_low,ci_high
+"Tesla, all cities",low,24,3112541,7.71,4.94,11.47
+"Tesla, all cities",high,45,3112541,14.46,10.55,19.35
+"Tesla, Austin",low,11,2118015,5.19,2.59,9.29
+"Tesla, Austin",high,30,2118015,14.16,9.56,20.22
+"Tesla, Dallas",low,10,608130,16.44,7.89,30.24
+"Tesla, Dallas",high,12,608130,19.73,10.2,34.47
+"Tesla, Houston",low,2,225964,8.85,1.07,31.97
+"Tesla, Houston",high,2,225964,8.85,1.07,31.97
+"Waymo, Austin",point,107,16189427,6.61,5.42,7.99

@@ -45,6 +45,7 @@ const sections = [
     links: [
       ["CA Trip Data", "/activity"],
       ["Waymo Activity", "/waymo-activity"],
+      ["Tesla Robotaxi", "/tesla"],
     ],
   },
 ] as const;

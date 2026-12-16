@@ -34,6 +34,7 @@ function descriptionFor(name: string) {
   if (name === "manufacturer_profiles.json") return "Operator services, approaches, partnerships, and developments.";
   if (name === "operational_domains.json") return "Documented testing and deployment locations.";
   if (name.includes("odd")) return "Service area geometry or its historical record.";
+  if (name === "tesla_robotaxi.json") return "Tesla Robotaxi NHTSA crash reports with safety-monitor status and narratives, monthly counts, and crash rates using Tesla's self-reported driverless miles.";
   if (name === "waymo_cell_cohort_rates.json") return "Waymo crash rates per million miles by S2 cell cohort and quarter, with trends for long-running cells and the matching human benchmark.";
   if (name === "waymo_cell_crash_rates.csv") return "One row per Waymo S2 cell: market, cohort, miles and crash counts before and after July 2025, and Waymo's per-cell human benchmark.";
   if (name === "waymo_crash_cells.csv") return "Each crash in Waymo's hub crash list with the S2 cell it was placed in and how; no street addresses or coordinates.";

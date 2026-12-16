@@ -83,6 +83,13 @@ def main():
                 **{f"last4_vs_prior4_{field}": (t["last4_vs_prior4"] or {}).get(field)
                    for field in ("ratio", "ci_low", "ci_high", "count_recent", "count_prior", "benchmark_mix_ratio")}}
                 for t in data["trends"]), output)
+        elif stem == "tesla_robotaxi":
+            export(stem + ".csv", data["crashes"], output)
+            export(stem + "_monthly.csv", data["monthly"], output)
+            export(stem + "_rates.csv", ([{"group": t["label"], "bound": bound, **t[bound]} for t in data["rate_comparison"]["tesla"] for bound in ("low", "high")]
+                + ([{"group": data["rate_comparison"]["waymo_austin"]["label"], "bound": "point",
+                     **{k: data["rate_comparison"]["waymo_austin"][k] for k in ("crashes", "miles", "rate_per_million", "ci_low", "ci_high")}}]
+                   if data["rate_comparison"]["waymo_austin"] else [])), output)
         elif stem == "policy_tracker":
             for key in ("federal", "federal_oversight", "states", "state_events", "city_events"):
                 export(stem + "_" + key + ".csv", data[key], output)

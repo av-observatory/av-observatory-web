@@ -12,7 +12,7 @@ const GROUPS = [
     ["/policy/state-legislation", "State Legislation"],
   ] },
   { title: "Safety Reporting", icon: "safety" as const, items: [["/safety", "US Crash Tracker"], ["/safety/europe", "Europe Crash Tracker · Beta"], ["/investigations", "NHTSA Investigations"], ["/complaints", "Resident Complaints"]] },
-  { title: "Operations", icon: "operations" as const, items: [["/activity", "CA Trip Data"], ["/waymo-activity", "Waymo Activity"]] },
+  { title: "Operations", icon: "operations" as const, items: [["/activity", "CA Trip Data"], ["/waymo-activity", "Waymo Activity"], ["/tesla", "Tesla Robotaxi"]] },
   { title: "Explore", icon: null, items: [["/downloads", "Downloads"], ["/about", "About"]] },
 ] as const;
 
