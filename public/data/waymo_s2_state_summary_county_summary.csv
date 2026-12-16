@@ -1,9 +1,16 @@
 state,county,waymo_ro_miles,hpms_benchmark_vmt,s2_cell_count
-Arizona,Maricopa,92121323.8,7695167252.7,642
-California,San Francisco,67907810.8,1285157987.5,134
-California,Los Angeles,67097806.2,6597905194.4,323
-Texas,Travis,21064489.3,2320051719.9,273
-Georgia,Fulton,7860258.4,1250493012.5,164
-California,San Mateo,7430245.9,1709013500.0,358
-California,Santa Clara,7083685.8,3626648596.4,426
-Georgia,DeKalb,764194.2,438553773.4,60
+Arizona,Maricopa,102125626.2,9461164198.6,777
+California,Los Angeles,82460880.0,6862474626.1,361
+California,San Francisco,77673298.4,1233529783.4,132
+Texas,Travis,26911297.8,2518195726.8,316
+Georgia,Fulton,10899124.5,1271166077.7,212
+California,Santa Clara,10829738.6,3728991391.8,434
+California,San Mateo,10602520.0,1605673244.9,360
+Florida,Miami-Dade,4020127.1,4251787004.5,281
+Texas,Dallas,3550761.5,1505086051.0,142
+Florida,Orange,3324505.5,1753021256.3,149
+Tennessee,Davidson,2396040.5,947940778.2,165
+Texas,Harris,1956810.1,1299418039.5,125
+Texas,Bexar,1237417.1,855382092.2,124
+Georgia,DeKalb,1113506.4,526332807.8,82
+Georgia,Clayton,5.7,4281318.9,1

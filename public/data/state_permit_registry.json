@@ -74,7 +74,7 @@
     }
   ],
   "manufacturer_count": 74,
-  "total_permit_entries": 206,
+  "total_permit_entries": 208,
   "manufacturers": [
     {
       "manufacturer_key": "WAYMO",
@@ -97,7 +97,7 @@
         "WA"
       ],
       "state_count": 15,
-      "permit_count": 27,
+      "permit_count": 29,
       "company_status": "active",
       "status_confidence": "inferred",
       "last_evidence_date": "2026-11",
@@ -388,7 +388,7 @@
           "permit_id": null,
           "approved_locations": null,
           "source_url": "Waymo self-published S2-cell safety benchmark data (this Observatory's own ingested copy)",
-          "captured_at": "202606",
+          "captured_at": "202609",
           "source_category": "operational_evidence"
         },
         {
@@ -400,7 +400,7 @@
           "permit_id": null,
           "approved_locations": null,
           "source_url": "Waymo self-published S2-cell safety benchmark data (this Observatory's own ingested copy)",
-          "captured_at": "202606",
+          "captured_at": "202609",
           "source_category": "operational_evidence"
         },
         {
@@ -412,7 +412,7 @@
           "permit_id": null,
           "approved_locations": null,
           "source_url": "Waymo self-published S2-cell safety benchmark data (this Observatory's own ingested copy)",
-          "captured_at": "202606",
+          "captured_at": "202609",
           "source_category": "operational_evidence"
         },
         {
@@ -424,7 +424,31 @@
           "permit_id": null,
           "approved_locations": null,
           "source_url": "Waymo self-published S2-cell safety benchmark data (this Observatory's own ingested copy)",
-          "captured_at": "202606",
+          "captured_at": "202609",
+          "source_category": "operational_evidence"
+        },
+        {
+          "state": "FL",
+          "agency": "Waymo S2 benchmark (mileage evidence)",
+          "company": "Waymo LLC",
+          "permit_type_raw": "Published operational mileage for this state",
+          "permit_type_normalized": "federal_disclosure",
+          "permit_id": null,
+          "approved_locations": null,
+          "source_url": "Waymo self-published S2-cell safety benchmark data (this Observatory's own ingested copy)",
+          "captured_at": "202609",
+          "source_category": "operational_evidence"
+        },
+        {
+          "state": "TN",
+          "agency": "Waymo S2 benchmark (mileage evidence)",
+          "company": "Waymo LLC",
+          "permit_type_raw": "Published operational mileage for this state",
+          "permit_type_normalized": "federal_disclosure",
+          "permit_id": null,
+          "approved_locations": null,
+          "source_url": "Waymo self-published S2-cell safety benchmark data (this Observatory's own ingested copy)",
+          "captured_at": "202609",
           "source_category": "operational_evidence"
         }
       ]
@@ -6191,7 +6215,7 @@
       "permit_id": null,
       "approved_locations": null,
       "source_url": "Waymo self-published S2-cell safety benchmark data (this Observatory's own ingested copy)",
-      "captured_at": "202606",
+      "captured_at": "202609",
       "source_category": "operational_evidence"
     },
     {
@@ -6203,7 +6227,7 @@
       "permit_id": null,
       "approved_locations": null,
       "source_url": "Waymo self-published S2-cell safety benchmark data (this Observatory's own ingested copy)",
-      "captured_at": "202606",
+      "captured_at": "202609",
       "source_category": "operational_evidence"
     },
     {
@@ -6215,7 +6239,7 @@
       "permit_id": null,
       "approved_locations": null,
       "source_url": "Waymo self-published S2-cell safety benchmark data (this Observatory's own ingested copy)",
-      "captured_at": "202606",
+      "captured_at": "202609",
       "source_category": "operational_evidence"
     },
     {
@@ -6227,7 +6251,31 @@
       "permit_id": null,
       "approved_locations": null,
       "source_url": "Waymo self-published S2-cell safety benchmark data (this Observatory's own ingested copy)",
-      "captured_at": "202606",
+      "captured_at": "202609",
+      "source_category": "operational_evidence"
+    },
+    {
+      "state": "FL",
+      "agency": "Waymo S2 benchmark (mileage evidence)",
+      "company": "Waymo LLC",
+      "permit_type_raw": "Published operational mileage for this state",
+      "permit_type_normalized": "federal_disclosure",
+      "permit_id": null,
+      "approved_locations": null,
+      "source_url": "Waymo self-published S2-cell safety benchmark data (this Observatory's own ingested copy)",
+      "captured_at": "202609",
+      "source_category": "operational_evidence"
+    },
+    {
+      "state": "TN",
+      "agency": "Waymo S2 benchmark (mileage evidence)",
+      "company": "Waymo LLC",
+      "permit_type_raw": "Published operational mileage for this state",
+      "permit_type_normalized": "federal_disclosure",
+      "permit_id": null,
+      "approved_locations": null,
+      "source_url": "Waymo self-published S2-cell safety benchmark data (this Observatory's own ingested copy)",
+      "captured_at": "202609",
       "source_category": "operational_evidence"
     }
   ]

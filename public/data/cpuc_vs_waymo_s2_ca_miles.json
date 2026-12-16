@@ -13,9 +13,9 @@
   },
   "waymo_s2_side": {
     "source": "Waymo self-published S2-cell safety benchmark data, California, latest vintage",
-    "vintage_end": "202606",
+    "vintage_end": "202609",
     "note": "Cumulative 'RO miles' (revenue/operations miles) for California as of this vintage's reporting window. Scope (e.g. whether Pilot-program or non-passenger miles are included) is not documented in the source file.",
-    "total_miles": 149519548.7
+    "total_miles": 181566437.0
   },
   "caveats": [
     "Different accounting windows: CPUC is a sum of specific reported months (with gaps); Waymo S2 is a cumulative total through a vintage's end date.",

@@ -1,7 +1,7 @@
 {
   "dataset": "Waymo S2-Cell Safety Benchmark -- State Summary (Latest Vintage)",
   "source": "Waymo self-published safety benchmark data (S2-cell level, rolled up to state)",
-  "vintage_end": "202606",
+  "vintage_end": "202609",
   "coverage": "States where Waymo has published S2-cell benchmark data as of this vintage",
   "notes": {
     "waymo_ro_miles": "Waymo-reported revenue/operations miles for this geography",
@@ -12,106 +12,158 @@
   "state_summary": [
     {
       "state": "California",
-      "waymo_ro_miles": 149519548.7,
-      "hpms_benchmark_vmt": 13218725278.3,
-      "s2_cell_count": 1241,
+      "waymo_ro_miles": 181566437.0,
+      "hpms_benchmark_vmt": 13430669046.2,
+      "s2_cell_count": 1287,
       "benchmark_crash_counts_by_outcome": {
-        "airbag": 8990.74,
-        "blincoe": 54075.43,
-        "blincoe_any_injury": 23625.0,
-        "ego_airbag": 8990.74,
-        "fatal": 130.28,
-        "ka": 1377.55,
-        "observed_any_injury": 16130.19,
-        "police_reported": 28401.71
+        "airbag": 9720.48,
+        "blincoe": 59438.25,
+        "blincoe_any_injury": 24327.72,
+        "ego_airbag": 9720.48,
+        "fatal": 215.76,
+        "ka": 1556.88,
+        "observed_any_injury": 16636.0,
+        "police_reported": 30785.55
       },
       "implied_human_benchmark_rate_per_million_miles": {
-        "airbag": 0.6802,
-        "blincoe": 4.0908,
-        "blincoe_any_injury": 1.7872,
-        "ego_airbag": 0.6802,
-        "fatal": 0.0099,
-        "ka": 0.1042,
-        "observed_any_injury": 1.2203,
-        "police_reported": 2.1486
+        "airbag": 0.7238,
+        "blincoe": 4.4256,
+        "blincoe_any_injury": 1.8114,
+        "ego_airbag": 0.7238,
+        "fatal": 0.0161,
+        "ka": 0.1159,
+        "observed_any_injury": 1.2387,
+        "police_reported": 2.2922
       }
     },
     {
       "state": "Arizona",
-      "waymo_ro_miles": 92121323.8,
-      "hpms_benchmark_vmt": 7695167252.7,
-      "s2_cell_count": 642,
+      "waymo_ro_miles": 102125626.2,
+      "hpms_benchmark_vmt": 9461164198.6,
+      "s2_cell_count": 777,
       "benchmark_crash_counts_by_outcome": {
-        "airbag": 13052.31,
-        "blincoe": 95633.53,
-        "blincoe_any_injury": 17883.39,
-        "ego_airbag": 13052.31,
-        "fatal": 202.15,
-        "ka": 874.77,
-        "observed_any_injury": 12243.08,
-        "police_reported": 43576.38
+        "airbag": 13681.6,
+        "blincoe": 103186.44,
+        "blincoe_any_injury": 19008.98,
+        "ego_airbag": 13681.6,
+        "fatal": 204.38,
+        "ka": 1014.99,
+        "observed_any_injury": 13010.31,
+        "police_reported": 46933.83
       },
       "implied_human_benchmark_rate_per_million_miles": {
-        "airbag": 1.6962,
-        "blincoe": 12.4277,
-        "blincoe_any_injury": 2.324,
-        "ego_airbag": 1.6962,
-        "fatal": 0.0263,
-        "ka": 0.1137,
-        "observed_any_injury": 1.591,
-        "police_reported": 5.6628
+        "airbag": 1.4461,
+        "blincoe": 10.9063,
+        "blincoe_any_injury": 2.0092,
+        "ego_airbag": 1.4461,
+        "fatal": 0.0216,
+        "ka": 0.1073,
+        "observed_any_injury": 1.3751,
+        "police_reported": 4.9607
       }
     },
     {
       "state": "Texas",
-      "waymo_ro_miles": 21064489.3,
-      "hpms_benchmark_vmt": 2320051719.9,
-      "s2_cell_count": 273,
+      "waymo_ro_miles": 33656286.4,
+      "hpms_benchmark_vmt": 6178081909.6,
+      "s2_cell_count": 707,
       "benchmark_crash_counts_by_outcome": {
-        "airbag": 5931.81,
-        "blincoe": 26337.68,
-        "blincoe_any_injury": 8809.95,
-        "ego_airbag": 5931.81,
-        "fatal": 62.89,
-        "ka": 410.39,
-        "observed_any_injury": 6019.63,
-        "police_reported": 13083.31
+        "airbag": 22353.16,
+        "blincoe": 137359.37,
+        "blincoe_any_injury": 31164.17,
+        "ego_airbag": 22353.16,
+        "fatal": 152.39,
+        "ka": 1476.51,
+        "observed_any_injury": 21271.41,
+        "police_reported": 64068.07
       },
       "implied_human_benchmark_rate_per_million_miles": {
-        "airbag": 2.5568,
-        "blincoe": 11.3522,
-        "blincoe_any_injury": 3.7973,
-        "ego_airbag": 2.5568,
-        "fatal": 0.0271,
-        "ka": 0.1769,
-        "observed_any_injury": 2.5946,
-        "police_reported": 5.6392
+        "airbag": 3.6181,
+        "blincoe": 22.2333,
+        "blincoe_any_injury": 5.0443,
+        "ego_airbag": 3.6181,
+        "fatal": 0.0247,
+        "ka": 0.239,
+        "observed_any_injury": 3.443,
+        "police_reported": 10.3702
       }
     },
     {
       "state": "Georgia",
-      "waymo_ro_miles": 8624452.7,
-      "hpms_benchmark_vmt": 1689046785.9,
-      "s2_cell_count": 224,
+      "waymo_ro_miles": 12012636.6,
+      "hpms_benchmark_vmt": 1801780204.4,
+      "s2_cell_count": 295,
       "benchmark_crash_counts_by_outcome": {
-        "airbag": 7115.6,
-        "blincoe": 108503.68,
-        "blincoe_any_injury": 17290.12,
-        "ego_airbag": 7115.6,
-        "fatal": 61.28,
-        "ka": 647.79,
-        "observed_any_injury": 11794.12,
-        "police_reported": 48553.18
+        "airbag": 8272.7,
+        "blincoe": 124360.68,
+        "blincoe_any_injury": 19919.08,
+        "ego_airbag": 8272.7,
+        "fatal": 49.6,
+        "ka": 626.2,
+        "observed_any_injury": 13580.72,
+        "police_reported": 55670.67
       },
       "implied_human_benchmark_rate_per_million_miles": {
-        "airbag": 4.2128,
-        "blincoe": 64.2396,
-        "blincoe_any_injury": 10.2366,
-        "ego_airbag": 4.2128,
-        "fatal": 0.0363,
-        "ka": 0.3835,
-        "observed_any_injury": 6.9827,
-        "police_reported": 28.7459
+        "airbag": 4.5914,
+        "blincoe": 69.021,
+        "blincoe_any_injury": 11.0552,
+        "ego_airbag": 4.5914,
+        "fatal": 0.0275,
+        "ka": 0.3475,
+        "observed_any_injury": 7.5374,
+        "police_reported": 30.8976
+      }
+    },
+    {
+      "state": "Florida",
+      "waymo_ro_miles": 7344632.6,
+      "hpms_benchmark_vmt": 6004808260.8,
+      "s2_cell_count": 430,
+      "benchmark_crash_counts_by_outcome": {
+        "airbag": 17094.8,
+        "blincoe": 291266.53,
+        "blincoe_any_injury": 32747.7,
+        "ego_airbag": 17094.8,
+        "fatal": 235.62,
+        "ka": 1229.27,
+        "observed_any_injury": 22376.34,
+        "police_reported": 126559.41
+      },
+      "implied_human_benchmark_rate_per_million_miles": {
+        "airbag": 2.8469,
+        "blincoe": 48.5056,
+        "blincoe_any_injury": 5.4536,
+        "ego_airbag": 2.8469,
+        "fatal": 0.0392,
+        "ka": 0.2047,
+        "observed_any_injury": 3.7264,
+        "police_reported": 21.0763
+      }
+    },
+    {
+      "state": "Tennessee",
+      "waymo_ro_miles": 2396040.5,
+      "hpms_benchmark_vmt": 947940778.2,
+      "s2_cell_count": 165,
+      "benchmark_crash_counts_by_outcome": {
+        "airbag": 3830.08,
+        "blincoe": 32935.77,
+        "blincoe_any_injury": 7720.6,
+        "ego_airbag": 3830.08,
+        "fatal": 47.94,
+        "ka": 305.17,
+        "observed_any_injury": 5273.02,
+        "police_reported": 15434.73
+      },
+      "implied_human_benchmark_rate_per_million_miles": {
+        "airbag": 4.0404,
+        "blincoe": 34.7445,
+        "blincoe_any_injury": 8.1446,
+        "ego_airbag": 4.0404,
+        "fatal": 0.0506,
+        "ka": 0.3219,
+        "observed_any_injury": 5.5626,
+        "police_reported": 16.2824
       }
     }
   ],
@@ -119,58 +171,107 @@
     {
       "state": "Arizona",
       "county": "Maricopa",
-      "waymo_ro_miles": 92121323.8,
-      "hpms_benchmark_vmt": 7695167252.7,
-      "s2_cell_count": 642
-    },
-    {
-      "state": "California",
-      "county": "San Francisco",
-      "waymo_ro_miles": 67907810.8,
-      "hpms_benchmark_vmt": 1285157987.5,
-      "s2_cell_count": 134
+      "waymo_ro_miles": 102125626.2,
+      "hpms_benchmark_vmt": 9461164198.6,
+      "s2_cell_count": 777
     },
     {
       "state": "California",
       "county": "Los Angeles",
-      "waymo_ro_miles": 67097806.2,
-      "hpms_benchmark_vmt": 6597905194.4,
-      "s2_cell_count": 323
+      "waymo_ro_miles": 82460880.0,
+      "hpms_benchmark_vmt": 6862474626.1,
+      "s2_cell_count": 361
+    },
+    {
+      "state": "California",
+      "county": "San Francisco",
+      "waymo_ro_miles": 77673298.4,
+      "hpms_benchmark_vmt": 1233529783.4,
+      "s2_cell_count": 132
     },
     {
       "state": "Texas",
       "county": "Travis",
-      "waymo_ro_miles": 21064489.3,
-      "hpms_benchmark_vmt": 2320051719.9,
-      "s2_cell_count": 273
+      "waymo_ro_miles": 26911297.8,
+      "hpms_benchmark_vmt": 2518195726.8,
+      "s2_cell_count": 316
     },
     {
       "state": "Georgia",
       "county": "Fulton",
-      "waymo_ro_miles": 7860258.4,
-      "hpms_benchmark_vmt": 1250493012.5,
-      "s2_cell_count": 164
-    },
-    {
-      "state": "California",
-      "county": "San Mateo",
-      "waymo_ro_miles": 7430245.9,
-      "hpms_benchmark_vmt": 1709013500.0,
-      "s2_cell_count": 358
+      "waymo_ro_miles": 10899124.5,
+      "hpms_benchmark_vmt": 1271166077.7,
+      "s2_cell_count": 212
     },
     {
       "state": "California",
       "county": "Santa Clara",
-      "waymo_ro_miles": 7083685.8,
-      "hpms_benchmark_vmt": 3626648596.4,
-      "s2_cell_count": 426
+      "waymo_ro_miles": 10829738.6,
+      "hpms_benchmark_vmt": 3728991391.8,
+      "s2_cell_count": 434
+    },
+    {
+      "state": "California",
+      "county": "San Mateo",
+      "waymo_ro_miles": 10602520.0,
+      "hpms_benchmark_vmt": 1605673244.9,
+      "s2_cell_count": 360
+    },
+    {
+      "state": "Florida",
+      "county": "Miami-Dade",
+      "waymo_ro_miles": 4020127.1,
+      "hpms_benchmark_vmt": 4251787004.5,
+      "s2_cell_count": 281
+    },
+    {
+      "state": "Texas",
+      "county": "Dallas",
+      "waymo_ro_miles": 3550761.5,
+      "hpms_benchmark_vmt": 1505086051.0,
+      "s2_cell_count": 142
+    },
+    {
+      "state": "Florida",
+      "county": "Orange",
+      "waymo_ro_miles": 3324505.5,
+      "hpms_benchmark_vmt": 1753021256.3,
+      "s2_cell_count": 149
+    },
+    {
+      "state": "Tennessee",
+      "county": "Davidson",
+      "waymo_ro_miles": 2396040.5,
+      "hpms_benchmark_vmt": 947940778.2,
+      "s2_cell_count": 165
+    },
+    {
+      "state": "Texas",
+      "county": "Harris",
+      "waymo_ro_miles": 1956810.1,
+      "hpms_benchmark_vmt": 1299418039.5,
+      "s2_cell_count": 125
+    },
+    {
+      "state": "Texas",
+      "county": "Bexar",
+      "waymo_ro_miles": 1237417.1,
+      "hpms_benchmark_vmt": 855382092.2,
+      "s2_cell_count": 124
     },
     {
       "state": "Georgia",
       "county": "DeKalb",
-      "waymo_ro_miles": 764194.2,
-      "hpms_benchmark_vmt": 438553773.4,
-      "s2_cell_count": 60
+      "waymo_ro_miles": 1113506.4,
+      "hpms_benchmark_vmt": 526332807.8,
+      "s2_cell_count": 82
+    },
+    {
+      "state": "Georgia",
+      "county": "Clayton",
+      "waymo_ro_miles": 5.7,
+      "hpms_benchmark_vmt": 4281318.9,
+      "s2_cell_count": 1
     }
   ]
 }
