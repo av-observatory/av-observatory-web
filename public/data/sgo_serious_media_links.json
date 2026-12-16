@@ -1,29 +1,5 @@
 {
   "crashes": {
-    "dc166aecd5b4265": {
-      "report_ids": "30270-11713",
-      "checked": "2026-10-20",
-      "media": [
-        {
-          "title": "Deadly crash in Tempe involved a Waymo, PD says",
-          "publisher": "FOX 10 Phoenix",
-          "published": "2025-09-14",
-          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPRmY5VzJiRk5pUms0Tmw4cDEzcVpaSzBKSXA0RGM3dGR1R3lrRFBNRVVwY0hvVkRhSFJKYklRenE5andlWXNhNW01ck82NkZPOEJtalBBX3VGU1ZJaVlPMnZWbnM5cU1DTWJUZ3FoaGhKYW5tcXB2TkJEMkRwNGxneNIBhgFBVV95cUxPek1mdVh6Q0lhTzNKeUp1ZElpSDV2WmRFV0ozb29NMGs3TFNGUlBybEdfQkc2NUJ1Nk9wM2FfdXN2REV1aTlnOUk1REZOZ0l2TDJQdXhkR2J6Um80bV9YdVlnTTh4OFh5M3FhLU9yQnZPZGlVeDJpQXBldndFanY3YThMYmtrZw?oc=5"
-        },
-        {
-          "title": "BREAKING: Motorcyclist dead after accident involving a Waymo near Tempe campus",
-          "publisher": "The State Press",
-          "published": "2025-09-14",
-          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNbEVpbXJjUXNGRWdWeU1aYnNVamtiT0dmek1XZjMtdURraVU5LXpVajBDOUVDMm9Kb1A1d0g5YjFJRlRaekxPc1lKd0Z1NF9ZU3hRT1ZXZ0Rtbk9rUHkwcDJlWldEeUd2eUZ3TjFmR3RRbkRHREtmM19aWjEtY1dRSnUwYw?oc=5"
-        },
-        {
-          "title": "Motorcyclist run over after rear-ending Waymo near ASU Tempe campus",
-          "publisher": "AZ Family",
-          "published": "2025-09-14",
-          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNOVVFX1E3ZGdzVXVGUk1jdEgwakFOZVhOZDNyQjZrbXJrd1AtNEFrcWFtS2Q0YkNUcDF2eXZVR3N0b2F1MG93QjNpbVd3SU1MZDYyVTVXc1VRWXZsUDZtbnFYa3pULVFKQUp5MDFDWDdpRmdqTUF6ZHZJNXhYRXhCSzhOSTIxVzF3dkZ2NXdSUXFjT3Rv0gGoAUFVX3lxTFA4NGVDYWNqeXBBckNxSnA0bFA3ekpLTHdTaEtyWjVkTnY4Q2Z0SDNvWW9HckdCNEs3ODBaSXVPRHdIc3Fzd2FTUzl5eThjcFEyR3NoZUNQeFJHdjdmS1FfT3VRUkYyN2dHelJQb1lic0E2S3B4SUVBMl9zVE1DaVUzNXVtTDlrX0NZbjNENHg2RVctZjVlRDhTSWdnY1BZV0VkbnVoR1BuWQ?oc=5"
-        }
-      ]
-    },
     "2abc9b4faef00d9": {
       "report_ids": "30270-8968",
       "checked": "2026-12-15",
@@ -88,58 +64,6 @@
       "checked": "2026-12-15",
       "media": []
     },
-    "6dd15b832c8ed48": {
-      "report_ids": "30270-15547",
-      "checked": "2026-12-15",
-      "media": []
-    },
-    "38f1727a6756069": {
-      "report_ids": "30270-15896",
-      "checked": "2026-10-20",
-      "media": [
-        {
-          "title": "Waymo robotaxi not at fault for weekend Las Vegas crash, company says",
-          "publisher": "Las Vegas Review-Journal",
-          "published": "2026-07-20",
-          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQSFFPOUVpaE13UWFlN2FoU2R0LXRWVFA0MmhRXzhMSlpVdmJDNXZIb19kUmp2ZWo1S1hxSkNNdGxYXzFIbE9zcWFod01fUzRER0N3UXpweE1Bc3ZPVTdrcWFxWTdMbWIyOU8wczB3cEE2eUFhNnlxRGNuTXFUbEQtYU84MmFZYnNfZTlSN2pRUVMzcVZ3TmNRSHRtaG00dDRSN09ZSWRSWUxla3ZzY0dadzVLN3Y5RUt0TmNaU0xn?oc=5"
-        },
-        {
-          "title": "At least one injured during crash involving Waymo in south Las Vegas",
-          "publisher": "FOX5 Vegas",
-          "published": "2026-07-20",
-          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQZjR1LTBrOEhMSGd5Nk01NTVGZm1Yb0x3c3FLU1p4bkFacFBXTG5DbVhBMUMyOXNoYjlFRWw0aUFFMFllOVpRd3gxN2ktbkg3NFNSTVh5SWVXSGpwc3ByWW5EclZMSWlGSWozM1A0UmpJLXJXdmluTzNTeUxhQmZvM1hkemlOU1B1d3JXR3dUZi1WUVAzbkF2Nk92TFk2LWRSdFHSAbYBQVVfeXFMTVRJWHFoRHZNZEdyZGZmMzV3MGN4Um9yZUc2SFhCVDNKRjZrejBpNGdRejZ0WUdXdEVwcG9nVmFGTnpEbldwR2toeDl6Rm9TMUdsbGZkX2MtZERRVm1td0thWnhTYkJfeXJJRzRxN0pha2pXNkxmbUxua09WSVdWbVpfNTJBSjQ5N09ucmhONVJxTE54c1lyajVJVXFiZzNNMXVodFdoS1I0UjhmSHBkQ1BpTnFzUGc?oc=5"
-        }
-      ]
-    },
-    "beee66377373c78": {
-      "report_ids": "30270-15830",
-      "checked": "2026-12-15",
-      "media": []
-    },
-    "e1bccc94686b59d": {
-      "report_ids": "30270-16028",
-      "checked": "2026-10-20",
-      "media": [
-        {
-          "title": "Waymo involved in Los Angeles collision that left 2 hospitalized",
-          "publisher": "KTLA",
-          "published": "2026-07-26",
-          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNVUJRaTIzekJkV3BJY2hvYUNHMk5pSGJ3VlYyNkpKMTBPNHVlUGhRUjZjczEwYWVjNGppdzdYVDVEVHR5LWJsbXdBVzlGNTRJT0pZcENEUU5kMFFERnVXY1p6cDVJSmZyRFBZdnJiTXNWWVNvbXhEaUJoNTdaQ3pDV1B6dGVKRndaWVNwT3o4aWFtQ0o2YnN4b2hkeS1KSzTSAaQBQVVfeXFMTnVDSWd3eXNJWnV3dzFBYjQ4S2o0b1d0dG9Xc1Z4RlgwZDZTcXZfcmRueVh2ME1yZUp0WkVDeDU2VC1FcVhreWpPS29DSHpTcHNTQmRLbmstUW11aVpuQU9uWUNuYVpFMTAyckFva015ZEo2QzNNM3ktamxLaEFKMnR2WjZuelVFSmlHckR4Mm9tak01UzJuRklTaGE4Q08tYmZXREM?oc=5"
-        },
-        {
-          "title": "Waymo Robotaxi Involved in Serious Two-Vehicle Crash in Los Angeles, One Person Critically Injured",
-          "publisher": "Yahoo",
-          "published": "2026-07-26",
-          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOcWVKN2pIT1lTZk1Yc0EwRjZFZkhaWmRqNXkxMmZQTEd0bERWRW9xMDlnTFVqQkwtMXBTUmpMLWdsMEpZNW9rT0RaNGwxNFd1MTZOdTg3RGxfUmlndDFGREUzNngtODU3UEZ6N2U2T1FhYTFGSjlvZktRRTVuLTVJMDlFaTBRcTc3LS1Xbmx3NnlReUU?oc=5"
-        },
-        {
-          "title": "Woman critically injured in 2-car crash involving Waymo vehicle in Los Angeles, California",
-          "publisher": "ABC7 Bay Area",
-          "published": "2026-07-27",
-          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPQXhhWWtFTFlNazlFeUVyQ05ILWxqbC1JZUY4Z1FkcVRzWjMxTU12cnVvQ1JiY0lURWhxN1dfSHNlaXlNYlp5N2l1WFJNRTMtcUtEVUc1OHpaeFNYTnlmMlFXbWtncVZWMHZ4Wkp5THltcUM2VC1rSFlGV2ItMGs4RmV0T2JyWnN0emZCckFWY1NCZTBRc2xnXzFJVGM2X2hhQ2UzbnNodVVrY2tBZFNyczZPaWltemtWQ1I40gHAAUFVX3lxTE1CbGhSeXotb2FLeExkOUZJYzN2dVNHLTJ1YXJhbmcyRWFqRERxeUpfMV9MaVh5aGhhYUR3SjhscTdCUENHU242MVhqcGRqbUlMOXVZcmU1SFlUaEFmOUJqcWMtOS1Nd3N1TmtLWUpZY2JIMmg2MzREcGpyNXQ1cld4ZE4xUEZnRmh1NFpOajZnZjh5aHhVaUlSemVNWE41eUVOT3NXV2RYbm5IQXF4VFhFc3ZoWk4za0UwZE1lQnlkdg?oc=5"
-        }
-      ]
-    },
     "4409b059e33b146": {
       "report_ids": "30270-9724",
       "checked": "2026-10-20",
@@ -169,30 +93,6 @@
       "checked": "2026-12-15",
       "media": []
     },
-    "4c6d6b79d0d8974": {
-      "report_ids": "30270-16196",
-      "checked": "2026-10-20",
-      "media": [
-        {
-          "title": "Dallas pedestrian killed after being hit by SUV, thrown into Waymo",
-          "publisher": "NBC 5 Dallas-Fort Worth",
-          "published": "2026-08-08",
-          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPNXh2cFlLb1JibDFUblMxSHJGSlVKeDU2X1NtbzYyMk5VRmNTakxVQmJPanBEOWExeXBkaHV0ejFfM3Q0Wkx2RlFhQkZoQ1pQR2k1ak03ZC1kbnlnc1k2SHNjZjh6cWRIT2dBczlGa2Nld0pqRHBDUWdYVGVfT1VBaWJJNGlyallleDEw0gGTAUFVX3lxTE9tT3FiRk5ZM2wtUlFvZkZIUi01NkxzWlB4Y2VJN0ZpUzRpbHczM2o1UUw4QVh2dFV1Nk4zc3o4dF9NOW51bzFUTmE0RDNuVFdnNnFUMHd0WkdrY21ENWljVUtXX2J3bXpJLXRSVkJNS1hoN2tCNUVkRnYxaHFMdjQ5aWxnbXVFUTJabnc5ZXBkUkhjSQ?oc=5"
-        },
-        {
-          "title": "Man dies after being hit by car, causing him to hit Waymo in opposite lane in Dallas, police say",
-          "publisher": "CBS News",
-          "published": "2026-08-08",
-          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOSUFnWHl1ZlBIbHpPZ1VrN1NNQ1cxUlJyNGJpSjdqZERfVFlkTU9sa1JINTlxdExJX2VJNFRkUlF6dnk2U1Jhd3F2alhZaDVwVkxRcXNZWm14bTU3Rnd0RU14LWEtNUlfR0pDY2dkOXlxdlp3bnowSjFGNlFCU25XZFpnbTZsemVHc2gwQUxYRXE?oc=5"
-        },
-        {
-          "title": "SUV hits and kills pedestrian in Dallas, impact throws victim into a Waymo, according to officials",
-          "publisher": "WFAA",
-          "published": "2026-08-08",
-          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPVHoxcG80M2h4c2lfSnlvaUhETnBPV1ZvWkFwNVY5OGhRZkw0VmJ4YmlYSVh3blZIYVZhLWRLekFtNHpuQVJjNUxBYkMxYmxZMHh3VE01Rm1tTVdFMzFKSFdIQXFPR19QNFJvRGd4dDBURVNBeWhLbVdOUmRpUVhUazV4V3ZuYW1rclRlcXJIZGVPQzJNbEJpNDFfRmxVQnNsZXdOS19ZMTgwTkVNT3lHUWdZSFNYQmRXNGM4OWRTYk1wcjJzcG9uU1VSU0tieG9IMWlFX3ZyT0M?oc=5"
-        }
-      ]
-    },
     "d8658d11ce22465": {
       "report_ids": "30412-6144;540-6148",
       "checked": "2026-10-20",
@@ -217,9 +117,9 @@
         }
       ]
     },
-    "396bdea15f531c5": {
+    "481f1cfc5a1ddc7": {
       "report_ids": "30270-16670",
-      "checked": "2026-11-16",
+      "checked": "2026-12-16",
       "media": [
         {
           "title": "Waymo damaged in apparent hit-and-run in Los Angeles",
@@ -235,12 +135,130 @@
         }
       ]
     },
-    "91428dbd8d62b74": {
+    "70abfcb8e8eb9e0": {
+      "report_ids": "30270-11713",
+      "checked": "2026-12-16",
+      "media": [
+        {
+          "title": "BREAKING: Motorcyclist dead after accident involving a Waymo near Tempe campus",
+          "publisher": "The State Press",
+          "published": "2025-09-14",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNbEVpbXJjUXNGRWdWeU1aYnNVamtiT0dmek1XZjMtdURraVU5LXpVajBDOUVDMm9Kb1A1d0g5YjFJRlRaekxPc1lKd0Z1NF9ZU3hRT1ZXZ0Rtbk9rUHkwcDJlWldEeUd2eUZ3TjFmR3RRbkRHREtmM19aWjEtY1dRSnUwYw?oc=5"
+        },
+        {
+          "title": "Waymo involved in deadly Tempe crash, PD says",
+          "publisher": "FOX 10 Phoenix",
+          "published": "2025-09-14",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPRmY5VzJiRk5pUms0Tmw4cDEzcVpaSzBKSXA0RGM3dGR1R3lrRFBNRVVwY0hvVkRhSFJKYklRenE5andlWXNhNW01ck82NkZPOEJtalBBX3VGU1ZJaVlPMnZWbnM5cU1DTWJUZ3FoaGhKYW5tcXB2TkJEMkRwNGxneA?oc=5"
+        },
+        {
+          "title": "Motorcyclist killed in Tempe crash involving a Waymo, police say",
+          "publisher": "12News",
+          "published": "2025-09-14",
+          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOTVlxSC1ZVS1Ud2Z4OTFvSVBkLXNueHZURWo5Tk5ZMktUS1lWbGYzcXJRQVgzT2FpWk1SRWpyN1ZQV3lwUVVzdVQ5QzVIcXhEVnhlaWVXaUpQWldPQ1BNTjZSdVFfQzlwN2dhSFJOb0xEYXZwVWhqcE1CaFI3Vi1xR05KbTFrWE11YmJHMDVRak13RUNmU0N1NkJyaGo0RmVIemNadHFFTnRiZ3FTcFlBdWVYU3hmYmRUVHdJM3ByUFYyZ19IMmZUdTNRbjh2X0dzMVl0cVhZMHg?oc=5"
+        }
+      ]
+    },
+    "385a076b4d058e4": {
       "report_ids": "30270-17066",
-      "checked": "2026-12-15",
+      "checked": "2026-12-16",
       "media": []
+    },
+    "e078c9b59c28f01": {
+      "report_ids": "30270-17524",
+      "checked": "2026-12-16",
+      "media": [
+        {
+          "title": "Waymo Crashes in Los Angeles County Tripled in 2025 as Robotaxi Fleet Grew",
+          "publisher": "Autobody News",
+          "published": "2026-10-08",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQQjZyWEg0YS1pMG8waTcwNkx1R2E4TFdCenJIS1hmaW5RNVA4UWxLOUF3NmVXcFdSS2FHRmlpWUVnV1k3X1hsaHlLaWNrNDBVZFFPMXBqaExZR05uaEIwbTJ1djNPSmJaWHk5WlJWVmdJdkx0cW9VckJQT1FJeVp3OUpld1FEMEcyNndvQVh0YjNtU3h6aURFSXlpWndfRFhxcjAyOW9RbVA5eFRW?oc=5"
+        }
+      ]
+    },
+    "67f6b0e8a344f89": {
+      "report_ids": "30270-15547",
+      "checked": "2026-12-16",
+      "media": []
+    },
+    "2140da872383b98": {
+      "report_ids": "30270-15830",
+      "checked": "2026-12-16",
+      "media": []
+    },
+    "89c55f182f86381": {
+      "report_ids": "30270-15896",
+      "checked": "2026-12-16",
+      "media": [
+        {
+          "title": "At least one injured during crash involving Waymo in south Las Vegas",
+          "publisher": "FOX5 Vegas",
+          "published": "2026-07-20",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQZjR1LTBrOEhMSGd5Nk01NTVGZm1Yb0x3c3FLU1p4bkFacFBXTG5DbVhBMUMyOXNoYjlFRWw0aUFFMFllOVpRd3gxN2ktbkg3NFNSTVh5SWVXSGpwc3ByWW5EclZMSWlGSWozM1A0UmpJLXJXdmluTzNTeUxhQmZvM1hkemlOU1B1d3JXR3dUZi1WUVAzbkF2Nk92TFk2LWRSdFHSAbYBQVVfeXFMTVRJWHFoRHZNZEdyZGZmMzV3MGN4Um9yZUc2SFhCVDNKRjZrejBpNGdRejZ0WUdXdEVwcG9nVmFGTnpEbldwR2toeDl6Rm9TMUdsbGZkX2MtZERRVm1td0thWnhTYkJfeXJJRzRxN0pha2pXNkxmbUxua09WSVdWbVpfNTJBSjQ5N09ucmhONVJxTE54c1lyajVJVXFiZzNNMXVodFdoS1I0UjhmSHBkQ1BpTnFzUGc?oc=5"
+        },
+        {
+          "title": "Waymo robotaxi not at fault for weekend Las Vegas crash, company says",
+          "publisher": "Las Vegas Review-Journal",
+          "published": "2026-07-20",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQSFFPOUVpaE13UWFlN2FoU2R0LXRWVFA0MmhRXzhMSlpVdmJDNXZIb19kUmp2ZWo1S1hxSkNNdGxYXzFIbE9zcWFod01fUzRER0N3UXpweE1Bc3ZPVTdrcWFxWTdMbWIyOU8wczB3cEE2eUFhNnlxRGNuTXFUbEQtYU84MmFZYnNfZTlSN2pRUVMzcVZ3TmNRSHRtaG00dDRSN09ZSWRSWUxla3ZzY0dadzVLN3Y5RUt0TmNaU0xn?oc=5"
+        },
+        {
+          "title": "Video shows Waymo autonomous vehicle hit in Las Vegas crash; 1 hospitalized with minor injuries",
+          "publisher": "KSNV",
+          "published": "2026-07-21",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQMTZPdnVaSWNNUnZpZ1VqSDZOUFJmT01HcFlTTTJ1aG5RTnhNVEZwOGh2X3Y4T3hZQ1R6RjhDZnJ5SXdiVTVpZG9hSmZIZEM2dV93RFE5YkdmVXBYTVhMeURfUFNYWmFZOGR5dFhyeW9lQUlRTWtSaG85QnRqNGkyeEQ0WEcxMWZldEhfR2VmSllSb3VjMVVGMWlWTVZjUmJLdHlyQWozcEpFQWdDSlVUbE1hSm5MSkFwVFpTVm1EZk1lc3M?oc=5"
+        }
+      ]
+    },
+    "b9153c5a7a7fdb1": {
+      "report_ids": "30270-16028",
+      "checked": "2026-12-16",
+      "media": [
+        {
+          "title": "Waymo involved in Los Angeles collision that left 2 hospitalized",
+          "publisher": "KTLA",
+          "published": "2026-07-26",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNVUJRaTIzekJkV3BJY2hvYUNHMk5pSGJ3VlYyNkpKMTBPNHVlUGhRUjZjczEwYWVjNGppdzdYVDVEVHR5LWJsbXdBVzlGNTRJT0pZcENEUU5kMFFERnVXY1p6cDVJSmZyRFBZdnJiTXNWWVNvbXhEaUJoNTdaQ3pDV1B6dGVKRndaWVNwT3o4aWFtQ0o2YnN4b2hkeS1KSzTSAaQBQVVfeXFMTnVDSWd3eXNJWnV3dzFBYjQ4S2o0b1d0dG9Xc1Z4RlgwZDZTcXZfcmRueVh2ME1yZUp0WkVDeDU2VC1FcVhreWpPS29DSHpTcHNTQmRLbmstUW11aVpuQU9uWUNuYVpFMTAyckFva015ZEo2QzNNM3ktamxLaEFKMnR2WjZuelVFSmlHckR4Mm9tak01UzJuRklTaGE4Q08tYmZXREM?oc=5"
+        },
+        {
+          "title": "Waymo Robotaxi Involved in Serious Two-Vehicle Crash in Los Angeles, One Person Critically Injured",
+          "publisher": "Yahoo",
+          "published": "2026-07-26",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOcWVKN2pIT1lTZk1Yc0EwRjZFZkhaWmRqNXkxMmZQTEd0bERWRW9xMDlnTFVqQkwtMXBTUmpMLWdsMEpZNW9rT0RaNGwxNFd1MTZOdTg3RGxfUmlndDFGREUzNngtODU3UEZ6N2U2T1FhYTFGSjlvZktRRTVuLTVJMDlFaTBRcTc3LS1Xbmx3NnlReUU?oc=5"
+        },
+        {
+          "title": "Woman critically injured in 2-car crash involving Waymo vehicle in Los Angeles, California",
+          "publisher": "ABC7 Bay Area",
+          "published": "2026-07-27",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPQXhhWWtFTFlNazlFeUVyQ05ILWxqbC1JZUY4Z1FkcVRzWjMxTU12cnVvQ1JiY0lURWhxN1dfSHNlaXlNYlp5N2l1WFJNRTMtcUtEVUc1OHpaeFNYTnlmMlFXbWtncVZWMHZ4Wkp5THltcUM2VC1rSFlGV2ItMGs4RmV0T2JyWnN0emZCckFWY1NCZTBRc2xnXzFJVGM2X2hhQ2UzbnNodVVrY2tBZFNyczZPaWltemtWQ1I40gHAAUFVX3lxTE1CbGhSeXotb2FLeExkOUZJYzN2dVNHLTJ1YXJhbmcyRWFqRERxeUpfMV9MaVh5aGhhYUR3SjhscTdCUENHU242MVhqcGRqbUlMOXVZcmU1SFlUaEFmOUJqcWMtOS1Nd3N1TmtLWUpZY2JIMmg2MzREcGpyNXQ1cld4ZE4xUEZnRmh1NFpOajZnZjh5aHhVaUlSemVNWE41eUVOT3NXV2RYbm5IQXF4VFhFc3ZoWk4za0UwZE1lQnlkdg?oc=5"
+        }
+      ]
+    },
+    "c672fc89ae79262": {
+      "report_ids": "30270-16196",
+      "checked": "2026-12-16",
+      "media": [
+        {
+          "title": "Dallas pedestrian killed after being hit by SUV, thrown into Waymo",
+          "publisher": "NBC 5 Dallas-Fort Worth",
+          "published": "2026-08-08",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPNXh2cFlLb1JibDFUblMxSHJGSlVKeDU2X1NtbzYyMk5VRmNTakxVQmJPanBEOWExeXBkaHV0ejFfM3Q0Wkx2RlFhQkZoQ1pQR2k1ak03ZC1kbnlnc1k2SHNjZjh6cWRIT2dBczlGa2Nld0pqRHBDUWdYVGVfT1VBaWJJNGlyallleDEw0gGTAUFVX3lxTE9tT3FiRk5ZM2wtUlFvZkZIUi01NkxzWlB4Y2VJN0ZpUzRpbHczM2o1UUw4QVh2dFV1Nk4zc3o4dF9NOW51bzFUTmE0RDNuVFdnNnFUMHd0WkdrY21ENWljVUtXX2J3bXpJLXRSVkJNS1hoN2tCNUVkRnYxaHFMdjQ5aWxnbXVFUTJabnc5ZXBkUkhjSQ?oc=5"
+        },
+        {
+          "title": "Man dies after being hit by car, causing him to hit Waymo in opposite lane in Dallas, police say",
+          "publisher": "CBS News",
+          "published": "2026-08-08",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOSUFnWHl1ZlBIbHpPZ1VrN1NNQ1cxUlJyNGJpSjdqZERfVFlkTU9sa1JINTlxdExJX2VJNFRkUlF6dnk2U1Jhd3F2alhZaDVwVkxRcXNZWm14bTU3Rnd0RU14LWEtNUlfR0pDY2dkOXlxdlp3bnowSjFGNlFCU25XZFpnbTZsemVHc2gwQUxYRXE?oc=5"
+        },
+        {
+          "title": "SUV hits and kills pedestrian in Dallas, impact throws victim into a Waymo, according to officials",
+          "publisher": "WFAA",
+          "published": "2026-08-08",
+          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPVHoxcG80M2h4c2lfSnlvaUhETnBPV1ZvWkFwNVY5OGhRZkw0VmJ4YmlYSVh3blZIYVZhLWRLekFtNHpuQVJjNUxBYkMxYmxZMHh3VE01Rm1tTVdFMzFKSFdIQXFPR19QNFJvRGd4dDBURVNBeWhLbVdOUmRpUVhUazV4V3ZuYW1rclRlcXJIZGVPQzJNbEJpNDFfRmxVQnNsZXdOS19ZMTgwTkVNT3lHUWdZSFNYQmRXNGM4OWRTYk1wcjJzcG9uU1VSU0tieG9IMWlFX3ZyT0M?oc=5"
+        }
+      ]
     }
   },
-  "checked_at": "2026-12-15",
+  "checked_at": "2026-12-16",
   "note": "Automatic news matches (operator + city + crash terms within the incident window). Unverified; not evidence of fault."
 }
