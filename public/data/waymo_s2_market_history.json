@@ -5,14 +5,21 @@
     "San Francisco Bay Area": "San Francisco, San Mateo, and Santa Clara counties, California",
     "Los Angeles": "Los Angeles County, California",
     "Austin": "Travis County, Texas",
-    "Atlanta": "Fulton and DeKalb counties, Georgia"
+    "Dallas": "Dallas County, Texas",
+    "Houston": "Harris County, Texas",
+    "San Antonio": "Bexar County, Texas",
+    "Atlanta": "Fulton, DeKalb, and Clayton counties, Georgia",
+    "Miami": "Miami-Dade County, Florida",
+    "Orlando": "Orange County, Florida",
+    "Nashville": "Davidson County, Tennessee"
   },
   "vintages": [
     "202506",
     "202509",
     "202512",
     "202603",
-    "202606"
+    "202606",
+    "202609"
   ],
   "markets": {
     "Atlanta": [
@@ -24,9 +31,15 @@
       },
       {
         "vintage_end": "202606",
-        "cumulative_miles": 5783708.0,
-        "incremental_miles_vs_prior_release": 2195967.6,
+        "cumulative_miles": 8624452.7,
+        "incremental_miles_vs_prior_release": 5036712.3,
         "cell_count": 213
+      },
+      {
+        "vintage_end": "202609",
+        "cumulative_miles": 12012636.6,
+        "incremental_miles_vs_prior_release": 3388183.9,
+        "cell_count": 283
       }
     ],
     "Austin": [
@@ -58,7 +71,29 @@
         "vintage_end": "202606",
         "cumulative_miles": 21064489.3,
         "incremental_miles_vs_prior_release": 5275706.5,
-        "cell_count": 268
+        "cell_count": 273
+      },
+      {
+        "vintage_end": "202609",
+        "cumulative_miles": 26911297.8,
+        "incremental_miles_vs_prior_release": 5846808.5,
+        "cell_count": 316
+      }
+    ],
+    "Dallas": [
+      {
+        "vintage_end": "202609",
+        "cumulative_miles": 3550761.5,
+        "incremental_miles_vs_prior_release": 3550761.5,
+        "cell_count": 142
+      }
+    ],
+    "Houston": [
+      {
+        "vintage_end": "202609",
+        "cumulative_miles": 1956810.1,
+        "incremental_miles_vs_prior_release": 1956810.1,
+        "cell_count": 125
       }
     ],
     "Los Angeles": [
@@ -90,7 +125,37 @@
         "vintage_end": "202606",
         "cumulative_miles": 67097806.2,
         "incremental_miles_vs_prior_release": 15282303.0,
-        "cell_count": 312
+        "cell_count": 323
+      },
+      {
+        "vintage_end": "202609",
+        "cumulative_miles": 82460880.0,
+        "incremental_miles_vs_prior_release": 15363073.8,
+        "cell_count": 361
+      }
+    ],
+    "Miami": [
+      {
+        "vintage_end": "202609",
+        "cumulative_miles": 4020127.1,
+        "incremental_miles_vs_prior_release": 4020127.1,
+        "cell_count": 281
+      }
+    ],
+    "Nashville": [
+      {
+        "vintage_end": "202609",
+        "cumulative_miles": 2396040.5,
+        "incremental_miles_vs_prior_release": 2396040.5,
+        "cell_count": 165
+      }
+    ],
+    "Orlando": [
+      {
+        "vintage_end": "202609",
+        "cumulative_miles": 3324505.5,
+        "incremental_miles_vs_prior_release": 3324505.5,
+        "cell_count": 149
       }
     ],
     "Phoenix": [
@@ -122,7 +187,21 @@
         "vintage_end": "202606",
         "cumulative_miles": 92121323.8,
         "incremental_miles_vs_prior_release": 11570323.3,
-        "cell_count": 615
+        "cell_count": 642
+      },
+      {
+        "vintage_end": "202609",
+        "cumulative_miles": 102125626.2,
+        "incremental_miles_vs_prior_release": 10004302.4,
+        "cell_count": 777
+      }
+    ],
+    "San Antonio": [
+      {
+        "vintage_end": "202609",
+        "cumulative_miles": 1237417.1,
+        "incremental_miles_vs_prior_release": 1237417.1,
+        "cell_count": 124
       }
     ],
     "San Francisco Bay Area": [
@@ -154,7 +233,13 @@
         "vintage_end": "202606",
         "cumulative_miles": 82421306.6,
         "incremental_miles_vs_prior_release": 15343180.8,
-        "cell_count": 776
+        "cell_count": 895
+      },
+      {
+        "vintage_end": "202609",
+        "cumulative_miles": 99105556.9,
+        "incremental_miles_vs_prior_release": 16684250.4,
+        "cell_count": 901
       }
     ]
   }
