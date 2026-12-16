@@ -12,7 +12,7 @@ const GROUPS = [
 
 function groupFor(name: string) {
   if (/policy|legislation/.test(name)) return "policy";
-  if (/sgo_|ca_waymo_sgo|cpuc_activity|cpuc_vs_waymo|exposure_rate|av_311|austin_av_reports|sf_311_waymo_s2/.test(name)) return "reporting";
+  if (/sgo_|ca_waymo_sgo|cpuc_activity|cpuc_vs_waymo|exposure_rate|av_311|austin_av_reports|sf_311_waymo_s2|waymo_cell_|waymo_crash_cells|tesla_robotaxi/.test(name)) return "reporting";
   return "operations";
 }
 function labelFor(name: string) {
@@ -34,13 +34,17 @@ function descriptionFor(name: string) {
   if (name === "manufacturer_profiles.json") return "Operator services, approaches, partnerships, and developments.";
   if (name === "operational_domains.json") return "Documented testing and deployment locations.";
   if (name.includes("odd")) return "Service area geometry or its historical record.";
+  if (name === "waymo_cell_cohort_rates.json") return "Waymo crash rates per million miles by S2 cell cohort and quarter, with trends for long-running cells and the matching human benchmark.";
+  if (name === "waymo_cell_crash_rates.csv") return "One row per Waymo S2 cell: market, cohort, miles and crash counts before and after July 2025, and Waymo's per-cell human benchmark.";
+  if (name === "waymo_crash_cells.csv") return "Each crash in Waymo's hub crash list with the S2 cell it was placed in and how; no street addresses or coordinates.";
   if (name.includes("waymo_s2")) return "Waymo S2 activity release or geographic summary; S2 mileage is not an official service boundary.";
   if (name === "state_permit_registry.json" || name === "ma_adt_testing_registry.json") return "Agency permit and testing registry snapshot.";
   return "Derived research dataset used by the Observatory.";
 }
 const files = readdirSync(DATA_DIR).filter(name => FORMATS.has(name.split(".").pop() ?? ""));
 const csvFiles = files.filter(name => name.endsWith(".csv"));
-const datasets = files.filter(name => !name.endsWith(".csv") || name === "sgo_incidents.csv" || name === "sgo_incidents_all_versions.csv");
+const STANDALONE_CSV = new Set(["sgo_incidents.csv", "sgo_incidents_all_versions.csv", "waymo_cell_crash_rates.csv", "waymo_crash_cells.csv"]);
+const datasets = files.filter(name => !name.endsWith(".csv") || STANDALONE_CSV.has(name));
 function companionCsv(name: string) {
   if (name.endsWith(".csv")) return [];
   const stem = name.replace(/\.(json|geojson)$/, "");

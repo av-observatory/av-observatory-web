@@ -102,6 +102,7 @@ jobs:
         run: |
           python3 scripts/refresh-311.py --check
           python3 scripts/build-waymo-explorer.py --check
+          python3 scripts/build-waymo-cell-cohorts.py --check || echo "::warning title=Waymo cell crash rates::waymo_cell_cohort_rates.json is out of date; run scripts/build-waymo-cell-cohorts.py (see DATA_REFRESH.md)"
 
       - name: Validate CSV companions
         run: python3 scripts/export-data-csv.py --check

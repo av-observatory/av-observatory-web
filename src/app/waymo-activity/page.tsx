@@ -2,19 +2,21 @@ import { promises as fs } from "fs";
 import path from "path";
 import Link from "next/link";
 import { WaymoS2Explorer } from "@/components/WaymoS2Explorer";
+import { WaymoCellRates, type WaymoCellCohortData } from "@/components/WaymoCellRates";
 
 async function load<T>(name:string):Promise<T>{
   return JSON.parse(await fs.readFile(path.join(process.cwd(),"public/data",name),"utf8"));
 }
 
 export default async function WaymoActivityPage(){
-  const [cells,vintages,census,marketHistory,operational,geometries]=await Promise.all([
+  const [cells,vintages,census,marketHistory,operational,geometries,cellRates]=await Promise.all([
     load<any>("waymo_s2_latest.geojson"),
     load<any>("waymo_s2_vintage_summary.json"),
     load<any>("waymo_s2_census_2024.json"),
     load<any>("waymo_s2_market_history.json"),
     load<any>("operational_domains.json"),
     load<any>("odd_current_geometries.geojson"),
+    load<WaymoCellCohortData>("waymo_cell_cohort_rates.json"),
   ]);
 
   const uniqueCells=new Set<string>(cells.features.map((f:any)=>String(f.properties.s2_cell)));
@@ -56,5 +58,7 @@ export default async function WaymoActivityPage(){
       <a href={base+"/data/waymo_s2_market_history.json"}>Download market history ↗</a>
       <Link href="/manufacturers">Compare Manufacturers →</Link>
     </div>
+
+    <WaymoCellRates data={cellRates} base={base} />
   </main>;
 }

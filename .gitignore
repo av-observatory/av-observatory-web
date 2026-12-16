@@ -43,3 +43,7 @@ next-env.d.ts
 # local
 .env*.local
 __pycache__/
+
+# Waymo crash geocoder cache: holds location text and coordinates, which are
+# not published. Rebuilt by scripts/geocode-waymo-crashes.py.
+/data-state/waymo_crash_geocodes.json

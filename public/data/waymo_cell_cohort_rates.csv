@@ -1,0 +1,501 @@
+cohort,market,release,cells,miles,outcome,crashes,rate_per_million,ci_low,ci_high,benchmark_rate_per_million
+long_running,All markets,202409,945,7698595.3,police_reported,11,1.429,0.713,2.557,5.282
+long_running,All markets,202409,945,7698595.3,any_injury,2,0.26,0.031,0.938,3.67
+long_running,All markets,202409,945,7698595.3,airbag,2,0.26,0.031,0.938,1.5
+long_running,All markets,202409,945,7698595.3,serious_injury_plus,0,0.0,0.0,0.479,0.213
+long_running,All markets,202409,945,7698595.3,all_reported,80,10.392,8.24,12.933,
+long_running,All markets,202412,945,16365712.8,police_reported,30,1.833,1.237,2.617,4.881
+long_running,All markets,202412,945,16365712.8,any_injury,11,0.672,0.336,1.203,3.362
+long_running,All markets,202412,945,16365712.8,airbag,4,0.244,0.067,0.626,1.39
+long_running,All markets,202412,945,16365712.8,serious_injury_plus,0,0.0,0.0,0.225,0.199
+long_running,All markets,202412,945,16365712.8,all_reported,160,9.777,8.32,11.414,
+long_running,All markets,202503,945,20490035.3,police_reported,29,1.415,0.948,2.033,4.762
+long_running,All markets,202503,945,20490035.3,any_injury,22,1.074,0.673,1.626,3.264
+long_running,All markets,202503,945,20490035.3,airbag,9,0.439,0.201,0.834,1.346
+long_running,All markets,202503,945,20490035.3,serious_injury_plus,1,0.049,0.001,0.272,0.195
+long_running,All markets,202503,945,20490035.3,all_reported,163,7.955,6.781,9.274,
+long_running,All markets,202506,945,22511505.1,police_reported,37,1.644,1.157,2.265,4.467
+long_running,All markets,202506,945,22511505.1,any_injury,9,0.4,0.183,0.759,3.109
+long_running,All markets,202506,945,22511505.1,airbag,9,0.4,0.183,0.759,1.27
+long_running,All markets,202506,945,22511505.1,serious_injury_plus,0,0.0,0.0,0.164,0.191
+long_running,All markets,202506,945,22511505.1,all_reported,176,7.818,6.706,9.062,
+long_running,All markets,202509,945,27307758.0,police_reported,29,1.062,0.711,1.525,4.519
+long_running,All markets,202509,945,27307758.0,any_injury,16,0.586,0.335,0.951,3.215
+long_running,All markets,202509,945,27307758.0,airbag,4,0.146,0.04,0.375,1.287
+long_running,All markets,202509,945,27307758.0,serious_injury_plus,1,0.037,0.001,0.204,0.197
+long_running,All markets,202509,945,27307758.0,all_reported,121,4.431,3.677,5.294,
+long_running,All markets,202512,945,32638814.4,police_reported,41,1.256,0.901,1.704,4.317
+long_running,All markets,202512,945,32638814.4,any_injury,21,0.643,0.398,0.984,3.061
+long_running,All markets,202512,945,32638814.4,airbag,2,0.061,0.007,0.221,1.246
+long_running,All markets,202512,945,32638814.4,serious_injury_plus,0,0.0,0.0,0.113,0.19
+long_running,All markets,202512,945,32638814.4,all_reported,187,5.729,4.938,6.612,
+long_running,All markets,202603,945,34567192.8,police_reported,46,1.331,0.974,1.775,4.279
+long_running,All markets,202603,945,34567192.8,any_injury,23,0.665,0.422,0.998,3.028
+long_running,All markets,202603,945,34567192.8,airbag,18,0.521,0.309,0.823,1.231
+long_running,All markets,202603,945,34567192.8,serious_injury_plus,0,0.0,0.0,0.107,0.186
+long_running,All markets,202603,945,34567192.8,all_reported,182,5.265,4.528,6.088,
+long_running,All markets,202606,945,34803865.9,police_reported,35,1.006,0.7,1.399,4.16
+long_running,All markets,202606,945,34803865.9,any_injury,25,0.718,0.465,1.06,3.011
+long_running,All markets,202606,945,34803865.9,airbag,12,0.345,0.178,0.602,1.188
+long_running,All markets,202606,945,34803865.9,serious_injury_plus,0,0.0,0.0,0.106,0.189
+long_running,All markets,202606,945,34803865.9,all_reported,192,5.517,4.764,6.355,
+long_running,All markets,202609,945,33552786.7,police_reported,24,0.715,0.458,1.064,4.119
+long_running,All markets,202609,945,33552786.7,any_injury,19,0.566,0.341,0.884,3.038
+long_running,All markets,202609,945,33552786.7,airbag,10,0.298,0.143,0.548,1.187
+long_running,All markets,202609,945,33552786.7,serious_injury_plus,0,0.0,0.0,0.11,0.193
+long_running,All markets,202609,945,33552786.7,all_reported,149,4.441,3.756,5.214,
+long_running,Phoenix,202409,606,3773905.5,police_reported,7,1.855,0.746,3.822,5.683
+long_running,Phoenix,202409,606,3773905.5,any_injury,0,0.0,0.0,0.977,2.457
+long_running,Phoenix,202409,606,3773905.5,airbag,1,0.265,0.007,1.476,1.615
+long_running,Phoenix,202409,606,3773905.5,serious_injury_plus,0,0.0,0.0,0.977,0.132
+long_running,Phoenix,202409,606,3773905.5,all_reported,25,6.624,4.287,9.779,
+long_running,Phoenix,202412,606,7476088.9,police_reported,9,1.204,0.55,2.285,5.578
+long_running,Phoenix,202412,606,7476088.9,any_injury,3,0.401,0.083,1.173,2.404
+long_running,Phoenix,202412,606,7476088.9,airbag,1,0.134,0.003,0.745,1.578
+long_running,Phoenix,202412,606,7476088.9,serious_injury_plus,0,0.0,0.0,0.493,0.129
+long_running,Phoenix,202412,606,7476088.9,all_reported,36,4.815,3.373,6.666,
+long_running,Phoenix,202503,606,9192537.8,police_reported,13,1.414,0.753,2.418,5.548
+long_running,Phoenix,202503,606,9192537.8,any_injury,7,0.761,0.306,1.569,2.37
+long_running,Phoenix,202503,606,9192537.8,airbag,3,0.326,0.067,0.954,1.535
+long_running,Phoenix,202503,606,9192537.8,serious_injury_plus,0,0.0,0.0,0.401,0.123
+long_running,Phoenix,202503,606,9192537.8,all_reported,42,4.569,3.293,6.176,
+long_running,Phoenix,202506,606,8897572.3,police_reported,15,1.686,0.944,2.781,5.531
+long_running,Phoenix,202506,606,8897572.3,any_injury,1,0.112,0.003,0.626,2.351
+long_running,Phoenix,202506,606,8897572.3,airbag,4,0.45,0.122,1.151,1.541
+long_running,Phoenix,202506,606,8897572.3,serious_injury_plus,0,0.0,0.0,0.415,0.126
+long_running,Phoenix,202506,606,8897572.3,all_reported,42,4.72,3.402,6.381,
+long_running,Phoenix,202509,606,10145057.5,police_reported,11,1.084,0.541,1.94,5.613
+long_running,Phoenix,202509,606,10145057.5,any_injury,4,0.394,0.107,1.01,2.405
+long_running,Phoenix,202509,606,10145057.5,airbag,1,0.099,0.002,0.549,1.589
+long_running,Phoenix,202509,606,10145057.5,serious_injury_plus,1,0.099,0.002,0.549,0.129
+long_running,Phoenix,202509,606,10145057.5,all_reported,24,2.366,1.516,3.52,
+long_running,Phoenix,202512,606,12015256.0,police_reported,20,1.665,1.017,2.571,5.436
+long_running,Phoenix,202512,606,12015256.0,any_injury,7,0.583,0.234,1.2,2.366
+long_running,Phoenix,202512,606,12015256.0,airbag,2,0.166,0.02,0.601,1.561
+long_running,Phoenix,202512,606,12015256.0,serious_injury_plus,0,0.0,0.0,0.307,0.128
+long_running,Phoenix,202512,606,12015256.0,all_reported,47,3.912,2.874,5.202,
+long_running,Phoenix,202603,606,11998423.3,police_reported,19,1.584,0.953,2.473,5.629
+long_running,Phoenix,202603,606,11998423.3,any_injury,6,0.5,0.184,1.088,2.417
+long_running,Phoenix,202603,606,11998423.3,airbag,8,0.667,0.288,1.314,1.585
+long_running,Phoenix,202603,606,11998423.3,serious_injury_plus,0,0.0,0.0,0.307,0.122
+long_running,Phoenix,202603,606,11998423.3,all_reported,44,3.667,2.665,4.923,
+long_running,Phoenix,202606,606,11174217.5,police_reported,11,0.984,0.491,1.761,5.485
+long_running,Phoenix,202606,606,11174217.5,any_injury,6,0.537,0.197,1.169,2.347
+long_running,Phoenix,202606,606,11174217.5,airbag,2,0.179,0.022,0.647,1.536
+long_running,Phoenix,202606,606,11174217.5,serious_injury_plus,0,0.0,0.0,0.33,0.122
+long_running,Phoenix,202606,606,11174217.5,all_reported,38,3.401,2.407,4.668,
+long_running,Phoenix,202609,606,9858828.3,police_reported,10,1.014,0.486,1.865,5.54
+long_running,Phoenix,202609,606,9858828.3,any_injury,3,0.304,0.063,0.889,2.38
+long_running,Phoenix,202609,606,9858828.3,airbag,3,0.304,0.063,0.889,1.569
+long_running,Phoenix,202609,606,9858828.3,serious_injury_plus,0,0.0,0.0,0.374,0.126
+long_running,Phoenix,202609,606,9858828.3,all_reported,32,3.246,2.22,4.582,
+long_running,San Francisco Bay Area,202409,120,3074912.1,police_reported,3,0.976,0.201,2.851,5.691
+long_running,San Francisco Bay Area,202409,120,3074912.1,any_injury,2,0.65,0.079,2.35,5.698
+long_running,San Francisco Bay Area,202409,120,3074912.1,airbag,1,0.325,0.008,1.812,1.607
+long_running,San Francisco Bay Area,202409,120,3074912.1,serious_injury_plus,0,0.0,0.0,1.2,0.334
+long_running,San Francisco Bay Area,202409,120,3074912.1,all_reported,45,14.635,10.675,19.582,
+long_running,San Francisco Bay Area,202412,120,5702620.0,police_reported,16,2.806,1.604,4.556,5.565
+long_running,San Francisco Bay Area,202412,120,5702620.0,any_injury,4,0.701,0.191,1.796,5.555
+long_running,San Francisco Bay Area,202412,120,5702620.0,airbag,2,0.351,0.042,1.267,1.562
+long_running,San Francisco Bay Area,202412,120,5702620.0,serious_injury_plus,0,0.0,0.0,0.647,0.328
+long_running,San Francisco Bay Area,202412,120,5702620.0,all_reported,89,15.607,12.534,19.206,
+long_running,San Francisco Bay Area,202503,120,6845044.0,police_reported,8,1.169,0.505,2.303,5.508
+long_running,San Francisco Bay Area,202503,120,6845044.0,any_injury,8,1.169,0.505,2.303,5.512
+long_running,San Francisco Bay Area,202503,120,6845044.0,airbag,3,0.438,0.09,1.281,1.554
+long_running,San Francisco Bay Area,202503,120,6845044.0,serious_injury_plus,1,0.146,0.004,0.814,0.332
+long_running,San Francisco Bay Area,202503,120,6845044.0,all_reported,77,11.249,8.878,14.059,
+long_running,San Francisco Bay Area,202506,120,6943364.1,police_reported,15,2.16,1.209,3.563,5.47
+long_running,San Francisco Bay Area,202506,120,6943364.1,any_injury,4,0.576,0.157,1.475,5.48
+long_running,San Francisco Bay Area,202506,120,6943364.1,airbag,5,0.72,0.234,1.681,1.53
+long_running,San Francisco Bay Area,202506,120,6943364.1,serious_injury_plus,0,0.0,0.0,0.531,0.334
+long_running,San Francisco Bay Area,202506,120,6943364.1,all_reported,92,13.25,10.681,16.25,
+long_running,San Francisco Bay Area,202509,120,8866313.6,police_reported,6,0.677,0.248,1.473,5.534
+long_running,San Francisco Bay Area,202509,120,8866313.6,any_injury,6,0.677,0.248,1.473,5.534
+long_running,San Francisco Bay Area,202509,120,8866313.6,airbag,0,0.0,0.0,0.416,1.54
+long_running,San Francisco Bay Area,202509,120,8866313.6,serious_injury_plus,0,0.0,0.0,0.416,0.334
+long_running,San Francisco Bay Area,202509,120,8866313.6,all_reported,56,6.316,4.771,8.202,
+long_running,San Francisco Bay Area,202512,120,9470306.3,police_reported,11,1.162,0.58,2.078,5.539
+long_running,San Francisco Bay Area,202512,120,9470306.3,any_injury,5,0.528,0.171,1.232,5.535
+long_running,San Francisco Bay Area,202512,120,9470306.3,airbag,0,0.0,0.0,0.39,1.573
+long_running,San Francisco Bay Area,202512,120,9470306.3,serious_injury_plus,0,0.0,0.0,0.39,0.325
+long_running,San Francisco Bay Area,202512,120,9470306.3,all_reported,82,8.659,6.886,10.748,
+long_running,San Francisco Bay Area,202603,120,9665614.2,police_reported,11,1.138,0.568,2.036,5.598
+long_running,San Francisco Bay Area,202603,120,9665614.2,any_injury,6,0.621,0.228,1.351,5.58
+long_running,San Francisco Bay Area,202603,120,9665614.2,airbag,4,0.414,0.113,1.06,1.591
+long_running,San Francisco Bay Area,202603,120,9665614.2,serious_injury_plus,0,0.0,0.0,0.382,0.332
+long_running,San Francisco Bay Area,202603,120,9665614.2,all_reported,74,7.656,6.012,9.611,
+long_running,San Francisco Bay Area,202606,120,9942298.8,police_reported,9,0.905,0.414,1.718,5.518
+long_running,San Francisco Bay Area,202606,120,9942298.8,any_injury,8,0.805,0.347,1.585,5.554
+long_running,San Francisco Bay Area,202606,120,9942298.8,airbag,5,0.503,0.163,1.174,1.55
+long_running,San Francisco Bay Area,202606,120,9942298.8,serious_injury_plus,0,0.0,0.0,0.371,0.331
+long_running,San Francisco Bay Area,202606,120,9942298.8,all_reported,74,7.443,5.844,9.344,
+long_running,San Francisco Bay Area,202609,120,9738092.1,police_reported,7,0.719,0.289,1.481,5.602
+long_running,San Francisco Bay Area,202609,120,9738092.1,any_injury,5,0.513,0.167,1.198,5.587
+long_running,San Francisco Bay Area,202609,120,9738092.1,airbag,1,0.103,0.003,0.572,1.583
+long_running,San Francisco Bay Area,202609,120,9738092.1,serious_injury_plus,0,0.0,0.0,0.379,0.333
+long_running,San Francisco Bay Area,202609,120,9738092.1,all_reported,71,7.291,5.694,9.197,
+long_running,Los Angeles,202409,219,849777.7,police_reported,1,1.177,0.03,6.557,2.02
+long_running,Los Angeles,202409,219,849777.7,any_injury,0,0.0,0.0,4.341,1.724
+long_running,Los Angeles,202409,219,849777.7,airbag,0,0.0,0.0,4.341,0.603
+long_running,Los Angeles,202409,219,849777.7,serious_injury_plus,0,0.0,0.0,4.341,0.134
+long_running,Los Angeles,202409,219,849777.7,all_reported,10,11.768,5.643,21.641,
+long_running,Los Angeles,202412,219,3187003.9,police_reported,5,1.569,0.509,3.661,2.02
+long_running,Los Angeles,202412,219,3187003.9,any_injury,4,1.255,0.342,3.214,1.684
+long_running,Los Angeles,202412,219,3187003.9,airbag,1,0.314,0.008,1.748,0.642
+long_running,Los Angeles,202412,219,3187003.9,serious_injury_plus,0,0.0,0.0,1.157,0.133
+long_running,Los Angeles,202412,219,3187003.9,all_reported,35,10.982,7.649,15.273,
+long_running,Los Angeles,202503,219,4452453.5,police_reported,8,1.797,0.776,3.54,1.991
+long_running,Los Angeles,202503,219,4452453.5,any_injury,7,1.572,0.632,3.239,1.653
+long_running,Los Angeles,202503,219,4452453.5,airbag,3,0.674,0.139,1.969,0.637
+long_running,Los Angeles,202503,219,4452453.5,serious_injury_plus,0,0.0,0.0,0.829,0.13
+long_running,Los Angeles,202503,219,4452453.5,all_reported,44,9.882,7.18,13.266,
+long_running,Los Angeles,202506,219,6670568.7,police_reported,7,1.049,0.422,2.162,2.003
+long_running,Los Angeles,202506,219,6670568.7,any_injury,4,0.6,0.163,1.535,1.653
+long_running,Los Angeles,202506,219,6670568.7,airbag,0,0.0,0.0,0.553,0.639
+long_running,Los Angeles,202506,219,6670568.7,serious_injury_plus,0,0.0,0.0,0.553,0.13
+long_running,Los Angeles,202506,219,6670568.7,all_reported,42,6.296,4.538,8.511,
+long_running,Los Angeles,202509,219,8296386.9,police_reported,12,1.446,0.747,2.527,2.098
+long_running,Los Angeles,202509,219,8296386.9,any_injury,6,0.723,0.265,1.574,1.729
+long_running,Los Angeles,202509,219,8296386.9,airbag,3,0.362,0.075,1.057,0.648
+long_running,Los Angeles,202509,219,8296386.9,serious_injury_plus,0,0.0,0.0,0.445,0.133
+long_running,Los Angeles,202509,219,8296386.9,all_reported,41,4.942,3.546,6.704,
+long_running,Los Angeles,202512,219,11153252.1,police_reported,10,0.897,0.43,1.649,2.073
+long_running,Los Angeles,202512,219,11153252.1,any_injury,9,0.807,0.369,1.532,1.709
+long_running,Los Angeles,202512,219,11153252.1,airbag,0,0.0,0.0,0.331,0.63
+long_running,Los Angeles,202512,219,11153252.1,serious_injury_plus,0,0.0,0.0,0.331,0.142
+long_running,Los Angeles,202512,219,11153252.1,all_reported,58,5.2,3.949,6.723,
+long_running,Los Angeles,202603,219,12903155.3,police_reported,16,1.24,0.709,2.014,2.036
+long_running,Los Angeles,202603,219,12903155.3,any_injury,11,0.853,0.426,1.525,1.683
+long_running,Los Angeles,202603,219,12903155.3,airbag,6,0.465,0.171,1.012,0.633
+long_running,Los Angeles,202603,219,12903155.3,serious_injury_plus,0,0.0,0.0,0.286,0.137
+long_running,Los Angeles,202603,219,12903155.3,all_reported,64,4.96,3.82,6.334,
+long_running,Los Angeles,202606,219,13687349.6,police_reported,15,1.096,0.613,1.808,2.075
+long_running,Los Angeles,202606,219,13687349.6,any_injury,11,0.804,0.401,1.438,1.713
+long_running,Los Angeles,202606,219,13687349.6,airbag,5,0.365,0.119,0.852,0.638
+long_running,Los Angeles,202606,219,13687349.6,serious_injury_plus,0,0.0,0.0,0.27,0.142
+long_running,Los Angeles,202606,219,13687349.6,all_reported,80,5.845,4.635,7.274,
+long_running,Los Angeles,202609,219,13955866.2,police_reported,7,0.502,0.202,1.033,2.08
+long_running,Los Angeles,202609,219,13955866.2,any_injury,11,0.788,0.393,1.41,1.723
+long_running,Los Angeles,202609,219,13955866.2,airbag,6,0.43,0.158,0.936,0.641
+long_running,Los Angeles,202609,219,13955866.2,serious_injury_plus,0,0.0,0.0,0.264,0.142
+long_running,Los Angeles,202609,219,13955866.2,all_reported,46,3.296,2.413,4.397,
+added_2024_2025,All markets,202412,21,4442.9,police_reported,0,0.0,0.0,830.288,2.716
+added_2024_2025,All markets,202412,21,4442.9,any_injury,0,0.0,0.0,830.288,1.703
+added_2024_2025,All markets,202412,21,4442.9,airbag,0,0.0,0.0,830.288,0.936
+added_2024_2025,All markets,202412,21,4442.9,serious_injury_plus,0,0.0,0.0,830.288,0.121
+added_2024_2025,All markets,202412,21,4442.9,all_reported,0,0.0,0.0,830.288,
+added_2024_2025,All markets,202503,56,90474.1,police_reported,0,0.0,0.0,40.773,3.871
+added_2024_2025,All markets,202503,56,90474.1,any_injury,0,0.0,0.0,40.773,2.073
+added_2024_2025,All markets,202503,56,90474.1,airbag,0,0.0,0.0,40.773,1.272
+added_2024_2025,All markets,202503,56,90474.1,serious_injury_plus,0,0.0,0.0,40.773,0.078
+added_2024_2025,All markets,202503,56,90474.1,all_reported,0,0.0,0.0,40.773,
+added_2024_2025,All markets,202506,162,1979521.2,police_reported,1,0.505,0.013,2.815,10.935
+added_2024_2025,All markets,202506,162,1979521.2,any_injury,2,1.01,0.122,3.65,6.963
+added_2024_2025,All markets,202506,162,1979521.2,airbag,0,0.0,0.0,1.864,4.67
+added_2024_2025,All markets,202506,162,1979521.2,serious_injury_plus,0,0.0,0.0,1.864,0.247
+added_2024_2025,All markets,202506,162,1979521.2,all_reported,24,12.124,7.768,18.04,
+added_2024_2025,All markets,202509,225,3483844.6,police_reported,5,1.435,0.466,3.349,9.237
+added_2024_2025,All markets,202509,225,3483844.6,any_injury,1,0.287,0.007,1.599,5.968
+added_2024_2025,All markets,202509,225,3483844.6,airbag,0,0.0,0.0,1.059,4.009
+added_2024_2025,All markets,202509,225,3483844.6,serious_injury_plus,0,0.0,0.0,1.059,0.251
+added_2024_2025,All markets,202509,225,3483844.6,all_reported,16,4.593,2.625,7.458,
+added_2024_2025,All markets,202512,225,4812678.6,police_reported,4,0.831,0.226,2.128,8.771
+added_2024_2025,All markets,202512,225,4812678.6,any_injury,2,0.416,0.05,1.501,5.675
+added_2024_2025,All markets,202512,225,4812678.6,airbag,3,0.623,0.129,1.822,3.838
+added_2024_2025,All markets,202512,225,4812678.6,serious_injury_plus,0,0.0,0.0,0.766,0.253
+added_2024_2025,All markets,202512,225,4812678.6,all_reported,25,5.195,3.362,7.668,
+added_2024_2025,All markets,202603,225,5123621.6,police_reported,12,2.342,1.21,4.091,9.291
+added_2024_2025,All markets,202603,225,5123621.6,any_injury,5,0.976,0.317,2.277,6.031
+added_2024_2025,All markets,202603,225,5123621.6,airbag,0,0.0,0.0,0.72,4.082
+added_2024_2025,All markets,202603,225,5123621.6,serious_injury_plus,0,0.0,0.0,0.72,0.276
+added_2024_2025,All markets,202603,225,5123621.6,all_reported,37,7.221,5.085,9.954,
+added_2024_2025,All markets,202606,225,5575290.9,police_reported,3,0.538,0.111,1.573,8.976
+added_2024_2025,All markets,202606,225,5575290.9,any_injury,0,0.0,0.0,0.662,5.785
+added_2024_2025,All markets,202606,225,5575290.9,airbag,0,0.0,0.0,0.662,3.909
+added_2024_2025,All markets,202606,225,5575290.9,serious_injury_plus,0,0.0,0.0,0.662,0.27
+added_2024_2025,All markets,202606,225,5575290.9,all_reported,32,5.74,3.926,8.103,
+added_2024_2025,All markets,202609,225,5938344.4,police_reported,2,0.337,0.041,1.217,8.881
+added_2024_2025,All markets,202609,225,5938344.4,any_injury,1,0.168,0.004,0.938,5.772
+added_2024_2025,All markets,202609,225,5938344.4,airbag,3,0.505,0.104,1.476,3.936
+added_2024_2025,All markets,202609,225,5938344.4,serious_injury_plus,0,0.0,0.0,0.621,0.263
+added_2024_2025,All markets,202609,225,5938344.4,all_reported,27,4.547,2.996,6.615,
+added_2024_2025,Phoenix,202412,10,2.8,police_reported,0,0.0,0.0,1310934.154,1.357
+added_2024_2025,Phoenix,202412,10,2.8,any_injury,0,0.0,0.0,1310934.154,0.222
+added_2024_2025,Phoenix,202412,10,2.8,airbag,0,0.0,0.0,1310934.154,0.252
+added_2024_2025,Phoenix,202412,10,2.8,serious_injury_plus,0,0.0,0.0,1310934.154,0.0
+added_2024_2025,Phoenix,202412,10,2.8,all_reported,0,0.0,0.0,1310934.154,
+added_2024_2025,Phoenix,202503,30,218.7,police_reported,0,0.0,0.0,16863.588,3.568
+added_2024_2025,Phoenix,202503,30,218.7,any_injury,0,0.0,0.0,16863.588,1.362
+added_2024_2025,Phoenix,202503,30,218.7,airbag,0,0.0,0.0,16863.588,1.018
+added_2024_2025,Phoenix,202503,30,218.7,serious_injury_plus,0,0.0,0.0,16863.588,0.059
+added_2024_2025,Phoenix,202503,30,218.7,all_reported,0,0.0,0.0,16863.588,
+added_2024_2025,Phoenix,202506,34,261.5,police_reported,0,0.0,0.0,14108.992,2.875
+added_2024_2025,Phoenix,202506,34,261.5,any_injury,0,0.0,0.0,14108.992,2.269
+added_2024_2025,Phoenix,202506,34,261.5,airbag,0,0.0,0.0,14108.992,0.514
+added_2024_2025,Phoenix,202506,34,261.5,serious_injury_plus,0,0.0,0.0,14108.992,0.012
+added_2024_2025,Phoenix,202506,34,261.5,all_reported,0,0.0,0.0,14108.992,
+added_2024_2025,Phoenix,202509,41,354.8,police_reported,0,0.0,0.0,10398.282,2.114
+added_2024_2025,Phoenix,202509,41,354.8,any_injury,0,0.0,0.0,10398.282,3.004
+added_2024_2025,Phoenix,202509,41,354.8,airbag,0,0.0,0.0,10398.282,0.042
+added_2024_2025,Phoenix,202509,41,354.8,serious_injury_plus,0,0.0,0.0,10398.282,0.005
+added_2024_2025,Phoenix,202509,41,354.8,all_reported,0,0.0,0.0,10398.282,
+added_2024_2025,Phoenix,202512,41,8.5,police_reported,0,0.0,0.0,431964.05,6.967
+added_2024_2025,Phoenix,202512,41,8.5,any_injury,0,0.0,0.0,431964.05,2.376
+added_2024_2025,Phoenix,202512,41,8.5,airbag,0,0.0,0.0,431964.05,1.987
+added_2024_2025,Phoenix,202512,41,8.5,serious_injury_plus,0,0.0,0.0,431964.05,0.067
+added_2024_2025,Phoenix,202512,41,8.5,all_reported,0,0.0,0.0,431964.05,
+added_2024_2025,Phoenix,202603,41,1788.9,police_reported,0,0.0,0.0,2062.132,2.076
+added_2024_2025,Phoenix,202603,41,1788.9,any_injury,0,0.0,0.0,2062.132,3.01
+added_2024_2025,Phoenix,202603,41,1788.9,airbag,0,0.0,0.0,2062.132,0.009
+added_2024_2025,Phoenix,202603,41,1788.9,serious_injury_plus,0,0.0,0.0,2062.132,0.004
+added_2024_2025,Phoenix,202603,41,1788.9,all_reported,0,0.0,0.0,2062.132,
+added_2024_2025,Phoenix,202606,41,74.1,police_reported,0,0.0,0.0,49782.726,1.406
+added_2024_2025,Phoenix,202606,41,74.1,any_injury,0,0.0,0.0,49782.726,0.811
+added_2024_2025,Phoenix,202606,41,74.1,airbag,0,0.0,0.0,49782.726,0.347
+added_2024_2025,Phoenix,202606,41,74.1,serious_injury_plus,0,0.0,0.0,49782.726,0.333
+added_2024_2025,Phoenix,202606,41,74.1,all_reported,0,0.0,0.0,49782.726,
+added_2024_2025,Phoenix,202609,41,9660.4,police_reported,0,0.0,0.0,381.857,4.862
+added_2024_2025,Phoenix,202609,41,9660.4,any_injury,0,0.0,0.0,381.857,1.791
+added_2024_2025,Phoenix,202609,41,9660.4,airbag,0,0.0,0.0,381.857,1.318
+added_2024_2025,Phoenix,202609,41,9660.4,serious_injury_plus,0,0.0,0.0,381.857,0.037
+added_2024_2025,Phoenix,202609,41,9660.4,all_reported,0,0.0,0.0,381.857,
+added_2024_2025,San Francisco Bay Area,202503,3,45490.5,police_reported,0,0.0,0.0,81.091,1.77
+added_2024_2025,San Francisco Bay Area,202503,3,45490.5,any_injury,0,0.0,0.0,81.091,0.988
+added_2024_2025,San Francisco Bay Area,202503,3,45490.5,airbag,0,0.0,0.0,81.091,0.353
+added_2024_2025,San Francisco Bay Area,202503,3,45490.5,serious_injury_plus,0,0.0,0.0,81.091,0.036
+added_2024_2025,San Francisco Bay Area,202503,3,45490.5,all_reported,0,0.0,0.0,81.091,
+added_2024_2025,San Francisco Bay Area,202506,3,52667.6,police_reported,1,18.987,0.481,105.789,1.671
+added_2024_2025,San Francisco Bay Area,202506,3,52667.6,any_injury,0,0.0,0.0,70.041,0.835
+added_2024_2025,San Francisco Bay Area,202506,3,52667.6,airbag,0,0.0,0.0,70.041,0.288
+added_2024_2025,San Francisco Bay Area,202506,3,52667.6,serious_injury_plus,0,0.0,0.0,70.041,0.03
+added_2024_2025,San Francisco Bay Area,202506,3,52667.6,all_reported,1,18.987,0.481,105.789,
+added_2024_2025,San Francisco Bay Area,202509,3,61690.4,police_reported,0,0.0,0.0,59.797,1.646
+added_2024_2025,San Francisco Bay Area,202509,3,61690.4,any_injury,0,0.0,0.0,59.797,0.827
+added_2024_2025,San Francisco Bay Area,202509,3,61690.4,airbag,0,0.0,0.0,59.797,0.284
+added_2024_2025,San Francisco Bay Area,202509,3,61690.4,serious_injury_plus,0,0.0,0.0,59.797,0.029
+added_2024_2025,San Francisco Bay Area,202509,3,61690.4,all_reported,0,0.0,0.0,59.797,
+added_2024_2025,San Francisco Bay Area,202512,3,63717.4,police_reported,0,0.0,0.0,57.894,1.912
+added_2024_2025,San Francisco Bay Area,202512,3,63717.4,any_injury,0,0.0,0.0,57.894,1.075
+added_2024_2025,San Francisco Bay Area,202512,3,63717.4,airbag,0,0.0,0.0,57.894,0.392
+added_2024_2025,San Francisco Bay Area,202512,3,63717.4,serious_injury_plus,0,0.0,0.0,57.894,0.04
+added_2024_2025,San Francisco Bay Area,202512,3,63717.4,all_reported,0,0.0,0.0,57.894,
+added_2024_2025,San Francisco Bay Area,202603,3,71212.8,police_reported,1,14.042,0.356,78.239,2.043
+added_2024_2025,San Francisco Bay Area,202603,3,71212.8,any_injury,0,0.0,0.0,51.801,1.271
+added_2024_2025,San Francisco Bay Area,202603,3,71212.8,airbag,0,0.0,0.0,51.801,0.474
+added_2024_2025,San Francisco Bay Area,202603,3,71212.8,serious_injury_plus,0,0.0,0.0,51.801,0.049
+added_2024_2025,San Francisco Bay Area,202603,3,71212.8,all_reported,2,28.085,3.401,101.452,
+added_2024_2025,San Francisco Bay Area,202606,3,60289.0,police_reported,0,0.0,0.0,61.187,1.072
+added_2024_2025,San Francisco Bay Area,202606,3,60289.0,any_injury,0,0.0,0.0,61.187,0.267
+added_2024_2025,San Francisco Bay Area,202606,3,60289.0,airbag,0,0.0,0.0,61.187,0.042
+added_2024_2025,San Francisco Bay Area,202606,3,60289.0,serious_injury_plus,0,0.0,0.0,61.187,0.004
+added_2024_2025,San Francisco Bay Area,202606,3,60289.0,all_reported,0,0.0,0.0,61.187,
+added_2024_2025,San Francisco Bay Area,202609,3,83844.7,police_reported,0,0.0,0.0,43.997,1.677
+added_2024_2025,San Francisco Bay Area,202609,3,83844.7,any_injury,0,0.0,0.0,43.997,1.003
+added_2024_2025,San Francisco Bay Area,202609,3,83844.7,airbag,0,0.0,0.0,43.997,0.355
+added_2024_2025,San Francisco Bay Area,202609,3,83844.7,serious_injury_plus,0,0.0,0.0,43.997,0.036
+added_2024_2025,San Francisco Bay Area,202609,3,83844.7,all_reported,0,0.0,0.0,43.997,
+added_2024_2025,Los Angeles,202412,11,4440.1,police_reported,0,0.0,0.0,830.815,2.717
+added_2024_2025,Los Angeles,202412,11,4440.1,any_injury,0,0.0,0.0,830.815,1.704
+added_2024_2025,Los Angeles,202412,11,4440.1,airbag,0,0.0,0.0,830.815,0.937
+added_2024_2025,Los Angeles,202412,11,4440.1,serious_injury_plus,0,0.0,0.0,830.815,0.121
+added_2024_2025,Los Angeles,202412,11,4440.1,all_reported,0,0.0,0.0,830.815,
+added_2024_2025,Los Angeles,202503,23,44764.8,police_reported,0,0.0,0.0,82.406,6.008
+added_2024_2025,Los Angeles,202503,23,44764.8,any_injury,0,0.0,0.0,82.406,3.179
+added_2024_2025,Los Angeles,202503,23,44764.8,airbag,0,0.0,0.0,82.406,2.208
+added_2024_2025,Los Angeles,202503,23,44764.8,serious_injury_plus,0,0.0,0.0,82.406,0.121
+added_2024_2025,Los Angeles,202503,23,44764.8,all_reported,0,0.0,0.0,82.406,
+added_2024_2025,Los Angeles,202506,31,103981.9,police_reported,0,0.0,0.0,35.476,5.061
+added_2024_2025,Los Angeles,202506,31,103981.9,any_injury,0,0.0,0.0,35.476,2.831
+added_2024_2025,Los Angeles,202506,31,103981.9,airbag,0,0.0,0.0,35.476,1.923
+added_2024_2025,Los Angeles,202506,31,103981.9,serious_injury_plus,0,0.0,0.0,35.476,0.111
+added_2024_2025,Los Angeles,202506,31,103981.9,all_reported,0,0.0,0.0,35.476,
+added_2024_2025,Los Angeles,202509,85,710881.9,police_reported,2,2.813,0.341,10.163,3.47
+added_2024_2025,Los Angeles,202509,85,710881.9,any_injury,0,0.0,0.0,5.189,2.224
+added_2024_2025,Los Angeles,202509,85,710881.9,airbag,0,0.0,0.0,5.189,1.3
+added_2024_2025,Los Angeles,202509,85,710881.9,serious_injury_plus,0,0.0,0.0,5.189,0.184
+added_2024_2025,Los Angeles,202509,85,710881.9,all_reported,5,7.034,2.284,16.414,
+added_2024_2025,Los Angeles,202512,85,1305435.1,police_reported,0,0.0,0.0,2.826,3.29
+added_2024_2025,Los Angeles,202512,85,1305435.1,any_injury,0,0.0,0.0,2.826,2.149
+added_2024_2025,Los Angeles,202512,85,1305435.1,airbag,0,0.0,0.0,2.826,1.233
+added_2024_2025,Los Angeles,202512,85,1305435.1,serious_injury_plus,0,0.0,0.0,2.826,0.186
+added_2024_2025,Los Angeles,202512,85,1305435.1,all_reported,6,4.596,1.687,10.004,
+added_2024_2025,Los Angeles,202603,85,1028101.0,police_reported,3,2.918,0.602,8.528,3.364
+added_2024_2025,Los Angeles,202603,85,1028101.0,any_injury,2,1.945,0.236,7.027,2.166
+added_2024_2025,Los Angeles,202603,85,1028101.0,airbag,0,0.0,0.0,3.588,1.271
+added_2024_2025,Los Angeles,202603,85,1028101.0,serious_injury_plus,0,0.0,0.0,3.588,0.189
+added_2024_2025,Los Angeles,202603,85,1028101.0,all_reported,8,7.781,3.359,15.332,
+added_2024_2025,Los Angeles,202606,85,1444695.6,police_reported,0,0.0,0.0,2.553,3.199
+added_2024_2025,Los Angeles,202606,85,1444695.6,any_injury,0,0.0,0.0,2.553,2.098
+added_2024_2025,Los Angeles,202606,85,1444695.6,airbag,0,0.0,0.0,2.553,1.202
+added_2024_2025,Los Angeles,202606,85,1444695.6,serious_injury_plus,0,0.0,0.0,2.553,0.185
+added_2024_2025,Los Angeles,202606,85,1444695.6,all_reported,3,2.077,0.428,6.069,
+added_2024_2025,Los Angeles,202609,85,1339460.9,police_reported,1,0.747,0.019,4.16,3.462
+added_2024_2025,Los Angeles,202609,85,1339460.9,any_injury,1,0.747,0.019,4.16,2.176
+added_2024_2025,Los Angeles,202609,85,1339460.9,airbag,2,1.493,0.181,5.394,1.313
+added_2024_2025,Los Angeles,202609,85,1339460.9,serious_injury_plus,0,0.0,0.0,2.754,0.185
+added_2024_2025,Los Angeles,202609,85,1339460.9,all_reported,7,5.226,2.101,10.768,
+added_2024_2025,Austin,202506,94,1822610.2,police_reported,0,0.0,0.0,2.024,11.539
+added_2024_2025,Austin,202506,94,1822610.2,any_injury,2,1.097,0.133,3.964,7.376
+added_2024_2025,Austin,202506,94,1822610.2,airbag,0,0.0,0.0,2.024,4.954
+added_2024_2025,Austin,202506,94,1822610.2,serious_injury_plus,0,0.0,0.0,2.024,0.261
+added_2024_2025,Austin,202506,94,1822610.2,all_reported,23,12.619,8.0,18.935,
+added_2024_2025,Austin,202509,96,2710917.5,police_reported,3,1.107,0.228,3.234,10.922
+added_2024_2025,Austin,202509,96,2710917.5,any_injury,1,0.369,0.009,2.055,7.067
+added_2024_2025,Austin,202509,96,2710917.5,airbag,0,0.0,0.0,1.361,4.805
+added_2024_2025,Austin,202509,96,2710917.5,serious_injury_plus,0,0.0,0.0,1.361,0.274
+added_2024_2025,Austin,202509,96,2710917.5,all_reported,11,4.058,2.026,7.26,
+added_2024_2025,Austin,202512,96,3443517.6,police_reported,4,1.162,0.316,2.974,10.976
+added_2024_2025,Austin,202512,96,3443517.6,any_injury,2,0.581,0.07,2.098,7.097
+added_2024_2025,Austin,202512,96,3443517.6,airbag,3,0.871,0.18,2.546,4.889
+added_2024_2025,Austin,202512,96,3443517.6,serious_injury_plus,0,0.0,0.0,1.071,0.283
+added_2024_2025,Austin,202512,96,3443517.6,all_reported,19,5.518,3.322,8.616,
+added_2024_2025,Austin,202603,96,4022518.9,police_reported,8,1.989,0.859,3.919,10.938
+added_2024_2025,Austin,202603,96,4022518.9,any_injury,3,0.746,0.154,2.18,7.104
+added_2024_2025,Austin,202603,96,4022518.9,airbag,0,0.0,0.0,0.917,4.867
+added_2024_2025,Austin,202603,96,4022518.9,serious_injury_plus,0,0.0,0.0,0.917,0.303
+added_2024_2025,Austin,202603,96,4022518.9,all_reported,27,6.712,4.423,9.766,
+added_2024_2025,Austin,202606,96,4070232.2,police_reported,3,0.737,0.152,2.154,11.142
+added_2024_2025,Austin,202606,96,4070232.2,any_injury,0,0.0,0.0,0.906,7.175
+added_2024_2025,Austin,202606,96,4070232.2,airbag,0,0.0,0.0,0.906,4.926
+added_2024_2025,Austin,202606,96,4070232.2,serious_injury_plus,0,0.0,0.0,0.906,0.304
+added_2024_2025,Austin,202606,96,4070232.2,all_reported,29,7.125,4.772,10.233,
+added_2024_2025,Austin,202609,96,4505378.5,police_reported,1,0.222,0.006,1.237,10.636
+added_2024_2025,Austin,202609,96,4505378.5,any_injury,0,0.0,0.0,0.819,6.94
+added_2024_2025,Austin,202609,96,4505378.5,airbag,1,0.222,0.006,1.237,4.789
+added_2024_2025,Austin,202609,96,4505378.5,serious_injury_plus,0,0.0,0.0,0.819,0.29
+added_2024_2025,Austin,202609,96,4505378.5,all_reported,20,4.439,2.712,6.856,
+added_2025_2026,All markets,202512,137,935931.8,police_reported,0,0.0,0.0,3.941,6.469
+added_2025_2026,All markets,202512,137,935931.8,any_injury,0,0.0,0.0,3.941,4.543
+added_2025_2026,All markets,202512,137,935931.8,airbag,0,0.0,0.0,3.941,3.082
+added_2025_2026,All markets,202512,137,935931.8,serious_injury_plus,0,0.0,0.0,3.941,0.293
+added_2025_2026,All markets,202512,137,935931.8,all_reported,2,2.137,0.259,7.719,
+added_2025_2026,All markets,202603,730,4168699.3,police_reported,5,1.199,0.389,2.799,3.844
+added_2025_2026,All markets,202603,730,4168699.3,any_injury,1,0.24,0.006,1.337,2.696
+added_2025_2026,All markets,202603,730,4168699.3,airbag,0,0.0,0.0,0.885,1.426
+added_2025_2026,All markets,202603,730,4168699.3,serious_injury_plus,0,0.0,0.0,0.885,0.149
+added_2025_2026,All markets,202603,730,4168699.3,all_reported,18,4.318,2.559,6.824,
+added_2025_2026,All markets,202606,1003,11018867.7,police_reported,9,0.817,0.373,1.551,19.453
+added_2025_2026,All markets,202606,1003,11018867.7,any_injury,2,0.182,0.022,0.656,7.574
+added_2025_2026,All markets,202606,1003,11018867.7,airbag,2,0.182,0.022,0.656,3.239
+added_2025_2026,All markets,202606,1003,11018867.7,serious_injury_plus,0,0.0,0.0,0.335,0.265
+added_2025_2026,All markets,202606,1003,11018867.7,all_reported,47,4.265,3.134,5.672,
+added_2025_2026,All markets,202609,1003,11213865.7,police_reported,6,0.535,0.196,1.165,13.871
+added_2025_2026,All markets,202609,1003,11213865.7,any_injury,4,0.357,0.097,0.913,6.073
+added_2025_2026,All markets,202609,1003,11213865.7,airbag,3,0.268,0.055,0.782,2.757
+added_2025_2026,All markets,202609,1003,11213865.7,serious_injury_plus,0,0.0,0.0,0.329,0.218
+added_2025_2026,All markets,202609,1003,11213865.7,all_reported,37,3.299,2.323,4.548,
+added_2025_2026,Phoenix,202512,6,65.9,police_reported,0,0.0,0.0,56004.438,2.807
+added_2025_2026,Phoenix,202512,6,65.9,any_injury,0,0.0,0.0,56004.438,0.985
+added_2025_2026,Phoenix,202512,6,65.9,airbag,0,0.0,0.0,56004.438,0.671
+added_2025_2026,Phoenix,202512,6,65.9,serious_injury_plus,0,0.0,0.0,56004.438,0.268
+added_2025_2026,Phoenix,202512,6,65.9,all_reported,0,0.0,0.0,56004.438,
+added_2025_2026,Phoenix,202603,20,639.9,police_reported,0,0.0,0.0,5764.555,1.641
+added_2025_2026,Phoenix,202603,20,639.9,any_injury,0,0.0,0.0,5764.555,0.471
+added_2025_2026,Phoenix,202603,20,639.9,airbag,0,0.0,0.0,5764.555,0.321
+added_2025_2026,Phoenix,202603,20,639.9,serious_injury_plus,0,0.0,0.0,5764.555,0.128
+added_2025_2026,Phoenix,202603,20,639.9,all_reported,0,0.0,0.0,5764.555,
+added_2025_2026,Phoenix,202606,22,42295.2,police_reported,0,0.0,0.0,87.218,0.0
+added_2025_2026,Phoenix,202606,22,42295.2,any_injury,0,0.0,0.0,87.218,0.0
+added_2025_2026,Phoenix,202606,22,42295.2,airbag,0,0.0,0.0,87.218,0.0
+added_2025_2026,Phoenix,202606,22,42295.2,serious_injury_plus,0,0.0,0.0,87.218,0.0
+added_2025_2026,Phoenix,202606,22,42295.2,all_reported,0,0.0,0.0,87.218,
+added_2025_2026,Phoenix,202609,22,33382.4,police_reported,0,0.0,0.0,110.504,0.438
+added_2025_2026,Phoenix,202609,22,33382.4,any_injury,0,0.0,0.0,110.504,0.174
+added_2025_2026,Phoenix,202609,22,33382.4,airbag,0,0.0,0.0,110.504,0.175
+added_2025_2026,Phoenix,202609,22,33382.4,serious_injury_plus,0,0.0,0.0,110.504,0.018
+added_2025_2026,Phoenix,202609,22,33382.4,all_reported,0,0.0,0.0,110.504,
+added_2025_2026,San Francisco Bay Area,202603,492,3141702.0,police_reported,4,1.273,0.347,3.26,2.968
+added_2025_2026,San Francisco Bay Area,202603,492,3141702.0,any_injury,0,0.0,0.0,1.174,2.034
+added_2025_2026,San Francisco Bay Area,202603,492,3141702.0,airbag,0,0.0,0.0,1.174,0.866
+added_2025_2026,San Francisco Bay Area,202603,492,3141702.0,serious_injury_plus,0,0.0,0.0,1.174,0.101
+added_2025_2026,San Francisco Bay Area,202603,492,3141702.0,all_reported,11,3.501,1.748,6.265,
+added_2025_2026,San Francisco Bay Area,202606,580,4698517.8,police_reported,2,0.426,0.052,1.538,2.73
+added_2025_2026,San Francisco Bay Area,202606,580,4698517.8,any_injury,0,0.0,0.0,0.785,1.985
+added_2025_2026,San Francisco Bay Area,202606,580,4698517.8,airbag,0,0.0,0.0,0.785,0.848
+added_2025_2026,San Francisco Bay Area,202606,580,4698517.8,serious_injury_plus,0,0.0,0.0,0.785,0.107
+added_2025_2026,San Francisco Bay Area,202606,580,4698517.8,all_reported,13,2.767,1.473,4.731,
+added_2025_2026,San Francisco Bay Area,202609,580,6562781.9,police_reported,3,0.457,0.094,1.336,3.333
+added_2025_2026,San Francisco Bay Area,202609,580,6562781.9,any_injury,0,0.0,0.0,0.562,2.669
+added_2025_2026,San Francisco Bay Area,202609,580,6562781.9,airbag,0,0.0,0.0,0.562,1.324
+added_2025_2026,San Francisco Bay Area,202609,580,6562781.9,serious_injury_plus,0,0.0,0.0,0.562,0.113
+added_2025_2026,San Francisco Bay Area,202609,580,6562781.9,all_reported,12,1.828,0.945,3.194,
+added_2025_2026,Los Angeles,202512,13,2892.3,police_reported,0,0.0,0.0,1275.425,9.194
+added_2025_2026,Los Angeles,202512,13,2892.3,any_injury,0,0.0,0.0,1275.425,5.102
+added_2025_2026,Los Angeles,202512,13,2892.3,airbag,0,0.0,0.0,1275.425,3.265
+added_2025_2026,Los Angeles,202512,13,2892.3,serious_injury_plus,0,0.0,0.0,1275.425,0.158
+added_2025_2026,Los Angeles,202512,13,2892.3,all_reported,0,0.0,0.0,1275.425,
+added_2025_2026,Los Angeles,202603,22,1733.6,police_reported,0,0.0,0.0,2127.875,9.149
+added_2025_2026,Los Angeles,202603,22,1733.6,any_injury,0,0.0,0.0,2127.875,5.082
+added_2025_2026,Los Angeles,202603,22,1733.6,airbag,0,0.0,0.0,2127.875,3.253
+added_2025_2026,Los Angeles,202603,22,1733.6,serious_injury_plus,0,0.0,0.0,2127.875,0.155
+added_2025_2026,Los Angeles,202603,22,1733.6,all_reported,1,576.835,14.604,3213.919,
+added_2025_2026,Los Angeles,202606,25,22339.2,police_reported,0,0.0,0.0,165.13,1.5
+added_2025_2026,Los Angeles,202606,25,22339.2,any_injury,0,0.0,0.0,165.13,0.832
+added_2025_2026,Los Angeles,202606,25,22339.2,airbag,0,0.0,0.0,165.13,0.533
+added_2025_2026,Los Angeles,202606,25,22339.2,serious_injury_plus,0,0.0,0.0,165.13,0.025
+added_2025_2026,Los Angeles,202606,25,22339.2,all_reported,0,0.0,0.0,165.13,
+added_2025_2026,Los Angeles,202609,25,14317.2,police_reported,0,0.0,0.0,257.653,2.883
+added_2025_2026,Los Angeles,202609,25,14317.2,any_injury,0,0.0,0.0,257.653,1.617
+added_2025_2026,Los Angeles,202609,25,14317.2,airbag,0,0.0,0.0,257.653,1.039
+added_2025_2026,Los Angeles,202609,25,14317.2,serious_injury_plus,0,0.0,0.0,257.653,0.052
+added_2025_2026,Los Angeles,202609,25,14317.2,all_reported,0,0.0,0.0,257.653,
+added_2025_2026,Austin,202512,118,932973.6,police_reported,0,0.0,0.0,3.954,6.461
+added_2025_2026,Austin,202512,118,932973.6,any_injury,0,0.0,0.0,3.954,4.542
+added_2025_2026,Austin,202512,118,932973.6,airbag,0,0.0,0.0,3.954,3.082
+added_2025_2026,Austin,202512,118,932973.6,serious_injury_plus,0,0.0,0.0,3.954,0.294
+added_2025_2026,Austin,202512,118,932973.6,all_reported,2,2.144,0.26,7.744,
+added_2025_2026,Austin,202603,196,1024623.8,police_reported,1,0.976,0.025,5.438,6.541
+added_2025_2026,Austin,202603,196,1024623.8,any_injury,1,0.976,0.025,5.438,4.741
+added_2025_2026,Austin,202603,196,1024623.8,airbag,0,0.0,0.0,3.6,3.155
+added_2025_2026,Austin,202603,196,1024623.8,serious_injury_plus,0,0.0,0.0,3.6,0.298
+added_2025_2026,Austin,202603,196,1024623.8,all_reported,6,5.856,2.149,12.746,
+added_2025_2026,Austin,202606,208,1220194.1,police_reported,2,1.639,0.199,5.921,6.626
+added_2025_2026,Austin,202606,208,1220194.1,any_injury,0,0.0,0.0,3.023,4.712
+added_2025_2026,Austin,202606,208,1220194.1,airbag,1,0.82,0.021,4.566,3.148
+added_2025_2026,Austin,202606,208,1220194.1,serious_injury_plus,0,0.0,0.0,3.023,0.302
+added_2025_2026,Austin,202606,208,1220194.1,all_reported,12,9.835,5.082,17.179,
+added_2025_2026,Austin,202609,208,1308192.1,police_reported,2,1.529,0.185,5.523,6.521
+added_2025_2026,Austin,202609,208,1308192.1,any_injury,2,1.529,0.185,5.523,4.609
+added_2025_2026,Austin,202609,208,1308192.1,airbag,2,1.529,0.185,5.523,3.074
+added_2025_2026,Austin,202609,208,1308192.1,serious_injury_plus,0,0.0,0.0,2.82,0.292
+added_2025_2026,Austin,202609,208,1308192.1,all_reported,8,6.115,2.64,12.05,
+added_2025_2026,Atlanta,202606,168,5035521.4,police_reported,5,0.993,0.322,2.317,39.085
+added_2025_2026,Atlanta,202606,168,5035521.4,any_injury,2,0.397,0.048,1.435,13.804
+added_2025_2026,Atlanta,202606,168,5035521.4,airbag,1,0.199,0.005,1.106,5.628
+added_2025_2026,Atlanta,202606,168,5035521.4,serious_injury_plus,0,0.0,0.0,0.733,0.413
+added_2025_2026,Atlanta,202606,168,5035521.4,all_reported,22,4.369,2.738,6.615,
+added_2025_2026,Atlanta,202609,168,3295192.1,police_reported,1,0.303,0.008,1.691,37.972
+added_2025_2026,Atlanta,202609,168,3295192.1,any_injury,2,0.607,0.074,2.192,13.514
+added_2025_2026,Atlanta,202609,168,3295192.1,airbag,1,0.303,0.008,1.691,5.522
+added_2025_2026,Atlanta,202609,168,3295192.1,serious_injury_plus,0,0.0,0.0,1.119,0.402
+added_2025_2026,Atlanta,202609,168,3295192.1,all_reported,17,5.159,3.005,8.26,
+added_2026,All markets,202609,275,404998.5,police_reported,0,0.0,0.0,9.108,4.845
+added_2026,All markets,202609,275,404998.5,any_injury,0,0.0,0.0,9.108,2.101
+added_2026,All markets,202609,275,404998.5,airbag,0,0.0,0.0,9.108,0.946
+added_2026,All markets,202609,275,404998.5,serious_injury_plus,0,0.0,0.0,9.108,0.089
+added_2026,All markets,202609,275,404998.5,all_reported,0,0.0,0.0,9.108,
+added_2026,Phoenix,202609,15,20502.7,police_reported,0,0.0,0.0,179.922,0.0
+added_2026,Phoenix,202609,15,20502.7,any_injury,0,0.0,0.0,179.922,0.0
+added_2026,Phoenix,202609,15,20502.7,airbag,0,0.0,0.0,179.922,0.0
+added_2026,Phoenix,202609,15,20502.7,serious_injury_plus,0,0.0,0.0,179.922,0.0
+added_2026,Phoenix,202609,15,20502.7,all_reported,0,0.0,0.0,179.922,
+added_2026,San Francisco Bay Area,202609,202,297034.3,police_reported,0,0.0,0.0,12.419,0.387
+added_2026,San Francisco Bay Area,202609,202,297034.3,any_injury,0,0.0,0.0,12.419,0.432
+added_2026,San Francisco Bay Area,202609,202,297034.3,airbag,0,0.0,0.0,12.419,0.17
+added_2026,San Francisco Bay Area,202609,202,297034.3,serious_injury_plus,0,0.0,0.0,12.419,0.018
+added_2026,San Francisco Bay Area,202609,202,297034.3,all_reported,0,0.0,0.0,12.419,
+added_2026,Los Angeles,202609,9,16905.0,police_reported,0,0.0,0.0,218.212,0.001
+added_2026,Los Angeles,202609,9,16905.0,any_injury,0,0.0,0.0,218.212,0.0
+added_2026,Los Angeles,202609,9,16905.0,airbag,0,0.0,0.0,218.212,0.0
+added_2026,Los Angeles,202609,9,16905.0,serious_injury_plus,0,0.0,0.0,218.212,0.0
+added_2026,Los Angeles,202609,9,16905.0,all_reported,0,0.0,0.0,218.212,
+added_2026,Austin,202609,4,3518.2,police_reported,0,0.0,0.0,1048.524,0.0
+added_2026,Austin,202609,4,3518.2,any_injury,0,0.0,0.0,1048.524,0.0
+added_2026,Austin,202609,4,3518.2,airbag,0,0.0,0.0,1048.524,0.0
+added_2026,Austin,202609,4,3518.2,serious_injury_plus,0,0.0,0.0,1048.524,0.0
+added_2026,Austin,202609,4,3518.2,all_reported,0,0.0,0.0,1048.524,
+added_2026,Atlanta,202609,45,67038.3,police_reported,0,0.0,0.0,55.026,27.555
+added_2026,Atlanta,202609,45,67038.3,any_injury,0,0.0,0.0,55.026,10.78
+added_2026,Atlanta,202609,45,67038.3,airbag,0,0.0,0.0,55.026,4.961
+added_2026,Atlanta,202609,45,67038.3,serious_injury_plus,0,0.0,0.0,55.026,0.462
+added_2026,Atlanta,202609,45,67038.3,all_reported,0,0.0,0.0,55.026,

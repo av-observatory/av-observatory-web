@@ -71,6 +71,18 @@ def main():
                 for market, rows in data["markets"].items()
                 for row in rows
             ), output)
+        elif stem == "waymo_cell_cohort_rates":
+            export(stem + ".csv", ({"cohort": series["cohort"], "market": series["market"], "release": row["release"],
+                                    "cells": row["cells"], "miles": row["miles"], "outcome": outcome, **values}
+                for series in data["series"] for row in series["rows"]
+                for outcome, values in row["outcomes"].items()), output)
+            export(stem + "_trends.csv", ({"cohort": t["cohort"], "market": t["market"], "outcome": t["outcome"],
+                **{f"{kind}_{field}": (t[kind] or {}).get(field)
+                   for kind in ("within_cell_trend", "within_cell_trend_excluding_latest", "trend")
+                   for field in ("annual_pct_change", "ci_low", "ci_high", "crashes")},
+                **{f"last4_vs_prior4_{field}": (t["last4_vs_prior4"] or {}).get(field)
+                   for field in ("ratio", "ci_low", "ci_high", "count_recent", "count_prior", "benchmark_mix_ratio")}}
+                for t in data["trends"]), output)
         elif stem == "policy_tracker":
             for key in ("federal", "federal_oversight", "states", "state_events", "city_events"):
                 export(stem + "_" + key + ".csv", data[key], output)

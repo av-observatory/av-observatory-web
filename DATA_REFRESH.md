@@ -12,6 +12,16 @@
 
 The parent repository's pipeline discovers each new Waymo Safety Impact S2 file and syncs `waymo_s2_benchmark.csv` and `waymo_s2_state_summary.json` here. The map files are then built from that table with `python3 scripts/build-waymo-s2-vintages.py` (add `--vintage YYYYMM` to rebuild an earlier release, e.g. after Waymo re-issues a file as `_v2`). It writes `waymo_s2_<vintage>.csv/.geojson`, `waymo_s2_latest.*`, and `waymo_s2_vintage_summary.json`; only the newest file per release is used, and `incremental_miles` compares each cell with its last earlier appearance. Then run `build-waymo-explorer.py` and `export-data-csv.py`, and verify with `build-waymo-s2-vintages.py --check`. Census context and market history need census.gov downloads: run the **Build S2 Census context** workflow, whose checks name the expected latest release. A release that adds counties also needs them in `COUNTIES` in `build-s2-census.py` and in `marketNameForFeature` in `src/components/WaymoS2Explorer.tsx`.
 
+## Waymo crash rates by S2 cell
+
+The Waymo tab's crash-rate analysis joins Waymo's hub crash list (CSV2, which gives a street address or intersection for each SGO report) to S2 miles. When Waymo publishes a new hub release:
+
+1. `python3 scripts/geocode-waymo-crashes.py --csv2 "<CSV2 URL or file>" --release YYYYMM --overture-cache <dir>` places each crash in an S2 cell using Overture Maps roads and addresses (needs `pyarrow` and `shapely`; downloads each county from Overture's public S3 bucket once). It writes `public/data/waymo_crash_cells.csv` with the cell and match method only. Its cache, `data-state/waymo_crash_geocodes.json`, holds location text and coordinates and is git-ignored. County search areas come from the per-release S2 files, so new counties need no code change.
+2. `python3 scripts/build-waymo-cell-cohorts.py` writes `waymo_cell_cohort_rates.json` and `waymo_cell_crash_rates.csv`. It uses S2 releases up to the crash list's release, so a new S2 file alone does not change it. New counties need a market in `MARKETS`.
+3. `python3 scripts/export-data-csv.py`, then `build-waymo-cell-cohorts.py --check`. The Pages build reports a warning, not a failure, when the analysis is stale.
+
+The parent repository's Waymo discovery archives CSV1 to CSV3 under `raw/Waymo_hub/` alongside CSV4.
+
 ## Waymo map
 
 `python3 scripts/build-waymo-explorer.py` takes the latest reviewed S2 GeoJSON snapshot and generates both `public/data/waymo_s2_explorer.csv` and the standalone `public/waymo-s2-explorer/index.html`. The HTML embeds its starting CSV and requires network access only for Leaflet, PapaParse, and the OpenStreetMap map tiles. Rows with the same S2 Cell in multiple counties have their mileage summed for one polygon, and county names are retained. The Level 13 geometry decoder lives in the single HTML file without an S2 CDN. Run `python3 scripts/build-waymo-explorer.py --check` before publishing. The CSV and other top-level `public/data` files are included in the parent repository's R2 snapshot.
