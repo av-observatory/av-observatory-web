@@ -176,7 +176,7 @@
       "status": "under_review",
       "date": "2026-03-16",
       "source_url": "https://www.federalregister.gov/d/2026-05024",
-      "verified_at": "2026-09-23",
+      "verified_at": "2026-12-17",
       "fmvss": [
         "102"
       ],
@@ -204,7 +204,7 @@
       "status": "under_review",
       "date": "2026-03-16",
       "source_url": "https://www.federalregister.gov/d/2026-05023",
-      "verified_at": "2026-09-23",
+      "verified_at": "2026-12-17",
       "fmvss": [
         "103",
         "104"
@@ -233,7 +233,7 @@
       "status": "under_review",
       "date": "2026-04-01",
       "source_url": "https://www.federalregister.gov/d/2026-06254",
-      "verified_at": "2026-09-23",
+      "verified_at": "2026-12-17",
       "fmvss": [
         "110"
       ],
@@ -261,7 +261,7 @@
       "status": "under_review",
       "date": "2026-06-26",
       "source_url": "https://www.federalregister.gov/d/2026-12981",
-      "verified_at": "2026-09-23",
+      "verified_at": "2026-12-17",
       "fmvss": [
         "135"
       ],
@@ -3885,6 +3885,24 @@
       "summary_quality": "manual_primary_source_verified",
       "summary_reviewed_at": "2026-12-03",
       "editorial_status": "verified"
+    },
+    {
+      "id": "auto-ok-hb2297-2025",
+      "level": "state",
+      "jurisdiction": "Oklahoma",
+      "title": "HB 2297: engaged automated driving system treated as the driver",
+      "summary": "Oklahoma HB 2297 (2025), a driver-license bill, adds a provision that when an automated driving system is engaged on a motor vehicle it is considered the driver or operator for assessing compliance with traffic and motor vehicle laws and is considered licensed to operate the vehicle. The bill became law without the Governor's signature on May 8, 2025; the enrolled text sets an effective date of November 1, 2025.",
+      "takeaway": "Oklahoma HB 2297 (2025), a driver-license bill, adds a provision that when an automated driving system is engaged on a motor vehicle it is considered the driver or operator for assessing compliance with traffic and motor vehicle laws and is considered licensed to operate the vehicle. The bill became law without the Governor's signature on May 8, 2025; the enrolled text sets an effective date of November 1, 2025.",
+      "instrument": "legislation",
+      "status": "historical_status_unverified",
+      "date": "2025-05-08",
+      "source_url": "https://www.oklegislature.gov/BillInfo.aspx?Bill=hb2297&Session=2500",
+      "verified_at": "2026-12-17",
+      "state": "OK",
+      "source_label": "Oklahoma Legislature, HB 2297 (2025)",
+      "source_tier": "auto",
+      "review_status": "auto_collected",
+      "date_precision": "day"
     }
   ],
   "city_events": [
