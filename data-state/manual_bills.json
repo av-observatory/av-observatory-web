@@ -458,5 +458,81 @@
     "source_url": "https://lis.virginia.gov/bill-details/20261/SB320/text/CHAP0180",
     "repository_url": "https://lis.virginia.gov/bill-details/20261/SB320/text/CHAP0180",
     "source_feed": "manual_official"
+  },
+  {
+    "id": "mo-hb211-2027r",
+    "jurisdiction": "MO",
+    "number": "HB 211",
+    "title": "Establishes certain requirements relating to the operation of autonomous vehicles",
+    "summary": "Prefiled for the 2027 session. As introduced, the bill amends section 304.012, RSMo, and enacts the Autonomous Vehicle Public Safety Act (new section 304.975). Per the official bill text, it would require a licensed human operator who can monitor and intervene to be physically present in autonomous vehicles used to carry goods or passengers in commerce, and would condition registration of an autonomous vehicle on meeting state and federal motor vehicle standards. No committee has been assigned and no hearing is scheduled.",
+    "takeaway": "Prefiled Missouri bill that would require a licensed human operator in autonomous vehicles used in commerce.",
+    "source_summary": "Official Missouri House bill record (documents.house.mo.gov) and introduced bill text 0836H.01I.",
+    "summary_method": "Auto-collected from the official legislature record; no figures taken from news coverage",
+    "summary_quality": "reviewed_substantive",
+    "summary_reviewed_at": "2026-12-17",
+    "status": "introduced",
+    "measure_type": "bill",
+    "last_action_date": "2026-12-01",
+    "last_action": "Prefiled (H)",
+    "session": "2027",
+    "progress_stage": "introduced",
+    "stage_dates": {
+      "introduced": "2026-12-01"
+    },
+    "hearings": [],
+    "source_url": "https://house.mo.gov/bill.aspx?bill=HB211&year=2027&code=R",
+    "repository_url": "https://house.mo.gov/bill.aspx?bill=HB211&year=2027&code=R"
+  },
+  {
+    "id": "tn-hb0022-115",
+    "jurisdiction": "TN",
+    "number": "HB 22",
+    "title": "AN ACT to amend Tennessee Code Annotated, Title 7; Title 55; Title 65 and Title 67, relative to autonomous vehicles.",
+    "summary": "As introduced, the bill would require the owner of a vehicle operated on Tennessee streets and highways with an automated driving system engaged to register the vehicle, obtain a Tennessee certificate of registration and registration plate, and pay the same fees as for conventionally operated vehicles. The official page notes the summary is not complete. Filed for introduction on November 30, 2026; no committee referral is listed yet.",
+    "takeaway": "Filed Tennessee bill that would require registration and the same fees for vehicles operated with an automated driving system.",
+    "source_summary": "Official Tennessee General Assembly bill page (115th General Assembly).",
+    "summary_method": "Auto-collected from the official legislature record; no figures taken from news coverage",
+    "summary_quality": "reviewed_substantive",
+    "summary_reviewed_at": "2026-12-17",
+    "status": "introduced",
+    "measure_type": "bill",
+    "last_action_date": "2026-11-30",
+    "last_action": "Filed for introduction",
+    "session": "115th General Assembly",
+    "progress_stage": "introduced",
+    "stage_dates": {
+      "introduced": "2026-11-30"
+    },
+    "hearings": [],
+    "source_url": "https://wapp.capitol.tn.gov/apps/BillInfo/Default.aspx?BillNumber=HB0022&GA=115",
+    "repository_url": "https://wapp.capitol.tn.gov/apps/BillInfo/Default.aspx?BillNumber=HB0022&GA=115"
+  },
+  {
+    "id": "ok-hb2297-2025r",
+    "jurisdiction": "OK",
+    "number": "HB 2297",
+    "title": "Driver licenses; requiring Service Oklahoma enter into certain agreement with Ireland; effective date.",
+    "summary": "A bill with a driver-license title that adds a provision on automated driving systems. Per the enrolled text, when an automated driving system (as defined in Section 1701 of Title 47) installed on a motor vehicle is engaged, it is considered the driver or operator for assessing compliance with traffic and motor vehicle laws and is considered licensed to operate the vehicle. It passed the House 82-3 and the Senate 44-0 and became law without the Governor's signature on May 8, 2025, effective November 1, 2025.",
+    "takeaway": "Oklahoma law treats an engaged automated driving system as the driver for traffic-law compliance; the provision sits in a driver-license bill.",
+    "source_summary": "Official Oklahoma Legislature bill page and enrolled text.",
+    "summary_method": "Auto-collected from the official legislature record; no figures taken from news coverage",
+    "summary_quality": "reviewed_substantive",
+    "summary_reviewed_at": "2026-12-17",
+    "status": "enacted",
+    "measure_type": "bill",
+    "last_action_date": "2025-05-08",
+    "last_action": "Became law without the Governor's signature.",
+    "session": "2025",
+    "progress_stage": "law",
+    "stage_dates": {
+      "introduced": "2025-02-03",
+      "floor": "2025-03-17",
+      "passed_legislature": "2025-04-30",
+      "executive": "2025-05-01",
+      "law": "2025-05-08"
+    },
+    "hearings": [],
+    "source_url": "https://www.oklegislature.gov/BillInfo.aspx?Bill=hb2297&Session=2500",
+    "repository_url": "https://www.oklegislature.gov/BillInfo.aspx?Bill=hb2297&Session=2500"
   }
 ]
