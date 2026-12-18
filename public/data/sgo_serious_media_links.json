@@ -259,6 +259,6 @@
       ]
     }
   },
-  "checked_at": "2026-12-17",
+  "checked_at": "2026-12-18",
   "note": "Automatic news matches (operator + city + crash terms within the incident window). Unverified; not evidence of fault."
 }
