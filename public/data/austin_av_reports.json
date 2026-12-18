@@ -7,15 +7,15 @@
   "source_api": "https://services.arcgis.com/0L95CJ0VTaxqcmED/arcgis/rest/services/TPW_AV_Incidents_Reports_view/FeatureServer/0/query",
   "selection": "Austin's public TPW AV incident feature layer. Resident complaints are exactly Type=Resident Feedback (case-insensitive); other Type values are city department or responder reports and are kept separate.",
   "limitations": "Austin compiles unvalidated reports received from residents, City departments, and other sources, including 311. The Resident Feedback label does not prove every record entered via 311. This series differs from San Francisco's dedicated 311 AV category and their raw counts should not be compared as rates. Reports dated after the refresh date are excluded. Public narrative and precise location are omitted from Observatory exports.",
-  "total_city_reports": 369,
+  "total_city_reports": 377,
   "blank_source_rows_excluded": 1,
   "future_source_rows_excluded": 1,
-  "resident_feedback_count": 164,
-  "latest_reported_date": "2026-12-07",
+  "resident_feedback_count": 170,
+  "latest_reported_date": "2026-12-16",
   "reporter_types": [
     {
       "type": "Resident Feedback",
-      "reports": 163
+      "reports": 169
     },
     {
       "type": "APD",
@@ -23,11 +23,11 @@
     },
     {
       "type": "City Employee",
-      "reports": 44
+      "reports": 45
     },
     {
       "type": "AFD",
-      "reports": 38
+      "reports": 39
     },
     {
       "type": "AISD Police",
@@ -181,17 +181,21 @@
     },
     {
       "month": "2026-11",
-      "resident_feedback": 6
+      "resident_feedback": 7
+    },
+    {
+      "month": "2026-12",
+      "resident_feedback": 5
     }
   ],
   "resident_issues": [
     {
       "issue": "Safety Concern",
-      "resident_feedback": 60
+      "resident_feedback": 62
     },
     {
       "issue": "Nuisance",
-      "resident_feedback": 58
+      "resident_feedback": 61
     },
     {
       "issue": "Near Miss",
@@ -199,7 +203,7 @@
     },
     {
       "issue": "Blocking Traffic",
-      "resident_feedback": 17
+      "resident_feedback": 18
     },
     {
       "issue": "Collision",
@@ -4452,6 +4456,18 @@
       "source_url": "https://services.arcgis.com/0L95CJ0VTaxqcmED/arcgis/rest/services/TPW_AV_Incidents_Reports_view/FeatureServer/0/404"
     },
     {
+      "id": "ATX-411",
+      "source_id": "411",
+      "market": "Austin",
+      "state": "TX",
+      "reported_date": "2026-11-12",
+      "month": "2026-11",
+      "reporter_type": "Resident Feedback",
+      "issue": "Safety Concern",
+      "operator": "Tesla",
+      "source_url": "https://services.arcgis.com/0L95CJ0VTaxqcmED/arcgis/rest/services/TPW_AV_Incidents_Reports_view/FeatureServer/0/411"
+    },
+    {
       "id": "ATX-384",
       "source_id": "384",
       "market": "Austin",
@@ -4642,6 +4658,90 @@
       "issue": "Near Miss",
       "operator": "Waymo",
       "source_url": "https://services.arcgis.com/0L95CJ0VTaxqcmED/arcgis/rest/services/TPW_AV_Incidents_Reports_view/FeatureServer/0/401"
+    },
+    {
+      "id": "ATX-410",
+      "source_id": "410",
+      "market": "Austin",
+      "state": "TX",
+      "reported_date": "2026-12-09",
+      "month": "2026-12",
+      "reporter_type": "Resident Feedback",
+      "issue": "Nuisance",
+      "operator": "Tesla",
+      "source_url": "https://services.arcgis.com/0L95CJ0VTaxqcmED/arcgis/rest/services/TPW_AV_Incidents_Reports_view/FeatureServer/0/410"
+    },
+    {
+      "id": "ATX-407",
+      "source_id": "407",
+      "market": "Austin",
+      "state": "TX",
+      "reported_date": "2026-12-14",
+      "month": "2026-12",
+      "reporter_type": "City Employee",
+      "issue": "Nuisance",
+      "operator": "Tesla",
+      "source_url": "https://services.arcgis.com/0L95CJ0VTaxqcmED/arcgis/rest/services/TPW_AV_Incidents_Reports_view/FeatureServer/0/407"
+    },
+    {
+      "id": "ATX-408",
+      "source_id": "408",
+      "market": "Austin",
+      "state": "TX",
+      "reported_date": "2026-12-14",
+      "month": "2026-12",
+      "reporter_type": "Resident Feedback",
+      "issue": "Safety Concern",
+      "operator": "Zoox",
+      "source_url": "https://services.arcgis.com/0L95CJ0VTaxqcmED/arcgis/rest/services/TPW_AV_Incidents_Reports_view/FeatureServer/0/408"
+    },
+    {
+      "id": "ATX-409",
+      "source_id": "409",
+      "market": "Austin",
+      "state": "TX",
+      "reported_date": "2026-12-14",
+      "month": "2026-12",
+      "reporter_type": "Resident Feedback",
+      "issue": "Nuisance",
+      "operator": "Zoox",
+      "source_url": "https://services.arcgis.com/0L95CJ0VTaxqcmED/arcgis/rest/services/TPW_AV_Incidents_Reports_view/FeatureServer/0/409"
+    },
+    {
+      "id": "ATX-412",
+      "source_id": "412",
+      "market": "Austin",
+      "state": "TX",
+      "reported_date": "2026-12-14",
+      "month": "2026-12",
+      "reporter_type": "AFD",
+      "issue": "Nuisance",
+      "operator": "Waymo",
+      "source_url": "https://services.arcgis.com/0L95CJ0VTaxqcmED/arcgis/rest/services/TPW_AV_Incidents_Reports_view/FeatureServer/0/412"
+    },
+    {
+      "id": "ATX-405",
+      "source_id": "405",
+      "market": "Austin",
+      "state": "TX",
+      "reported_date": "2026-12-16",
+      "month": "2026-12",
+      "reporter_type": "Resident Feedback",
+      "issue": "Nuisance",
+      "operator": "Tesla",
+      "source_url": "https://services.arcgis.com/0L95CJ0VTaxqcmED/arcgis/rest/services/TPW_AV_Incidents_Reports_view/FeatureServer/0/405"
+    },
+    {
+      "id": "ATX-406",
+      "source_id": "406",
+      "market": "Austin",
+      "state": "TX",
+      "reported_date": "2026-12-16",
+      "month": "2026-12",
+      "reporter_type": "Resident Feedback",
+      "issue": "Blocking Traffic",
+      "operator": "Zoox",
+      "source_url": "https://services.arcgis.com/0L95CJ0VTaxqcmED/arcgis/rest/services/TPW_AV_Incidents_Reports_view/FeatureServer/0/406"
     }
   ]
 }

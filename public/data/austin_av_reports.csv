@@ -352,6 +352,7 @@ ATX-381,381,Austin,TX,2026-10-29,2026-10,Resident Feedback,Nuisance,Waymo,https:
 ATX-388,388,Austin,TX,2026-11-10,2026-11,APD,Blocking Traffic,Tesla,https://services.arcgis.com/0L95CJ0VTaxqcmED/arcgis/rest/services/TPW_AV_Incidents_Reports_view/FeatureServer/0/388
 ATX-403,403,Austin,TX,2026-11-10,2026-11,Resident Feedback,Nuisance,Waymo,https://services.arcgis.com/0L95CJ0VTaxqcmED/arcgis/rest/services/TPW_AV_Incidents_Reports_view/FeatureServer/0/403
 ATX-404,404,Austin,TX,2026-11-10,2026-11,Resident Feedback,Nuisance,Tesla,https://services.arcgis.com/0L95CJ0VTaxqcmED/arcgis/rest/services/TPW_AV_Incidents_Reports_view/FeatureServer/0/404
+ATX-411,411,Austin,TX,2026-11-12,2026-11,Resident Feedback,Safety Concern,Tesla,https://services.arcgis.com/0L95CJ0VTaxqcmED/arcgis/rest/services/TPW_AV_Incidents_Reports_view/FeatureServer/0/411
 ATX-384,384,Austin,TX,2026-11-19,2026-11,Resident Feedback,Nuisance,Tesla,https://services.arcgis.com/0L95CJ0VTaxqcmED/arcgis/rest/services/TPW_AV_Incidents_Reports_view/FeatureServer/0/384
 ATX-393,393,Austin,TX,2026-11-19,2026-11,AFD,Blocking Traffic,Waymo,https://services.arcgis.com/0L95CJ0VTaxqcmED/arcgis/rest/services/TPW_AV_Incidents_Reports_view/FeatureServer/0/393
 ATX-396,396,Austin,TX,2026-11-19,2026-11,APD,Blocking Traffic,Tesla,https://services.arcgis.com/0L95CJ0VTaxqcmED/arcgis/rest/services/TPW_AV_Incidents_Reports_view/FeatureServer/0/396
@@ -368,3 +369,10 @@ ATX-398,398,Austin,TX,2026-12-04,2026-12,APD,Blocking Traffic,Tesla,https://serv
 ATX-399,399,Austin,TX,2026-12-04,2026-12,APD,Blocking Traffic,Waymo,https://services.arcgis.com/0L95CJ0VTaxqcmED/arcgis/rest/services/TPW_AV_Incidents_Reports_view/FeatureServer/0/399
 ATX-400,400,Austin,TX,2026-12-05,2026-12,APD,Safety Concern,Waymo,https://services.arcgis.com/0L95CJ0VTaxqcmED/arcgis/rest/services/TPW_AV_Incidents_Reports_view/FeatureServer/0/400
 ATX-401,401,Austin,TX,2026-12-07,2026-12,City Employee,Near Miss,Waymo,https://services.arcgis.com/0L95CJ0VTaxqcmED/arcgis/rest/services/TPW_AV_Incidents_Reports_view/FeatureServer/0/401
+ATX-410,410,Austin,TX,2026-12-09,2026-12,Resident Feedback,Nuisance,Tesla,https://services.arcgis.com/0L95CJ0VTaxqcmED/arcgis/rest/services/TPW_AV_Incidents_Reports_view/FeatureServer/0/410
+ATX-407,407,Austin,TX,2026-12-14,2026-12,City Employee,Nuisance,Tesla,https://services.arcgis.com/0L95CJ0VTaxqcmED/arcgis/rest/services/TPW_AV_Incidents_Reports_view/FeatureServer/0/407
+ATX-408,408,Austin,TX,2026-12-14,2026-12,Resident Feedback,Safety Concern,Zoox,https://services.arcgis.com/0L95CJ0VTaxqcmED/arcgis/rest/services/TPW_AV_Incidents_Reports_view/FeatureServer/0/408
+ATX-409,409,Austin,TX,2026-12-14,2026-12,Resident Feedback,Nuisance,Zoox,https://services.arcgis.com/0L95CJ0VTaxqcmED/arcgis/rest/services/TPW_AV_Incidents_Reports_view/FeatureServer/0/409
+ATX-412,412,Austin,TX,2026-12-14,2026-12,AFD,Nuisance,Waymo,https://services.arcgis.com/0L95CJ0VTaxqcmED/arcgis/rest/services/TPW_AV_Incidents_Reports_view/FeatureServer/0/412
+ATX-405,405,Austin,TX,2026-12-16,2026-12,Resident Feedback,Nuisance,Tesla,https://services.arcgis.com/0L95CJ0VTaxqcmED/arcgis/rest/services/TPW_AV_Incidents_Reports_view/FeatureServer/0/405
+ATX-406,406,Austin,TX,2026-12-16,2026-12,Resident Feedback,Blocking Traffic,Zoox,https://services.arcgis.com/0L95CJ0VTaxqcmED/arcgis/rest/services/TPW_AV_Incidents_Reports_view/FeatureServer/0/406
