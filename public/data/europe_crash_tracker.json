@@ -626,8 +626,17 @@
     }
   ],
   "country_scope_note": "Coverage registry includes sovereign states conventionally treated as wholly or partly European, plus Kosovo. Inclusion in the registry is geographic/editorial and does not imply EU membership or a position on political status.",
-  "media_watch_checked_at": "2026-12-17",
+  "media_watch_checked_at": "2026-12-18",
   "media_watch": [
+    {
+      "title": "Tesla a plus que doublé la carte de ses robotaxis. Un accident l'a réduite",
+      "publisher": "Business Model Analyst",
+      "published": "2026-12-17",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQT2lQZ0JBREtkeXJIVEpma1RaWjE0VURTVU9UVEtVRjhxVWdCazkxNjRfVVltZHRRQ3QwNVVaT19oWFh2b2txWFE3OTBCS3BGQ3BfSWMxQmlfdURjcHhzREFTRVlpNThXUFFGZmZvVXBjcVJqNUZ3UU5nR1AxRWtVaTRRcDBzWEtzQWtoSVRrWGt6azBtX3VxeGxMVjVCdw?oc=5",
+      "query_language": "fr",
+      "first_seen": "2026-12-18",
+      "status": "unverified media headline; not counted as a crash"
+    },
     {
       "title": "Responsabilité en cas d’accident, modèle économique, cadre réglementaire… Qu’est-ce qui bloque encore pour les voitures autonomes",
       "publisher": "Le Parisien",
