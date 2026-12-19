@@ -626,8 +626,17 @@
     }
   ],
   "country_scope_note": "Coverage registry includes sovereign states conventionally treated as wholly or partly European, plus Kosovo. Inclusion in the registry is geographic/editorial and does not imply EU membership or a position on political status.",
-  "media_watch_checked_at": "2026-12-18",
+  "media_watch_checked_at": "2026-12-19",
   "media_watch": [
+    {
+      "title": "Qui paie si une voiture autonome provoque un accident ? La réponse très claire de cet assureur va faire débat",
+      "publisher": "Caradisiac",
+      "published": "2026-12-18",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOb1NJOTN4ZWh2U1ZNR2FKSEZHNE91cDVDNTNRcXRiOS1pWUFZNE9UM0lGdTB0bERFZVU5eWRtWmJjcXdxTldheEU4TTdRT3JhRl9FV1Zlc1c4VVhXYWlobm50Z1BWeG1fZUdodVhPZDd4VVpSbkNxYzhuT1RNTzkwX1hMblFKNHlTV1FhNmtOVVhEZFFiemwxaVRLVlhmaENnZmpzZFFaR2NEWVI4ZktHRVhpWWZvQTNaVkd2cC1YU19ra2hjc2tSaVVLRG5aWlI3c3FsbklPNk9fZHNEM1E?oc=5",
+      "query_language": "fr",
+      "first_seen": "2026-12-19",
+      "status": "unverified media headline; not counted as a crash"
+    },
     {
       "title": "Tesla a plus que doublé la carte de ses robotaxis. Un accident l'a réduite",
       "publisher": "Business Model Analyst",
@@ -635,6 +644,15 @@
       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQT2lQZ0JBREtkeXJIVEpma1RaWjE0VURTVU9UVEtVRjhxVWdCazkxNjRfVVltZHRRQ3QwNVVaT19oWFh2b2txWFE3OTBCS3BGQ3BfSWMxQmlfdURjcHhzREFTRVlpNThXUFFGZmZvVXBjcVJqNUZ3UU5nR1AxRWtVaTRRcDBzWEtzQWtoSVRrWGt6azBtX3VxeGxMVjVCdw?oc=5",
       "query_language": "fr",
       "first_seen": "2026-12-18",
+      "status": "unverified media headline; not counted as a crash"
+    },
+    {
+      "title": "Tesla Cybercab crash in Texas comes amid robotaxi expansion",
+      "publisher": "TechCrunch",
+      "published": "2026-12-17",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOOXdfeWFqWnp3ejZWR0NHczVnaHFnNnNMQm1GdDVjR0pWekhtX01hLTZNb1IzMC1ZS191TVJZSTNob284RWVScFNDZFlCcGFMNlNZdjc2QlJTeDdYLUplVms4YVZzZGJYX3BqYXVFc2dKWTVKQV9BaUZrMTk2R2U2OHk0ZDl6M2cxU3U0ZTh4WTJiek84QllKcVpB?oc=5",
+      "query_language": "en-GB",
+      "first_seen": "2026-12-19",
       "status": "unverified media headline; not counted as a crash"
     },
     {
