@@ -450,6 +450,7 @@
  },
  "ma-s-2257-193rd": {
   "checked": "2026-10-18",
+  "error": "TimeoutError/TimeoutError",
   "hash": "fec31a682d1ffe926fc0e2a9a6b50c01eaae4cef886be6845528fed22022e507",
   "last_action": "Senate: Accompanied a study order, see S2774",
   "last_action_date": "2025-12-04",
@@ -479,6 +480,7 @@
  },
  "ma-sd-1341-193rd": {
   "checked": "2026-10-18",
+  "error": "TimeoutError/TimeoutError",
   "hash": "2e860812c63aa08afa30b4a4b4ea8d0011b10d86af7e40d22c8aeb28533d585e",
   "url": "https://malegislature.gov/Bills/194/SD1341"
  },
@@ -499,7 +501,7 @@
   "last_action_date": "2026-02-12",
   "progress_stage": "committee",
   "status": "introduced",
-  "url": "https://mgaleg.maryland.gov/mgawebsite/Legislation/Details/hb1256?ys=2026RS"
+  "url": "https://mgaleg.maryland.gov/mgawebsite/Legislation/Details/hb1256?ys=2026RS&search=True"
  },
  "md-hb-1295-2026": {
   "checked": "2026-11-16",
