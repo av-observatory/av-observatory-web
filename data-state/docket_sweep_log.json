@@ -19,9 +19,9 @@
   "unreadable": "official-site search returned no AV bill pages (searched 0 pages)"
  },
  "AR": {
-  "attempted": "2026-12-18",
+  "attempted": "2026-12-19",
   "searched": 0,
-  "unreadable": "official-site search returned no AV bill pages (searched 0 pages)"
+  "unreadable": "official site blocked by session network policy (HTTP 403 / connection rejected); not checked"
  },
  "AZ": {
   "attempted": "2026-12-18",
@@ -46,9 +46,12 @@
   "unreadable": "official-site search returned no AV bill pages (searched 0 pages)"
  },
  "CO": {
-  "attempted": "2026-12-18",
+  "attempted": "2026-12-19",
   "searched": 0,
-  "unreadable": "official-site search returned no AV bill pages (searched 0 pages)"
+  "sources_read": [
+   "https://leg.colorado.gov/bill-search?search_api_fulltext=autonomous+vehicle"
+  ],
+  "unreadable": "official-site full-text bill search is not usable through the fetch tool (results not rendered/ignored query); sweep could not be completed, checked date left unchanged"
  },
  "CT": {
   "attempted": "2026-12-18",
@@ -64,9 +67,10 @@
   "unreadable": "official-site search returned no AV bill pages (searched 0 pages)"
  },
  "DE": {
-  "attempted": "2026-12-18",
+  "attempted": "2026-12-19",
   "searched": 0,
-  "unreadable": "official-site search returned no AV bill pages (searched 0 pages)"
+  "sources_read": [],
+  "unreadable": "official-site full-text bill search is not usable through the fetch tool (results not rendered/ignored query); sweep could not be completed, checked date left unchanged"
  },
  "FL": {
   "attempted": "2026-12-18",
@@ -90,9 +94,9 @@
   "unreadable": "official-site search returned no AV bill pages (searched 0 pages)"
  },
  "HI": {
-  "attempted": "2026-12-18",
+  "attempted": "2026-12-19",
   "searched": 0,
-  "unreadable": "official-site search returned no AV bill pages (searched 0 pages)"
+  "unreadable": "official site blocked by session network policy (HTTP 403 / connection rejected); not checked"
  },
  "IA": {
   "attempted": "2026-12-18",
@@ -116,9 +120,9 @@
   "unreadable": "official-site search returned no AV bill pages (searched 0 pages)"
  },
  "IL": {
-  "attempted": "2026-12-18",
+  "attempted": "2026-12-19",
   "searched": 0,
-  "unreadable": "official-site search returned no AV bill pages (searched 0 pages)"
+  "unreadable": "official site blocked by session network policy (HTTP 403 / connection rejected); not checked"
  },
  "IN": {
   "attempted": "2026-12-18",
@@ -134,9 +138,9 @@
   "unreadable": "official-site search returned no AV bill pages (searched 0 pages)"
  },
  "KY": {
-  "attempted": "2026-12-18",
+  "attempted": "2026-12-19",
   "searched": 0,
-  "unreadable": "official-site search returned no AV bill pages (searched 0 pages)"
+  "unreadable": "official site blocked by session network policy (HTTP 403 / connection rejected); not checked"
  },
  "LA": {
   "attempted": "2026-12-18",
@@ -157,9 +161,10 @@
   "unreadable": "official-site search returned no AV bill pages (searched 3 pages)"
  },
  "MD": {
-  "attempted": "2026-12-18",
+  "attempted": "2026-12-19",
   "searched": 0,
-  "unreadable": "official-site search returned no AV bill pages (searched 0 pages)"
+  "sources_read": [],
+  "unreadable": "official-site full-text bill search is not usable through the fetch tool (results not rendered/ignored query); sweep could not be completed, checked date left unchanged"
  },
  "ME": {
   "attempted": "2026-12-18",
@@ -177,9 +182,12 @@
   "unreadable": "official-site search returned no AV bill pages (searched 0 pages)"
  },
  "MN": {
-  "attempted": "2026-12-18",
+  "attempted": "2026-12-19",
   "searched": 0,
-  "unreadable": "official-site search returned no AV bill pages (searched 0 pages)"
+  "sources_read": [
+   "https://www.revisor.mn.gov/search/?search=autonomous+vehicle&content=bills"
+  ],
+  "unreadable": "official-site full-text bill search is not usable through the fetch tool (results not rendered/ignored query); sweep could not be completed, checked date left unchanged"
  },
  "MO": {
   "attempted": "2026-12-18",
@@ -200,9 +208,10 @@
   "unreadable": "official-site search returned no AV bill pages (searched 0 pages)"
  },
  "MT": {
-  "attempted": "2026-12-18",
+  "attempted": "2026-12-19",
   "searched": 0,
-  "unreadable": "official-site search returned no AV bill pages (searched 0 pages)"
+  "sources_read": [],
+  "unreadable": "official-site full-text bill search is not usable through the fetch tool (results not rendered/ignored query); sweep could not be completed, checked date left unchanged"
  },
  "NC": {
   "attempted": "2026-12-18",
@@ -222,9 +231,10 @@
   "unreadable": "official-site search returned no AV bill pages (searched 0 pages)"
  },
  "NE": {
-  "attempted": "2026-12-18",
+  "attempted": "2026-12-19",
   "searched": 0,
-  "unreadable": "official-site search returned no AV bill pages (searched 0 pages)"
+  "sources_read": [],
+  "unreadable": "official-site full-text bill search is not usable through the fetch tool (results not rendered/ignored query); sweep could not be completed, checked date left unchanged"
  },
  "NH": {
   "attempted": "2026-12-18",
@@ -242,9 +252,10 @@
   "unreadable": "official-site search returned no AV bill pages (searched 0 pages)"
  },
  "NM": {
-  "attempted": "2026-12-18",
+  "attempted": "2026-12-19",
   "searched": 0,
-  "unreadable": "official-site search returned no AV bill pages (searched 0 pages)"
+  "sources_read": [],
+  "unreadable": "official-site full-text bill search is not usable through the fetch tool (results not rendered/ignored query); sweep could not be completed, checked date left unchanged"
  },
  "NV": {
   "attempted": "2026-12-18",
@@ -266,9 +277,9 @@
   "unreadable": "official-site search returned no AV bill pages (searched 0 pages)"
  },
  "OH": {
-  "attempted": "2026-12-18",
+  "attempted": "2026-12-19",
   "searched": 0,
-  "unreadable": "official-site search returned no AV bill pages (searched 0 pages)"
+  "unreadable": "official site blocked by session network policy (HTTP 403 / connection rejected); not checked"
  },
  "OK": {
   "attempted": "2026-12-18",
@@ -286,9 +297,9 @@
   "unreadable": "official-site search returned no AV bill pages (searched 0 pages)"
  },
  "PA": {
-  "attempted": "2026-12-18",
+  "attempted": "2026-12-19",
   "searched": 0,
-  "unreadable": "official-site search returned no AV bill pages (searched 0 pages)"
+  "unreadable": "official site blocked by session network policy (HTTP 403 / connection rejected); not checked"
  },
  "RI": {
   "attempted": "2026-12-18",
@@ -306,9 +317,9 @@
   "unreadable": "official-site search returned no AV bill pages (searched 0 pages)"
  },
  "SD": {
-  "attempted": "2026-12-18",
+  "attempted": "2026-12-19",
   "searched": 0,
-  "unreadable": "official-site search returned no AV bill pages (searched 0 pages)"
+  "unreadable": "official site blocked by session network policy (HTTP 403 / connection rejected); not checked"
  },
  "TN": {
   "attempted": "2026-12-18",
@@ -328,9 +339,12 @@
   "unreadable": "official-site search returned no AV bill pages (searched 0 pages)"
  },
  "UT": {
-  "attempted": "2026-12-18",
+  "attempted": "2026-12-19",
   "searched": 0,
-  "unreadable": "official-site search returned no AV bill pages (searched 0 pages)"
+  "sources_read": [
+   "https://le.utah.gov/solrsearch.jsp?ktype=Bill&q=autonomous+vehicle"
+  ],
+  "unreadable": "official-site full-text bill search is not usable through the fetch tool (results not rendered/ignored query); sweep could not be completed, checked date left unchanged"
  },
  "VA": {
   "attempted": "2026-12-18",
@@ -350,9 +364,9 @@
   "unreadable": "official-site search returned no AV bill pages (searched 0 pages)"
  },
  "WA": {
-  "attempted": "2026-12-18",
+  "attempted": "2026-12-19",
   "searched": 0,
-  "unreadable": "official-site search returned no AV bill pages (searched 0 pages)"
+  "unreadable": "official site blocked by session network policy (HTTP 403 / connection rejected); not checked"
  },
  "WI": {
   "attempted": "2026-12-18",
@@ -374,8 +388,9 @@
   "unreadable": "official-site search returned no AV bill pages (searched 3 pages)"
  },
  "WY": {
-  "attempted": "2026-12-18",
+  "attempted": "2026-12-19",
   "searched": 0,
-  "unreadable": "official-site search returned no AV bill pages (searched 0 pages)"
+  "sources_read": [],
+  "unreadable": "official-site full-text bill search is not usable through the fetch tool (results not rendered/ignored query); sweep could not be completed, checked date left unchanged"
  }
 }
