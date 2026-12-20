@@ -6754,6 +6754,14 @@
    "stage": "discovered",
    "via": "ledger:page_scan"
   },
+  "TN:H22": {
+   "discovered": "2026-12-20",
+   "jurisdiction": "TN",
+   "number": "HB0022",
+   "source_url": "https://wapp.capitol.tn.gov/apps/BillInfo/Default?BillNumber=HB0022&ga=115",
+   "stage": "discovered",
+   "via": "ledger:page_scan"
+  },
   "TN:H2302": {
    "discovered": "2026-10-19",
    "jurisdiction": "TN",
