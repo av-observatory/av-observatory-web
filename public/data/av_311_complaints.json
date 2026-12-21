@@ -5,13 +5,13 @@
   "source_api": "https://data.sf.gov/resource/vw6y-z8j6.json",
   "selection": "Exact service_name match: Autonomous Vehicle Complaints. Other city request types and unclassified AV mentions are excluded.",
   "limitations": "These are public 311 requests, not verified incidents. The published subtypes describe how SF311 classified a request, not the specific behavior alleged. Operator identity is unavailable; the AV category begins in April 2025.",
-  "source_data_as_of": "2026-12-20T01:00:00.000",
-  "total_records": 1187,
+  "source_data_as_of": "2026-12-21T01:00:00.000",
+  "total_records": 1193,
   "markets": [
     {
       "market": "San Francisco",
       "state": "CA",
-      "complaints": 1187
+      "complaints": 1193
     }
   ],
   "monthly": [
@@ -139,7 +139,7 @@
       "month": "2026-12",
       "market": "San Francisco",
       "state": "CA",
-      "complaints": 62
+      "complaints": 68
     }
   ],
   "records": [
@@ -19134,6 +19134,102 @@
       "long": -122.40833528,
       "neighborhood": "North Beach",
       "source_url": "https://data.sf.gov/resource/vw6y-z8j6.json?service_request_id=202000437827"
+    },
+    {
+      "id": "SF-202000440751",
+      "source_id": "202000440751",
+      "state": "CA",
+      "market": "San Francisco",
+      "requested_datetime": "2026-12-20T02:05:48.000",
+      "requested_date": "2026-12-20",
+      "month": "2026-12",
+      "type": "incident_report",
+      "status": "Open",
+      "agency": "MTA - Autonomous Vehicles Complaints",
+      "lat": 37.7289227876,
+      "long": -122.4400618993,
+      "neighborhood": "Mission Terrace",
+      "source_url": "https://data.sf.gov/resource/vw6y-z8j6.json?service_request_id=202000440751"
+    },
+    {
+      "id": "SF-202000440763",
+      "source_id": "202000440763",
+      "state": "CA",
+      "market": "San Francisco",
+      "requested_datetime": "2026-12-20T02:48:37.000",
+      "requested_date": "2026-12-20",
+      "month": "2026-12",
+      "type": "incident_report",
+      "status": "Open",
+      "agency": "MTA - Autonomous Vehicles Complaints",
+      "lat": 37.8037682,
+      "long": -122.4228343,
+      "neighborhood": "Russian Hill",
+      "source_url": "https://data.sf.gov/resource/vw6y-z8j6.json?service_request_id=202000440763"
+    },
+    {
+      "id": "SF-202000441912",
+      "source_id": "202000441912",
+      "state": "CA",
+      "market": "San Francisco",
+      "requested_datetime": "2026-12-20T11:58:55.000",
+      "requested_date": "2026-12-20",
+      "month": "2026-12",
+      "type": "incident_report",
+      "status": "Open",
+      "agency": "MTA - Autonomous Vehicles Complaints",
+      "lat": 37.75682644,
+      "long": -122.43694231,
+      "neighborhood": "Eureka Valley",
+      "source_url": "https://data.sf.gov/resource/vw6y-z8j6.json?service_request_id=202000441912"
+    },
+    {
+      "id": "SF-202000442306",
+      "source_id": "202000442306",
+      "state": "CA",
+      "market": "San Francisco",
+      "requested_datetime": "2026-12-20T14:20:37.000",
+      "requested_date": "2026-12-20",
+      "month": "2026-12",
+      "type": "incident_report",
+      "status": "Open",
+      "agency": "MTA - Autonomous Vehicles Complaints",
+      "lat": 37.77184938,
+      "long": -122.42362614,
+      "neighborhood": "Mint Hill",
+      "source_url": "https://data.sf.gov/resource/vw6y-z8j6.json?service_request_id=202000442306"
+    },
+    {
+      "id": "SF-202000442892",
+      "source_id": "202000442892",
+      "state": "CA",
+      "market": "San Francisco",
+      "requested_datetime": "2026-12-20T18:43:56.000",
+      "requested_date": "2026-12-20",
+      "month": "2026-12",
+      "type": "incident_report",
+      "status": "Open",
+      "agency": "MTA - Autonomous Vehicles Complaints",
+      "lat": 37.77846662,
+      "long": -122.41774652,
+      "neighborhood": "Civic Center",
+      "source_url": "https://data.sf.gov/resource/vw6y-z8j6.json?service_request_id=202000442892"
+    },
+    {
+      "id": "SF-202000443022",
+      "source_id": "202000443022",
+      "state": "CA",
+      "market": "San Francisco",
+      "requested_datetime": "2026-12-20T20:39:01.000",
+      "requested_date": "2026-12-20",
+      "month": "2026-12",
+      "type": "incident_report",
+      "status": "Open",
+      "agency": "MTA - Autonomous Vehicles Complaints",
+      "lat": 37.7578609664,
+      "long": -122.4412490597,
+      "neighborhood": "Eureka Valley",
+      "source_url": "https://data.sf.gov/resource/vw6y-z8j6.json?service_request_id=202000443022"
     }
   ]
 }
