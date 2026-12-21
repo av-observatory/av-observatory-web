@@ -14,9 +14,13 @@
   "unreadable": "official-site search returned no AV bill pages (searched 0 pages)"
  },
  "AL": {
-  "attempted": "2026-12-20",
+  "attempted": "2026-12-21",
+  "bills_found": [
+   "SB 222",
+   "HB 560 (unverified)"
+  ],
   "searched": 0,
-  "unreadable": "official-site search returned no AV bill pages (searched 0 pages)"
+  "unreadable": "alison.legislature.state.al.us returned 503/connection reset; no official page opened. HB 560 and SB 218 unverified (third-party snippets only)"
  },
  "AR": {
   "attempted": "2026-12-20",
@@ -41,9 +45,9 @@
   "unreadable": "official-site search returned no AV bill pages (searched 0 pages)"
  },
  "CA": {
-  "attempted": "2026-12-20",
+  "attempted": "2026-12-21",
   "searched": 0,
-  "unreadable": "official-site search returned no AV bill pages (searched 0 pages)"
+  "unreadable": "leginfo.legislature.ca.gov returned HTTP 403; no official page opened"
  },
  "CO": {
   "attempted": "2026-12-20",
@@ -59,9 +63,9 @@
   "unreadable": "official-site search returned no AV bill pages (searched 0 pages)"
  },
  "DC": {
-  "attempted": "2026-12-20",
+  "attempted": "2026-12-21",
   "searched": 0,
-  "unreadable": "official-site search returned no AV bill pages (searched 0 pages)"
+  "unreadable": "lims.dccouncil.gov is a JavaScript app; only a shell page could be read"
  },
  "DE": {
   "attempted": "2026-12-20",
@@ -85,9 +89,16 @@
   "unreadable": "official-site search returned no AV bill pages (searched 0 pages)"
  },
  "GA": {
-  "attempted": "2026-12-20",
+  "attempted": "2026-12-21",
+  "bills_found": [
+   "HR 1371 (status unverified)"
+  ],
   "searched": 0,
-  "unreadable": "official-site search returned no AV bill pages (searched 0 pages)"
+  "sources_read": [
+   "https://www.legis.ga.gov/api/legislation/document/20252026/242836",
+   "https://www.legis.ga.gov/api/legislation/document/20252026/246587"
+  ],
+  "unreadable": "legis.ga.gov status pages are a JavaScript app (API 401); bill text PDFs only. HR 1371 official status/dates unverified"
  },
  "HI": {
   "attempted": "2026-12-20",
@@ -111,9 +122,16 @@
   "unreadable": "official-site search returned no AV bill pages (searched 0 pages)"
  },
  "ID": {
-  "attempted": "2026-12-20",
+  "attempted": "2026-12-21",
+  "bills_found": [],
+  "checked": "2026-12-21",
   "searched": 0,
-  "unreadable": "official-site search returned no AV bill pages (searched 0 pages)"
+  "sources_read": [
+   "https://legislature.idaho.gov/sessioninfo/2026/legislation/",
+   "https://legislature.idaho.gov/wp-content/uploads/sessioninfo/2026/legislation/WeeklyBillStatus.pdf",
+   "https://legislature.idaho.gov/sessioninfo/2025/legislation/"
+  ],
+  "unreadable": null
  },
  "IL": {
   "attempted": "2026-12-20",
@@ -129,9 +147,17 @@
   "unreadable": "official-site search returned no AV bill pages (searched 0 pages)"
  },
  "KS": {
-  "attempted": "2026-12-20",
+  "attempted": "2026-12-21",
+  "bills_found": [
+   "HCR 5010 (dead)"
+  ],
+  "checked": "2026-12-21",
   "searched": 0,
-  "unreadable": "official-site search returned no AV bill pages (searched 0 pages)"
+  "sources_read": [
+   "https://www.kslegislature.gov/li/api/v13/rev-1/bill_status/",
+   "https://www.kslegislature.gov/li/b2025_26/measures/sb100/"
+  ],
+  "unreadable": "title scan only; full text not searched"
  },
  "KY": {
   "attempted": "2026-12-20",
@@ -152,9 +178,21 @@
   "unreadable": "official-site search returned no AV bill pages (searched 0 pages)"
  },
  "MA": {
-  "attempted": "2026-12-20",
+  "attempted": "2026-12-21",
+  "bills_found": [
+   "H 1280",
+   "H 3634",
+   "H 3649",
+   "H 3669",
+   "S 2379",
+   "S 2393"
+  ],
+  "checked": "2026-12-21",
   "searched": 0,
-  "unreadable": "official-site search returned no AV bill pages (searched 0 pages)"
+  "sources_read": [
+   "https://malegislature.gov/Bills/Search?SearchTerms=autonomous"
+  ],
+  "unreadable": "keyword search covers 194th court only"
  },
  "MD": {
   "attempted": "2026-12-20",
@@ -172,9 +210,14 @@
   "unreadable": "official-site search returned no AV bill pages (searched 0 pages)"
  },
  "MI": {
-  "attempted": "2026-12-20",
+  "attempted": "2026-12-21",
+  "bills_found": [],
+  "checked": "2026-12-21",
   "searched": 0,
-  "unreadable": "official-site search returned no AV bill pages (searched 0 pages)"
+  "sources_read": [
+   "https://www.legislature.mi.gov/Bills/Bill?ObjectName=2025-HB-4001"
+  ],
+  "unreadable": "summary/category scan of HB 4001-6300 and SB 1-1100 only; keyword search endpoint failed"
  },
  "MN": {
   "attempted": "2026-12-20",
@@ -195,9 +238,18 @@
   "unreadable": "official-site search returned no AV bill pages (searched 0 pages)"
  },
  "MS": {
-  "attempted": "2026-12-20",
+  "attempted": "2026-12-21",
+  "bills_found": [
+   "SB 2269",
+   "HB 1770 (dead)"
+  ],
+  "checked": "2026-12-21",
   "searched": 0,
-  "unreadable": "official-site search returned no AV bill pages (searched 0 pages)"
+  "sources_read": [
+   "https://billstatus.ls.state.ms.us/2026/pdf/history/SB/SB2269.xml",
+   "https://billstatus.ls.state.ms.us/2026/pdf/history/HB/HB1770.xml"
+  ],
+  "unreadable": "title scan only; HB 2069 does not exist in 2025 or 2026 billstatus"
  },
  "MT": {
   "attempted": "2026-12-20",
@@ -217,9 +269,20 @@
   "unreadable": "official-site search returned no AV bill pages (searched 0 pages)"
  },
  "ND": {
-  "attempted": "2026-12-20",
+  "attempted": "2026-12-21",
+  "bills_found": [
+   "HB 1614 (failed)",
+   "HB 1249 (failed)",
+   "HB 1037 (failed)"
+  ],
+  "checked": "2026-12-21",
   "searched": 0,
-  "unreadable": "official-site search returned no AV bill pages (searched 0 pages)"
+  "sources_read": [
+   "https://ndlegis.gov/assembly/69-2025/regular/bill-overview/bo1614.html",
+   "https://ndlegis.gov/assembly/69-2025/regular/bill-overview/bo1249.html",
+   "https://ndlegis.gov/assembly/69-2025/regular/bill-overview/bo1037.html"
+  ],
+  "unreadable": "no full measure-directory scan; no 2026 regular session"
  },
  "NE": {
   "attempted": "2026-12-20",
@@ -237,9 +300,21 @@
   "unreadable": "official-site search returned no AV bill pages (searched 0 pages)"
  },
  "NJ": {
-  "attempted": "2026-12-20",
+  "attempted": "2026-12-21",
+  "bills_found": [
+   "A 768",
+   "A 1589",
+   "A 1639",
+   "A 3968",
+   "A 958",
+   "S 1677",
+   "S 2324"
+  ],
   "searched": 0,
-  "unreadable": "official-site search returned no AV bill pages (searched 0 pages)"
+  "sources_read": [
+   "https://pub.njleg.state.nj.us/Bills/2026/A6000/5711_I1.HTM"
+  ],
+  "unreadable": "njleg.state.nj.us search pages returned 404; no full-text search possible"
  },
  "NM": {
   "attempted": "2026-12-20",
@@ -261,9 +336,12 @@
   "unreadable": "official-site search returned no AV bill pages (searched 0 pages)"
  },
  "NY": {
-  "attempted": "2026-12-20",
+  "attempted": "2026-12-21",
   "searched": 0,
-  "unreadable": "official-site search returned no AV bill pages (searched 0 pages)"
+  "sources_read": [
+   "https://www.nysenate.gov/legislation/bills/2025/S10413"
+  ],
+  "unreadable": "only one bill page opened; no full-text search of nysenate.gov"
  },
  "OH": {
   "attempted": "2026-12-20",
@@ -281,9 +359,13 @@
   "unreadable": "official-site search returned no AV bill pages (searched 0 pages)"
  },
  "OR": {
-  "attempted": "2026-12-20",
+  "attempted": "2026-12-21",
+  "bills_found": [
+   "HB 2671",
+   "HB 4085"
+  ],
   "searched": 0,
-  "unreadable": "official-site search returned no AV bill pages (searched 0 pages)"
+  "unreadable": "OLIS pages not opened; search snippets only. HB 4085 reportedly failed in committee (unconfirmed)"
  },
  "PA": {
   "attempted": "2026-12-20",
@@ -301,9 +383,13 @@
   "unreadable": "official-site search returned no AV bill pages (searched 0 pages)"
  },
  "SC": {
-  "attempted": "2026-12-20",
+  "attempted": "2026-12-21",
+  "bills_found": [],
   "searched": 0,
-  "unreadable": "official-site search returned no AV bill pages (searched 0 pages)"
+  "sources_read": [
+   "https://www.scstatehouse.gov/billsearch.php?billnumbers=207&session=126&summary=B"
+  ],
+  "unreadable": "scstatehouse.gov full-text search returned an error; only one bill page opened"
  },
  "SD": {
   "attempted": "2026-12-20",
@@ -323,9 +409,15 @@
   "unreadable": "official-site search returned no AV bill pages (searched 0 pages)"
  },
  "TX": {
-  "attempted": "2026-12-20",
+  "attempted": "2026-12-21",
+  "bills_found": [
+   "SB 2807 (unverified)",
+   "SB 2425 (unverified)",
+   "HB 4402 (unverified)",
+   "HB 3837 (unverified)"
+  ],
   "searched": 0,
-  "unreadable": "official-site search returned no AV bill pages (searched 0 pages)"
+  "unreadable": "capitol.texas.gov fails DNS resolution in this session; no bill page opened (candidates SB 2807, SB 2425, HB 4402, HB 3837 unverified)"
  },
  "UT": {
   "attempted": "2026-12-20",
@@ -345,9 +437,13 @@
   "unreadable": "official-site search returned no AV bill pages (searched 0 pages)"
  },
  "VT": {
-  "attempted": "2026-12-20",
+  "attempted": "2026-12-21",
+  "bills_found": [],
   "searched": 0,
-  "unreadable": "official-site search returned no AV bill pages (searched 0 pages)"
+  "sources_read": [
+   "https://legislature.vermont.gov/bill/status/2026/S.35"
+  ],
+  "unreadable": "no AV bill found; Act 168 PDF unreadable; S.326 and H.944 unverified"
  },
  "WA": {
   "attempted": "2026-12-20",
@@ -369,9 +465,13 @@
   "unreadable": "official-site search returned no AV bill pages (searched 0 pages)"
  },
  "WV": {
-  "attempted": "2026-12-20",
+  "attempted": "2026-12-21",
+  "bills_found": [],
   "searched": 0,
-  "unreadable": "official-site search returned no AV bill pages (searched 0 pages)"
+  "sources_read": [
+   "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=4262&year=2026&sessiontype=RS&btype=bill"
+  ],
+  "unreadable": "only one query run; no bill-list search; no 2026 AV bill surfaced"
  },
  "WY": {
   "attempted": "2026-12-20",

@@ -908,6 +908,42 @@
       "editorial_source_url": "https://www.federalregister.gov/d/2026-23238",
       "editorial_source_type": "official_federal_register_notice",
       "summary_reviewed_at": "2026-12-03"
+    },
+    {
+      "id": "auto-fr-2026-21794",
+      "level": "federal",
+      "jurisdiction": "US",
+      "title": "NHTSA proposes FMVSS No. 108 changes for ADS-equipped vehicles",
+      "summary": "NHTSA proposed amending FMVSS No. 108 to remove unnecessary requirements and add design flexibility for vehicles with ADS. It would limit manual turn signal, hazard and beam switch requirements to vehicles with manual driving controls and allow optional cyan ADS marker lamps. Comments were originally due November 25, 2026.",
+      "takeaway": "NHTSA proposed amending FMVSS No. 108 to remove unnecessary requirements and add design flexibility for vehicles with ADS. It would limit manual turn signal, hazard and beam switch requirements to vehicles with manual driving controls and allow optional cyan ADS marker lamps. Comments were originally due November 25, 2026.",
+      "instrument": "proposed program",
+      "status": "under_review",
+      "date": "2026-10-26",
+      "source_url": "https://www.federalregister.gov/documents/2026/10/26/2026-21794/federal-motor-vehicle-safety-standards-modernization-of-fmvss-no-108-to-accommodate-ads-equipped",
+      "verified_at": "2026-12-21",
+      "source_label": "Federal Register 2026-21794",
+      "source_tier": "auto",
+      "review_status": "auto_collected",
+      "date_precision": "day",
+      "comment_deadline": "2026-12-10"
+    },
+    {
+      "id": "auto-fr-2026-23239",
+      "level": "federal",
+      "jurisdiction": "US",
+      "title": "NHTSA extends comment period on FMVSS No. 108 ADS proposal",
+      "summary": "NHTSA extended the comment period on its October 26, 2026 proposal to modernize FMVSS No. 108 for ADS-equipped vehicles by 15 days, at the request of industry and standards groups. Comments are now due December 10, 2026.",
+      "takeaway": "NHTSA extended the comment period on its October 26, 2026 proposal to modernize FMVSS No. 108 for ADS-equipped vehicles by 15 days, at the request of industry and standards groups. Comments are now due December 10, 2026.",
+      "instrument": "agency notice",
+      "status": "under_review",
+      "date": "2026-11-16",
+      "source_url": "https://www.federalregister.gov/documents/2026/11/16/2026-23239/federal-motor-vehicle-safety-standards-modernization-of-fmvss-no-108-to-accommodate-ads-equipped",
+      "verified_at": "2026-12-21",
+      "source_label": "Federal Register 2026-23239",
+      "source_tier": "auto",
+      "review_status": "auto_collected",
+      "date_precision": "day",
+      "comment_deadline": "2026-12-10"
     }
   ],
   "states": [
