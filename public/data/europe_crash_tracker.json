@@ -626,8 +626,26 @@
     }
   ],
   "country_scope_note": "Coverage registry includes sovereign states conventionally treated as wholly or partly European, plus Kosovo. Inclusion in the registry is geographic/editorial and does not imply EU membership or a position on political status.",
-  "media_watch_checked_at": "2026-12-20",
+  "media_watch_checked_at": "2026-12-21",
   "media_watch": [
+    {
+      "title": "Voiture autonome : 50 % d’accidents en moins, mais une assurance toujours salée",
+      "publisher": "Caradisiac",
+      "published": "2026-12-21",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNRmFxaXZ3OThsaEF0QzdYUjA4TFFzbTZjRlRiRmFiMm1BQkNCUEpmanBIQTNHM1p6Q2plc2xPMzFlTG54TXY5d2NMV2NMRFNrUjA0d1F3VDlCdktYX29QU0JiMXEtRlAtSkhydzRqNUN3d1puMUpOT29zcFl2RWE3OVNHWEFCZDBQa29JcDJpUEJDSHZwOVRjU05jcEVIMS1KQWFWQ1U5OGdaU3ZsVGFfQkx3?oc=5",
+      "query_language": "fr",
+      "first_seen": "2026-12-21",
+      "status": "unverified media headline; not counted as a crash"
+    },
+    {
+      "title": "Tesla: Die Robotaxi-Offensive crasht Tesla Cybercab: Unfall überschattet Robotaxi-Offensive",
+      "publisher": "Business Punk",
+      "published": "2026-12-21",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9OZ2hrZmtiMzdYZ0hhYktRUzNsaDVrdzYyTnNSX1Fnb3EtT05hS2E3aWhXVHhCTGdtMVd2Y2MtMjhQelRDek8xYlUzcVpROVMxei1Ya2JnNDlscFRwcG8yRUNXTzlnUjFIQldmOHZvbDgxMEt3?oc=5",
+      "query_language": "de",
+      "first_seen": "2026-12-21",
+      "status": "unverified media headline; not counted as a crash"
+    },
     {
       "title": "Tesla y Waymo: tasas de accidentes con lesiones casi idénticas",
       "publisher": "Foro3D",
