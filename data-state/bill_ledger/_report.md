@@ -1,11 +1,11 @@
-## Bill enumeration report (2026-12-21)
+## Bill enumeration report (2026-12-22)
 
-51/51 jurisdictions have an enumerator; 46 enumerated cleanly; 257055 bills in the ledgers; 192 AV candidate(s) awaiting analysis.
+51/51 jurisdictions have an enumerator; 46 enumerated cleanly; 257101 bills in the ledgers; 192 AV candidate(s) awaiting analysis.
 
 | State | Status | Bills | Titled | Scanned | Unreadable | AV candidates | Scan secs | Notes |
 |---|---|---:|---:|---:|---:|---:|---:|---|
 | AK | ok | 837 | 837 | 835 | 0 | 2 | 0 | 34 HB 391/391,HCR 32/32,HJR 46/46,HR 6/6,SB 290/290,SCR 36/36,SJR 31/31,SR 5/5 |
-| AL | FAILED | 2979 | 2979 | 0 | 0 | 2 | 0 | 2025rs: URLError: <urlopen error timed out>; 2026rs: URLError: <urlopen error timed out> |
+| AL | FAILED | 2979 | 2979 | 0 | 0 | 2 | 0 | 2026rs: HTTPError: HTTP Error 308: Permanent Redirect; 2025rs: HTTPError: HTTP Error 308: Permanent Redirect |
 | AR | ok | 2198 | 0 | 2198 | 0 | 0 | 0 | 2025R HB 1005/2005,HCR 11/1011,HJR 20/1020,HMR 13/1013,HR 120/1120,SB 647/647,SCR 8/8,SJR 24/24,SMR 5/5,SR 75/75; 2026F  |
 | AZ | ok | 4044 | 4044 | 4042 | 0 | 4 | 0 | 57th-1st-regular HB 974/2974,HCM 16/2016,HCR 60/2060,HM 1/2001,HR 8/2008,SB 750/1750,SCM 2/1002,SCR 42/1042,SR 1/1001; 5 |
 | CA | ok | 5041 | 5041 | 4760 | 0 | 8 | 0 | 2025 AB 2796/2796,ACA 24/24,ACR 235/235,AJR 35/35,GRP 1/1,HR 141/141,SB 1447/1447,SCA 5/5,SCR 198/198,SJR 19/19,SR 140/1 |
@@ -23,10 +23,10 @@
 | KS | ok | 1483 | 1483 | 1483 | 0 | 0 | 0 | b2025_26 HB 800/2800,HCR 36/5036,HR 47/6047,SB 536/536,SCR 26/1626,SR 38/1738 |
 | KY | ok | 3178 | 0 | 3176 | 2 | 6 | 0 | 25rs HB 814/814,HCR 17/92,HJR 33/70,HR 43/93,SB 266/313,SCR 21/250,SJR 16/74,SR 231/273; 26rs HB 939/939,HCR 25/137,HJR  |
 | LA | ok | 4305 | 0 | 4305 | 0 | 0 | 0 | 25RS HB 696/696,HCR 83/83,HR 383/383,SB 248/248,SCR 70/70,SR 211/211; 26RS HB 1259/1259,HCR 120/120,HR 410/410,SB 525/52 |
-| MA | ok | 12255 | 12255 | 10385 | 1866 | 8 | 24406 | 194 H 5755/5754,HD 1564/6648,S 3322/3322,SD 1590/4421 |
+| MA | ok | 12255 | 12255 | 10385 | 1866 | 8 | 0 | 194 H 5755/5754,HD 1564/6648,S 3322/3322,SD 1590/4421 |
 | MD | ok | 5292 | 0 | 5286 | 6 | 6 | 0 | 2025RS HB 1558/1558,HJ 7/7,SB 1047/1047,SJ 5/5; 2026RS HB 1649/2102,HJ 10/10,SB 1011/2102,SJ 5/5 |
 | ME | ok | 2451 | 0 | 2443 | 8 | 0 | 0 | 16 HP 85/1525,LD 2242/2245,SP 124/925 |
-| MI | ok | 4479 | 4479 | 3234 | 1245 | 0 | 0 | 2025-2026 HB 2567/6567,HCR 10/10,HR 412/412,SB 1267/1267,SCR 16/16,SR 164/164 |
+| MI | ok | 4525 | 4525 | 3234 | 1245 | 0 | 0 | 2025-2026 HB 2595/6595,HCR 11/11,HR 419/419,SB 1267/1267,SCR 17/17,SR 172/172 |
 | MN | ok | 10570 | 0 | 10570 | 0 | 10 | 0 | 0942025 HC 2/2,HF 5152/5162,HR 12/12,SC 7/7,SF 5300/5310,SR 97/97 |
 | MO | partial | 5851 | 0 | 4078 | 1773 | 7 | 0 | 251: ParseError: not well-formed (invalid token): line 11, column 130 |
 | MS | ok | 7927 | 7927 | 7688 | 237 | 11 | 0 | 2025 HB 2012/4012,HC 70/70,HR 133/133,JR 3/202,SB 1290/3290,SC 44/544,SN 105/105,SR 154/154; 2026 HB 2184/4183,HC 65/65, |
@@ -46,7 +46,7 @@
 | RI | ok | 5611 | 0 | 5602 | 9 | 2 | 0 | 2025 HB 1118/6423,HR 312/6429,SB 995/1163,SR 170/1165; 2026 HB 1289/8627,HR 353/8641,SB 1159/3370,SR 215/3374 |
 | SC | FAILED | 4036 | 0 | 4034 | 2 | 0 | 0 | 126: RuntimeError: enumerator returned no bills |
 | SD | ok | 1237 | 1237 | 0 | 0 | 0 | 0 | 2025 HB 269/1269,HC 24/8024,HCR 13/6013,HJR 7/5007,HR 1/7001,SB 220/220,SC 20/820,SCR 8/608,SJR 7/507,SR 2/702; 2026 HB  |
-| TN | ok | 9092 | 0 | 9086 | 6 | 7 | 0 | 2025 HB 39/39,HJR 10/11,SB 16/16,SJR 1/1 |
+| TN | ok | 9092 | 0 | 9086 | 6 | 7 | 0 | 2025 HB 49/49,HJR 14/15,SB 34/34,SJR 12/12 |
 | TX | ok | 11503 | 0 | 11392 | 111 | 6 | 0 | 89R HB 5644/5702,HCR 168/172,HJR 208/218,HR 1540/1544,SB 3075/3075,SCR 58/58,SJR 87/87,SR 723/723 |
 | UT | ok | 931 | 0 | 931 | 0 | 0 | 0 | 2025GS HB 250/568,HCR 13/14,HJR 8/11,HR 4/5,SB 155/342,SCR 4/5,SJR 9/14,SR 1/1; 2026GS HB 261/606,HCR 10/14,HJR 24/30,HR |
 | VA | ok | 7158 | 7158 | 0 | 0 | 6 | 0 | 20251 HB 1463/2783,HJ 356/760,HR 434/886,SB 901/1495,SJ 212/447,SR 146/331; 20261 HB 1530/1531,HJ 317/317,HR 495/2009,SB |
