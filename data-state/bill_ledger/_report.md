@@ -1,11 +1,11 @@
-## Bill enumeration report (2026-12-22)
+## Bill enumeration report (2026-12-23)
 
 51/51 jurisdictions have an enumerator; 46 enumerated cleanly; 257101 bills in the ledgers; 192 AV candidate(s) awaiting analysis.
 
 | State | Status | Bills | Titled | Scanned | Unreadable | AV candidates | Scan secs | Notes |
 |---|---|---:|---:|---:|---:|---:|---:|---|
 | AK | ok | 837 | 837 | 835 | 0 | 2 | 0 | 34 HB 391/391,HCR 32/32,HJR 46/46,HR 6/6,SB 290/290,SCR 36/36,SJR 31/31,SR 5/5 |
-| AL | FAILED | 2979 | 2979 | 0 | 0 | 2 | 0 | 2025rs: HTTPError: HTTP Error 308: Permanent Redirect; 2026rs: HTTPError: HTTP Error 308: Permanent Redirect |
+| AL | FAILED | 2979 | 2979 | 0 | 0 | 2 | 0 | 2026rs: HTTPError: HTTP Error 308: Permanent Redirect; 2025rs: HTTPError: HTTP Error 308: Permanent Redirect |
 | AR | ok | 2198 | 0 | 2198 | 0 | 0 | 0 | 2025R HB 1005/2005,HCR 11/1011,HJR 20/1020,HMR 13/1013,HR 120/1120,SB 647/647,SCR 8/8,SJR 24/24,SMR 5/5,SR 75/75; 2026F  |
 | AZ | ok | 4044 | 4044 | 4042 | 0 | 4 | 0 | 57th-1st-regular HB 974/2974,HCM 16/2016,HCR 60/2060,HM 1/2001,HR 8/2008,SB 750/1750,SCM 2/1002,SCR 42/1042,SR 1/1001; 5 |
 | CA | ok | 5041 | 5041 | 4760 | 0 | 8 | 0 | 2025 AB 2796/2796,ACA 24/24,ACR 235/235,AJR 35/35,GRP 1/1,HR 141/141,SB 1447/1447,SCA 5/5,SCR 198/198,SJR 19/19,SR 140/1 |
@@ -23,7 +23,7 @@
 | KS | ok | 1483 | 1483 | 1483 | 0 | 0 | 0 | b2025_26 HB 800/2800,HCR 36/5036,HR 47/6047,SB 536/536,SCR 26/1626,SR 38/1738 |
 | KY | ok | 3178 | 0 | 3176 | 2 | 6 | 0 | 25rs HB 814/814,HCR 17/92,HJR 33/70,HR 43/93,SB 266/313,SCR 21/250,SJR 16/74,SR 231/273; 26rs HB 939/939,HCR 25/137,HJR  |
 | LA | ok | 4305 | 0 | 4305 | 0 | 0 | 0 | 25RS HB 696/696,HCR 83/83,HR 383/383,SB 248/248,SCR 70/70,SR 211/211; 26RS HB 1259/1259,HCR 120/120,HR 410/410,SB 525/52 |
-| MA | ok | 12255 | 12255 | 11338 | 913 | 8 | 1467 | 194 H 5755/5754,HD 1564/6648,S 3322/3322,SD 1590/4421 |
+| MA | ok | 12255 | 12255 | 11338 | 913 | 8 | 0 | 194 H 5755/5754,HD 1564/6648,S 3322/3322,SD 1590/4421 |
 | MD | ok | 5292 | 0 | 5286 | 6 | 6 | 0 | 2025RS HB 1558/1558,HJ 7/7,SB 1047/1047,SJ 5/5; 2026RS HB 1649/2102,HJ 10/10,SB 1011/2102,SJ 5/5 |
 | ME | ok | 2451 | 0 | 2443 | 8 | 0 | 0 | 16 HP 85/1525,LD 2242/2245,SP 124/925 |
 | MI | ok | 4525 | 4525 | 3268 | 1257 | 0 | 0 | 2025-2026 HB 2595/6595,HCR 11/11,HR 419/419,SB 1267/1267,SCR 17/17,SR 172/172 |
