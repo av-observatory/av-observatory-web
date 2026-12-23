@@ -155,7 +155,7 @@
     },
     "385a076b4d058e4": {
       "report_ids": "30270-17066",
-      "checked": "2026-12-16",
+      "checked": "2026-12-23",
       "media": []
     },
     "e078c9b59c28f01": {
@@ -172,12 +172,12 @@
     },
     "67f6b0e8a344f89": {
       "report_ids": "30270-15547",
-      "checked": "2026-12-16",
+      "checked": "2026-12-23",
       "media": []
     },
     "2140da872383b98": {
       "report_ids": "30270-15830",
-      "checked": "2026-12-16",
+      "checked": "2026-12-23",
       "media": []
     },
     "89c55f182f86381": {
@@ -253,6 +253,6 @@
       ]
     }
   },
-  "checked_at": "2026-12-22",
+  "checked_at": "2026-12-23",
   "note": "Automatic news matches (operator + city + crash terms within the incident window). Unverified; not evidence of fault."
 }
