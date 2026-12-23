@@ -5,13 +5,13 @@
   "source_api": "https://data.sf.gov/resource/vw6y-z8j6.json",
   "selection": "Exact service_name match: Autonomous Vehicle Complaints. Other city request types and unclassified AV mentions are excluded.",
   "limitations": "These are public 311 requests, not verified incidents. The published subtypes describe how SF311 classified a request, not the specific behavior alleged. Operator identity is unavailable; the AV category begins in April 2025.",
-  "source_data_as_of": "2026-12-22T01:00:00.000",
-  "total_records": 1195,
+  "source_data_as_of": "2026-12-23T01:00:00.000",
+  "total_records": 1198,
   "markets": [
     {
       "market": "San Francisco",
       "state": "CA",
-      "complaints": 1195
+      "complaints": 1198
     }
   ],
   "monthly": [
@@ -139,7 +139,7 @@
       "month": "2026-12",
       "market": "San Francisco",
       "state": "CA",
-      "complaints": 70
+      "complaints": 73
     }
   ],
   "records": [
@@ -19262,6 +19262,54 @@
       "long": -122.4387039888,
       "neighborhood": "Noe Valley",
       "source_url": "https://data.sf.gov/resource/vw6y-z8j6.json?service_request_id=202000444799"
+    },
+    {
+      "id": "SF-202000446923",
+      "source_id": "202000446923",
+      "state": "CA",
+      "market": "San Francisco",
+      "requested_datetime": "2026-12-22T08:03:01.000",
+      "requested_date": "2026-12-22",
+      "month": "2026-12",
+      "type": "incident_report",
+      "status": "Open",
+      "agency": "MTA - Autonomous Vehicles Complaints",
+      "lat": 37.755493151,
+      "long": -122.4905344043,
+      "neighborhood": "Outer Sunset",
+      "source_url": "https://data.sf.gov/resource/vw6y-z8j6.json?service_request_id=202000446923"
+    },
+    {
+      "id": "SF-202000446930",
+      "source_id": "202000446930",
+      "state": "CA",
+      "market": "San Francisco",
+      "requested_datetime": "2026-12-22T08:04:30.000",
+      "requested_date": "2026-12-22",
+      "month": "2026-12",
+      "type": "incident_report",
+      "status": "Open",
+      "agency": "MTA - Autonomous Vehicles Complaints",
+      "lat": 37.755493151,
+      "long": -122.4905344043,
+      "neighborhood": "Outer Sunset",
+      "source_url": "https://data.sf.gov/resource/vw6y-z8j6.json?service_request_id=202000446930"
+    },
+    {
+      "id": "SF-202000447079",
+      "source_id": "202000447079",
+      "state": "CA",
+      "market": "San Francisco",
+      "requested_datetime": "2026-12-22T08:36:20.000",
+      "requested_date": "2026-12-22",
+      "month": "2026-12",
+      "type": "other",
+      "status": "Open",
+      "agency": "MTA - Autonomous Vehicles Complaints",
+      "lat": null,
+      "long": null,
+      "neighborhood": "",
+      "source_url": "https://data.sf.gov/resource/vw6y-z8j6.json?service_request_id=202000447079"
     }
   ]
 }
