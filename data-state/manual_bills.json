@@ -458,5 +458,86 @@
     "source_url": "https://lis.virginia.gov/bill-details/20261/SB320/text/CHAP0180",
     "repository_url": "https://lis.virginia.gov/bill-details/20261/SB320/text/CHAP0180",
     "source_feed": "manual_official"
+  },
+  {
+    "id": "wa-sb6243-2025-26",
+    "jurisdiction": "WA",
+    "number": "SB 6243",
+    "title": "Concerning the operation of autonomous motor vehicles.",
+    "summary": "As introduced, the bill would add a chapter 46.92 RCW framework for autonomous motor vehicles, defined as vehicles with an automated driving system functioning as a level three, four or five system under SAE J3016, and would amend RCW 46.30.050 and repeal RCW 46.92.010. It has been referred to the Senate Transportation Committee with no later action listed.",
+    "takeaway": "Would set a statewide operating framework for autonomous motor vehicles; referred to Senate Transportation with no further action.",
+    "source_summary": "Official Washington State Legislature bill summary page and bill text (as introduced).",
+    "summary_method": "Maintainer-written from the official Washington State Legislature bill record and bill text; no figures taken from news coverage",
+    "summary_quality": "reviewed_substantive",
+    "summary_reviewed_at": "2026-12-25",
+    "status": "introduced",
+    "measure_type": "bill",
+    "last_action_date": "2026-01-20",
+    "last_action": "First reading, referred to Transportation.",
+    "session": "2025-26",
+    "progress_stage": "committee",
+    "stage_dates": {
+      "introduced": "2026-01-20",
+      "committee": "2026-01-20"
+    },
+    "hearings": [],
+    "source_url": "https://app.leg.wa.gov/billsummary?BillNumber=6243&Year=2026&Initiative=false",
+    "repository_url": "https://app.leg.wa.gov/billsummary?BillNumber=6243&Year=2026&Initiative=false"
+  },
+  {
+    "id": "wa-hb1984-2025-26",
+    "jurisdiction": "WA",
+    "number": "HB 1984",
+    "title": "Concerning vehicle and operator requirements for autonomous vehicles.",
+    "summary": "Per the official House Bill Analysis, the bill would bar operating an autonomous vehicle on a highway to carry passengers or goods unless a human safety operator is in the vehicle, and would extend the Department of Licensing's autonomous vehicle self-certification testing pilot to Level 3 vehicles. The House Transportation Committee held a public hearing on Feb. 24, 2025; on Jan. 12, 2026 the bill was reintroduced and retained in present status.",
+    "takeaway": "Would require a human safety operator in autonomous vehicles carrying passengers or goods; retained in present status in House Transportation.",
+    "source_summary": "Official Washington State Legislature bill summary page and House Bill Analysis (Transportation).",
+    "summary_method": "Maintainer-written from the official Washington State Legislature bill record and bill text; no figures taken from news coverage",
+    "summary_quality": "reviewed_substantive",
+    "summary_reviewed_at": "2026-12-25",
+    "status": "introduced",
+    "measure_type": "bill",
+    "last_action_date": "2026-01-12",
+    "last_action": "By resolution, reintroduced and retained in present status.",
+    "session": "2025-26",
+    "progress_stage": "committee",
+    "stage_dates": {
+      "introduced": "2025-02-17",
+      "committee": "2025-02-17"
+    },
+    "hearings": [
+      {
+        "date": "2025-02-24",
+        "description": "Public hearing, House Committee on Transportation",
+        "source_url": "https://app.leg.wa.gov/billsummary/?BillNumber=1984&Year=2025&Initiative=false"
+      }
+    ],
+    "source_url": "https://app.leg.wa.gov/billsummary/?BillNumber=1984&Year=2025&Initiative=false",
+    "repository_url": "https://app.leg.wa.gov/billsummary/?BillNumber=1984&Year=2025&Initiative=false"
+  },
+  {
+    "id": "wa-sb5042-2025-26",
+    "jurisdiction": "WA",
+    "number": "SB 5042",
+    "title": "Concerning vehicle and operator requirements for autonomous vehicles.",
+    "summary": "As introduced, the bill would require autonomous vehicles registered in Washington to meet federal motor vehicle standards and would bar operating an autonomous vehicle on a highway to carry passengers or goods unless a human safety operator is on board. It would also amend the state's autonomous vehicle self-certification testing pilot, including advance notice to law enforcement. It was referred to Senate Transportation and, on Jan. 12, 2026, reintroduced and retained in present status.",
+    "takeaway": "Would require a human safety operator in autonomous vehicles carrying passengers or goods; retained in present status in Senate Transportation.",
+    "source_summary": "Official Washington State Legislature bill summary page and bill text.",
+    "summary_method": "Maintainer-written from the official Washington State Legislature bill record and bill text; no figures taken from news coverage",
+    "summary_quality": "reviewed_substantive",
+    "summary_reviewed_at": "2026-12-25",
+    "status": "introduced",
+    "measure_type": "bill",
+    "last_action_date": "2026-01-12",
+    "last_action": "By resolution, reintroduced and retained in present status.",
+    "session": "2025-26",
+    "progress_stage": "committee",
+    "stage_dates": {
+      "introduced": "2025-01-13",
+      "committee": "2025-01-13"
+    },
+    "hearings": [],
+    "source_url": "https://app.leg.wa.gov/billsummary?BillNumber=5042&Year=2025&Initiative=False",
+    "repository_url": "https://app.leg.wa.gov/billsummary?BillNumber=5042&Year=2025&Initiative=False"
   }
 ]
