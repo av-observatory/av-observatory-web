@@ -626,7 +626,7 @@
     }
   ],
   "country_scope_note": "Coverage registry includes sovereign states conventionally treated as wholly or partly European, plus Kosovo. Inclusion in the registry is geographic/editorial and does not imply EU membership or a position on political status.",
-  "media_watch_checked_at": "2026-12-25",
+  "media_watch_checked_at": "2026-12-26",
   "media_watch": [
     {
       "title": "Voiture autonome : 50 % d’accidents en moins, mais une assurance toujours salée",
@@ -662,6 +662,15 @@
       "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOb1NJOTN4ZWh2U1ZNR2FKSEZHNE91cDVDNTNRcXRiOS1pWUFZNE9UM0lGdTB0bERFZVU5eWRtWmJjcXdxTldheEU4TTdRT3JhRl9FV1Zlc1c4VVhXYWlobm50Z1BWeG1fZUdodVhPZDd4VVpSbkNxYzhuT1RNTzkwX1hMblFKNHlTV1FhNmtOVVhEZFFiemwxaVRLVlhmaENnZmpzZFFaR2NEWVI4ZktHRVhpWWZvQTNaVkd2cC1YU19ra2hjc2tSaVVLRG5aWlI3c3FsbklPNk9fZHNEM1E?oc=5",
       "query_language": "fr",
       "first_seen": "2026-12-19",
+      "status": "unverified media headline; not counted as a crash"
+    },
+    {
+      "title": "Tesla Suspends Robotaxi Service in Round Rock, Texas, Just Two Weeks After Expansion Following Cybercab Crash",
+      "publisher": "Yahoo Autos",
+      "published": "2026-12-17",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQT0w2dmtReWdmQW12NWw5UlFucGY0anpBVEJ0SXBBRWtua0NRNkdqbDJIM05Fcm5ldDM5b2dxTDJfSFFSUTVWcGd5RDg0UjRZT3hfZHNja002Sl9hWEl3QmhzN3RYZTJXM211MDBBQnpDVU5iOEVxakp2UTJEajEzTmJDbUxtLWN5UnBVQnU1X3VYUUIwMlEzalRMeVludGF6NkE0?oc=5",
+      "query_language": "en-GB",
+      "first_seen": "2026-12-26",
       "status": "unverified media headline; not counted as a crash"
     },
     {
