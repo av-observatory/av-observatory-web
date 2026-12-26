@@ -1,6 +1,6 @@
 {
  "AK": {
-  "attempted": "2026-12-25",
+  "attempted": "2026-12-26",
   "bills_found": [
    "HB 217",
    "SB 148 (stalled in committee)"
@@ -8,10 +8,9 @@
   "checked": "2026-10-15",
   "searched": 1,
   "sources_read": [
-   "https://www.akleg.gov/basis/Bill/Detail/34?Root=HB%20217",
-   "https://www.akleg.gov/basis/Bill/Detail/34?Root=SB+148"
+   "https://www.akleg.gov/basis/Bill/Detail/34?Root=HB%20217 (HTTP 403)"
   ],
-  "unreadable": "insufficient_official_html / (searched 1 pages)"
+  "unreadable": "Incomplete sweep: HB 217 official page returned HTTP 403; no full-text search possible"
  },
  "AL": {
   "attempted": "2026-12-25",
@@ -24,7 +23,7 @@
   "unreadable": "official-site search returned no AV bill pages (searched 0 pages)"
  },
  "AZ": {
-  "attempted": "2026-12-25",
+  "attempted": "2026-12-26",
   "bills_found": [
    "SB 1320",
    "SB 1552 (AV provisions unverified in signed text)",
@@ -38,7 +37,7 @@
    "https://apps.azleg.gov/api/Bill/?sessionID=129",
    "https://www.azleg.gov/legtext/57leg/2R/bills/SB1417P.pdf"
   ],
-  "unreadable": "insufficient_official_html / (searched 1 pages)"
+  "unreadable": "Incomplete sweep: azleg.gov not opened; no full-text search possible"
  },
  "CA": {
   "attempted": "2026-12-25",
@@ -51,12 +50,14 @@
   "unreadable": "official-site search returned no AV bill pages (searched 0 pages)"
  },
  "CT": {
-  "attempted": "2026-12-25",
+  "attempted": "2026-12-26",
   "bills_found": [],
   "checked": null,
   "searched": 0,
-  "sources_read": [],
-  "unreadable": "official-site search returned no AV bill pages (searched 0 pages)"
+  "sources_read": [
+   "https://www.cga.ct.gov/asp/cgabillstatus/cgabillstatus.asp?selBillType=Bill&which_year=2026&bill_num=1"
+  ],
+  "unreadable": "Incomplete sweep: Official bill-status page readable but no full-text/subject search available; no AV bill located"
  },
  "DC": {
   "attempted": "2026-12-25",
@@ -69,7 +70,7 @@
   "unreadable": "official-site search returned no AV bill pages (searched 0 pages)"
  },
  "FL": {
-  "attempted": "2026-12-25",
+  "attempted": "2026-12-26",
   "bills_found": [
    "HB 1469 (dead)",
    "SB 1616 (dead)",
@@ -78,11 +79,10 @@
   "checked": "2026-10-15",
   "searched": 1,
   "sources_read": [
-   "https://www.flsenate.gov/Session/Bill/2026/1469",
-   "https://www.flsenate.gov/Session/Bill/2026/1616",
-   "https://www.flsenate.gov/Session/Bill/2026/1258"
+   "https://www.flsenate.gov/Session/Bills/2026?keyword=autonomous+vehicle",
+   "https://www.flsenate.gov/Session/Bill/2026/1469"
   ],
-  "unreadable": "insufficient_official_html / (searched 1 pages)"
+  "unreadable": "Incomplete sweep: Official keyword search returned only first results page without AV bills; full-text search not possible; flsenate.gov (no www) did not resolve"
  },
  "GA": {
   "attempted": "2026-12-25",
@@ -95,7 +95,7 @@
   "unreadable": "official-site search returned no AV bill pages (searched 0 pages)"
  },
  "IA": {
-  "attempted": "2026-12-25",
+  "attempted": "2026-12-26",
   "bills_found": [
    "HF 2673",
    "SF 2384",
@@ -105,10 +105,9 @@
   "checked": "2026-10-15",
   "searched": 0,
   "sources_read": [
-   "https://www.legis.iowa.gov/legislation/billTracking/billHistory?billName=SF2384&ga=91",
-   "https://www.legis.iowa.gov/legislation/BillBook?ba=HF2673&ga=91"
+   "https://www.legis.iowa.gov/legislation/BillBook?ga=91&ba=HF2673"
   ],
-  "unreadable": "official-site search returned no AV bill pages (searched 0 pages)"
+  "unreadable": "Incomplete sweep: Bill page content collapsed; no full-text search possible"
  },
  "ID": {
   "attempted": "2026-12-25",
@@ -121,12 +120,14 @@
   "unreadable": "insufficient_official_html / (searched 1 pages)"
  },
  "IN": {
-  "attempted": "2026-12-25",
+  "attempted": "2026-12-26",
   "bills_found": [],
   "checked": null,
   "searched": 0,
-  "sources_read": [],
-  "unreadable": "official-site search returned no AV bill pages (searched 0 pages)"
+  "sources_read": [
+   "https://iga.in.gov/legislative/2026/bills?search=autonomous"
+  ],
+  "unreadable": "Incomplete sweep: iga.in.gov is JavaScript-only; no content"
  },
  "KS": {
   "attempted": "2026-12-25",
@@ -139,7 +140,7 @@
   "unreadable": "official-site search returned no AV bill pages (searched 0 pages)"
  },
  "LA": {
-  "attempted": "2026-12-25",
+  "attempted": "2026-12-26",
   "bills_found": [
    "SB 133"
   ],
@@ -149,7 +150,7 @@
    "https://www.legis.la.gov/legis/BillInfo.aspx?s=26RS&b=SB133&sbi=y",
    "https://www.legis.la.gov/legis/ViewDocument.aspx?d=1480149"
   ],
-  "unreadable": "official-site search returned no AV bill pages (searched 0 pages)"
+  "unreadable": "Incomplete sweep: legis.la.gov did not resolve in session network"
  },
  "MA": {
   "attempted": "2026-12-25",
@@ -162,14 +163,14 @@
   "unreadable": "official-site search returned no AV bill pages (searched 0 pages)"
  },
  "ME": {
-  "attempted": "2026-12-25",
+  "attempted": "2026-12-26",
   "bills_found": [],
   "checked": "2026-10-15",
   "searched": 0,
   "sources_read": [
-   "https://legislature.maine.gov/legis/bills/display_ps.asp?LD=1209&snum=132"
+   "https://legislature.maine.gov/"
   ],
-  "unreadable": "official-site search returned no AV bill pages (searched 0 pages)"
+  "unreadable": "Incomplete sweep: Site readable but bill search form could not be run"
  },
  "MI": {
   "attempted": "2026-12-25",
@@ -182,17 +183,19 @@
   "unreadable": "official-site search returned no AV bill pages (searched 0 pages)"
  },
  "MO": {
-  "attempted": "2026-12-25",
+  "attempted": "2026-12-26",
   "bills_found": [
    "SB 1050 (hearing only; session over)",
-   "HB 2069 (not read)"
+   "HB 2069 (not read)",
+   "HB 2069 (House passed 2026-03-12 as HCS HBs 2069 & 2208; final status unverified)"
   ],
   "checked": "2026-10-15",
   "searched": 0,
   "sources_read": [
-   "https://www.senate.mo.gov/BillTracking/Bills/BillInformation?year=2026&billid=277"
+   "https://documents.house.mo.gov/billtracking/bills261/sumpdf/HB2069P.pdf",
+   "https://documents.house.mo.gov/billtracking/bills261/rollcalls/037.007.pdf"
   ],
-  "unreadable": "official-site search returned no AV bill pages (searched 0 pages)"
+  "unreadable": "Incomplete sweep: house.mo.gov did not resolve; final status of HB 2069/HB 2208 not verifiable from official site"
  },
  "MS": {
   "attempted": "2026-12-25",
@@ -205,16 +208,16 @@
   "unreadable": "official-site search returned no AV bill pages (searched 0 pages)"
  },
  "NC": {
-  "attempted": "2026-12-25",
+  "attempted": "2026-12-26",
   "bills_found": [
    "H 394 (incidental AV exemption)"
   ],
   "checked": "2026-10-15",
   "searched": 1,
   "sources_read": [
-   "https://www.ncleg.gov/BillLookUp/2025/H394"
+   "https://www.ncleg.gov/Search/BillSearch (HTTP 404)"
   ],
-  "unreadable": "insufficient_official_html / (searched 1 pages)"
+  "unreadable": "Incomplete sweep: ncleg.gov search returned HTTP 404"
  },
  "ND": {
   "attempted": "2026-12-25",
@@ -227,14 +230,14 @@
   "unreadable": "insufficient_official_html / (searched 1 pages)"
  },
  "NH": {
-  "attempted": "2026-12-25",
+  "attempted": "2026-12-26",
   "bills_found": [],
   "checked": "2026-10-15",
   "searched": 0,
   "sources_read": [
-   "https://gc.nh.gov/bill_status/billinfo.aspx?id=207"
+   "https://gc.nh.gov/bill_status/billinfo.aspx (search error)"
   ],
-  "unreadable": "official-site search returned no AV bill pages (searched 0 pages)"
+  "unreadable": "Incomplete sweep: gc.nh.gov search returned an error"
  },
  "NJ": {
   "attempted": "2026-12-25",
@@ -247,7 +250,7 @@
   "unreadable": "insufficient_official_html / (searched 1 pages)"
  },
  "NV": {
-  "attempted": "2026-12-25",
+  "attempted": "2026-12-26",
   "bills_found": [
    "AB 523",
    "SB 395 (dead)"
@@ -255,10 +258,9 @@
   "checked": "2026-10-15",
   "searched": 0,
   "sources_read": [
-   "https://archive.leg.state.nv.us/Session/83rd2025/Bills/SB/SB395.pdf",
-   "https://archive.leg.state.nv.us/Session/83rd2025/Bills/AB/AB523_EN.pdf"
+   "https://www.leg.state.nv.us/App/NELIS/REL/83rd2025/Bill/12219/Overview"
   ],
-  "unreadable": "official-site search returned no AV bill pages (searched 0 pages)"
+  "unreadable": "Incomplete sweep: Overview page lacked title/status; no full-text search possible"
  },
  "NY": {
   "attempted": "2026-12-25",
@@ -271,14 +273,14 @@
   "unreadable": "official-site search returned no AV bill pages (searched 0 pages)"
  },
  "OK": {
-  "attempted": "2026-12-25",
+  "attempted": "2026-12-26",
   "bills_found": [],
   "checked": "2026-10-15",
   "searched": 1,
   "sources_read": [
-   "https://www.oklegislature.gov/BillInfo.aspx?Bill=sb546&Session=2600"
+   "https://www.oklegislature.gov/"
   ],
-  "unreadable": "insufficient_official_html / (searched 1 pages)"
+  "unreadable": "Incomplete sweep: Site readable but bill text search could not be run"
  },
  "OR": {
   "attempted": "2026-12-25",
@@ -291,14 +293,14 @@
   "unreadable": "official-site search returned no AV bill pages (searched 0 pages)"
  },
  "RI": {
-  "attempted": "2026-12-25",
+  "attempted": "2026-12-26",
   "bills_found": [],
   "checked": "2026-10-15",
   "searched": 1,
   "sources_read": [
-   "https://status.rilegislature.gov/"
+   "https://www.rilegislature.gov/"
   ],
-  "unreadable": "insufficient_official_html / (searched 1 pages)"
+  "unreadable": "Incomplete sweep: Site readable but bill tracker search could not be run"
  },
  "SC": {
   "attempted": "2026-12-25",
@@ -311,16 +313,16 @@
   "unreadable": "insufficient_official_html / (searched 1 pages)"
  },
  "TN": {
-  "attempted": "2026-12-25",
+  "attempted": "2026-12-26",
   "bills_found": [
    "SB 2253"
   ],
   "checked": "2026-10-15",
   "searched": 0,
   "sources_read": [
-   "https://wapp.capitol.tn.gov/apps/BillInfo/Default?BillNumber=SB2253&GA=114"
+   "https://wapp.capitol.tn.gov/apps/BillInfo/Default.aspx?BillNumber=SB2253&GA=114"
   ],
-  "unreadable": "official-site search returned no AV bill pages (searched 0 pages)"
+  "unreadable": "Incomplete sweep: Only known bill SB 2253 read; no full-text search possible"
  },
  "TX": {
   "attempted": "2026-12-25",
@@ -333,7 +335,7 @@
   "unreadable": "official-site search returned no AV bill pages (searched 0 pages)"
  },
  "VA": {
-  "attempted": "2026-12-25",
+  "attempted": "2026-12-26",
   "bills_found": [
    "HB 1124",
    "HB 1125 (unverified)",
@@ -341,8 +343,10 @@
   ],
   "checked": null,
   "searched": 0,
-  "sources_read": [],
-  "unreadable": "official-site search returned no AV bill pages (searched 0 pages)"
+  "sources_read": [
+   "https://lis.virginia.gov/bill-details/20261/HB582 (JavaScript only)"
+  ],
+  "unreadable": "Incomplete sweep: lis.virginia.gov is JavaScript-only; no content"
  },
  "VT": {
   "attempted": "2026-12-25",
@@ -355,7 +359,7 @@
   "unreadable": "official-site search returned no AV bill pages (searched 0 pages)"
  },
  "WI": {
-  "attempted": "2026-12-25",
+  "attempted": "2026-12-26",
   "bills_found": [
    "SB 831 (dead)",
    "AB 848 (dead)"
@@ -363,10 +367,9 @@
   "checked": "2026-10-15",
   "searched": 0,
   "sources_read": [
-   "https://docs.legis.wisconsin.gov/2025/proposals/sb831",
-   "https://docs.legis.wisconsin.gov/2025/proposals/ab848"
+   "https://docs.legis.wisconsin.gov/search (HTTP 503)"
   ],
-  "unreadable": "official-site search returned no AV bill pages (searched 0 pages)"
+  "unreadable": "Incomplete sweep: docs.legis.wisconsin.gov returned HTTP 503"
  },
  "WV": {
   "attempted": "2026-12-25",
