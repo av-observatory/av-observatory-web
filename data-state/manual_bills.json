@@ -458,5 +458,30 @@
     "source_url": "https://lis.virginia.gov/bill-details/20261/SB320/text/CHAP0180",
     "repository_url": "https://lis.virginia.gov/bill-details/20261/SB320/text/CHAP0180",
     "source_feed": "manual_official"
+  },
+  {
+    "id": "sc-s207-127",
+    "jurisdiction": "SC",
+    "number": "S 207",
+    "title": "South Carolina Autonomous Vehicle Safety and Innovation Act",
+    "summary": "S. 207 would enact the South Carolina Autonomous Vehicle Safety and Innovation Act, adding Chapter 38 to Title 56 to authorize fully autonomous passenger vehicles and set requirements for commercial operation, insurance, public safety, emergency response, passenger privacy, cybersecurity and consumer protection, and adding Section 58-23-1730 to regulate autonomous passenger vehicles under the transportation network company provisions. Prefiled December 15, 2026 and referred to the Senate Committee on Transportation.",
+    "takeaway": "Prefiled bill would authorize fully autonomous passenger vehicles and commercial driverless operation in South Carolina, with DMV authorization and insurance requirements.",
+    "source_summary": "Official South Carolina Legislature bill page and prefiled text (127th General Assembly).",
+    "summary_method": "Auto-collected from the official legislature record; no figures taken from news coverage",
+    "summary_quality": "reviewed_substantive",
+    "summary_reviewed_at": "2026-12-27",
+    "status": "introduced",
+    "measure_type": "bill",
+    "last_action_date": "2026-12-15",
+    "last_action": "Senate: Prefiled; referred to Committee on Transportation.",
+    "session": "127",
+    "progress_stage": "committee",
+    "stage_dates": {
+      "introduced": "2026-12-15",
+      "committee": "2026-12-15"
+    },
+    "hearings": [],
+    "source_url": "https://www.scstatehouse.gov/sess127_2027-2028/bills/207",
+    "repository_url": "https://www.scstatehouse.gov/sess127_2027-2028/bills/207"
   }
 ]
