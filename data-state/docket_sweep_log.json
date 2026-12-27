@@ -14,9 +14,13 @@
   "unreadable": "official-site search returned no AV bill pages (searched 0 pages)"
  },
  "AL": {
-  "attempted": "2026-12-26",
+  "attempted": "2026-12-27",
   "searched": 0,
-  "unreadable": "official-site search returned no AV bill pages (searched 0 pages)"
+  "unreadable": "Official bill pages redirect to alaleg.gov, which this environment cannot resolve; only web-search snippets seen. Candidate HB 560 not verified on the official record, so not added.",
+  "sources_read": [],
+  "bills_found": [
+   "SB 222 (already tracked)"
+  ]
  },
  "AR": {
   "attempted": "2026-12-26",
@@ -41,9 +45,16 @@
   "unreadable": "official-site search returned no AV bill pages (searched 0 pages)"
  },
  "CA": {
-  "attempted": "2026-12-26",
+  "attempted": "2026-12-27",
   "searched": 0,
-  "unreadable": "official-site search returned no AV bill pages (searched 0 pages)"
+  "unreadable": "leginfo returned 403/no direct page; statuses seen only via search snippets of third-party sources; bills already tracked.",
+  "sources_read": [],
+  "bills_found": [
+   "AB 33",
+   "AB 2193",
+   "SB 480",
+   "SB 1246 (already tracked)"
+  ]
  },
  "CO": {
   "attempted": "2026-12-26",
@@ -59,9 +70,13 @@
   "unreadable": "official-site search returned no AV bill pages (searched 0 pages)"
  },
  "DC": {
-  "attempted": "2026-12-26",
+  "attempted": "2026-12-27",
   "searched": 0,
-  "unreadable": "official-site search returned no AV bill pages (searched 0 pages)"
+  "unreadable": "LIMS page returned only an application shell with no bill content; B26-0684 already tracked (not re-verified today).",
+  "sources_read": [],
+  "bills_found": [
+   "B26-0684 (already tracked)"
+  ]
  },
  "DE": {
   "attempted": "2026-12-26",
@@ -85,9 +100,11 @@
   "unreadable": "official-site search returned no AV bill pages (searched 0 pages)"
  },
  "GA": {
-  "attempted": "2026-12-26",
+  "attempted": "2026-12-27",
   "searched": 0,
-  "unreadable": "official-site search returned no AV bill pages (searched 0 pages)"
+  "unreadable": "legis.ga.gov bill pages load via JavaScript and returned no content; candidate HR 1371 (study committee resolution) not verified on the official record.",
+  "sources_read": [],
+  "bills_found": []
  },
  "HI": {
   "attempted": "2026-12-26",
@@ -111,9 +128,11 @@
   "unreadable": "official-site search returned no AV bill pages (searched 0 pages)"
  },
  "ID": {
-  "attempted": "2026-12-26",
+  "attempted": "2026-12-27",
   "searched": 0,
-  "unreadable": "official-site search returned no AV bill pages (searched 0 pages)"
+  "unreadable": "Official 2026 bill index appeared in search but no AV bill text could be read; full-text search not possible.",
+  "sources_read": [],
+  "bills_found": []
  },
  "IL": {
   "attempted": "2026-12-26",
@@ -129,9 +148,11 @@
   "unreadable": "official-site search returned no AV bill pages (searched 0 pages)"
  },
  "KS": {
-  "attempted": "2026-12-26",
+  "attempted": "2026-12-27",
   "searched": 0,
-  "unreadable": "official-site search returned no AV bill pages (searched 0 pages)"
+  "unreadable": "Official site search returned no 2026 AV bill pages; bill pages not readable via search.",
+  "sources_read": [],
+  "bills_found": []
  },
  "KY": {
   "attempted": "2026-12-26",
@@ -152,9 +173,15 @@
   "unreadable": "official-site search returned no AV bill pages (searched 0 pages)"
  },
  "MA": {
-  "attempted": "2026-12-26",
+  "attempted": "2026-12-27",
   "searched": 0,
-  "unreadable": "official-site search returned no AV bill pages (searched 0 pages)"
+  "unreadable": "malegislature.gov bill pages seen only as search results, not opened.",
+  "sources_read": [],
+  "bills_found": [
+   "S 2393",
+   "S 2379",
+   "H 3669 (already tracked)"
+  ]
  },
  "MD": {
   "attempted": "2026-12-26",
@@ -172,9 +199,11 @@
   "unreadable": "official-site search returned no AV bill pages (searched 0 pages)"
  },
  "MI": {
-  "attempted": "2026-12-26",
+  "attempted": "2026-12-27",
   "searched": 0,
-  "unreadable": "official-site search returned no AV bill pages (searched 0 pages)"
+  "unreadable": "Official site search returned only compiled law (MCL Ch. 300 / 257); bill list not readable.",
+  "sources_read": [],
+  "bills_found": []
  },
  "MN": {
   "attempted": "2026-12-26",
@@ -195,9 +224,13 @@
   "unreadable": "official-site search returned no AV bill pages (searched 0 pages)"
  },
  "MS": {
-  "attempted": "2026-12-26",
+  "attempted": "2026-12-27",
   "searched": 0,
-  "unreadable": "official-site search returned no AV bill pages (searched 0 pages)"
+  "unreadable": "billstatus.ls.state.ms.us not re-opened today.",
+  "sources_read": [],
+  "bills_found": [
+   "SB 2269 (already tracked)"
+  ]
  },
  "MT": {
   "attempted": "2026-12-26",
@@ -217,9 +250,13 @@
   "unreadable": "official-site search returned no AV bill pages (searched 0 pages)"
  },
  "ND": {
-  "attempted": "2026-12-26",
+  "attempted": "2026-12-27",
   "searched": 0,
-  "unreadable": "official-site search returned no AV bill pages (searched 0 pages)"
+  "unreadable": "Official subject index seen in search results; not opened.",
+  "sources_read": [],
+  "bills_found": [
+   "HB 1614 (failed Senate 2-43; dead)"
+  ]
  },
  "NE": {
   "attempted": "2026-12-26",
@@ -237,9 +274,11 @@
   "unreadable": "official-site search returned no AV bill pages (searched 0 pages)"
  },
  "NJ": {
-  "attempted": "2026-12-26",
+  "attempted": "2026-12-27",
   "searched": 0,
-  "unreadable": "official-site search returned no AV bill pages (searched 0 pages)"
+  "unreadable": "Official site not opened today.",
+  "sources_read": [],
+  "bills_found": []
  },
  "NM": {
   "attempted": "2026-12-26",
@@ -261,9 +300,11 @@
   "unreadable": "official-site search returned no AV bill pages (searched 0 pages)"
  },
  "NY": {
-  "attempted": "2026-12-26",
+  "attempted": "2026-12-27",
   "searched": 0,
-  "unreadable": "official-site search returned no AV bill pages (searched 0 pages)"
+  "unreadable": "Official site not opened today.",
+  "sources_read": [],
+  "bills_found": []
  },
  "OH": {
   "attempted": "2026-12-26",
@@ -281,9 +322,13 @@
   "unreadable": "official-site search returned no AV bill pages (searched 0 pages)"
  },
  "OR": {
-  "attempted": "2026-12-26",
+  "attempted": "2026-12-27",
   "searched": 0,
-  "unreadable": "official-site search returned no AV bill pages (searched 0 pages)"
+  "unreadable": "Official page seen in search results, not opened.",
+  "sources_read": [],
+  "bills_found": [
+   "HB 4085 (already tracked)"
+  ]
  },
  "PA": {
   "attempted": "2026-12-26",
@@ -301,9 +346,17 @@
   "unreadable": "official-site search returned no AV bill pages (searched 0 pages)"
  },
  "SC": {
-  "attempted": "2026-12-26",
+  "attempted": "2026-12-27",
   "searched": 0,
-  "unreadable": "official-site search returned no AV bill pages (searched 0 pages)"
+  "unreadable": null,
+  "checked": "2026-12-27",
+  "sources_read": [
+   "https://www.scstatehouse.gov/sess127_2027-2028/bills/207",
+   "https://www.scstatehouse.gov/sess127_2027-2028/prever/207_20261215.htm"
+  ],
+  "bills_found": [
+   "S 207"
+  ]
  },
  "SD": {
   "attempted": "2026-12-26",
@@ -323,9 +376,11 @@
   "unreadable": "official-site search returned no AV bill pages (searched 0 pages)"
  },
  "TX": {
-  "attempted": "2026-12-26",
+  "attempted": "2026-12-27",
   "searched": 0,
-  "unreadable": "official-site search returned no AV bill pages (searched 0 pages)"
+  "unreadable": "Search surfaced interim committee hearing notice only; no bill search readable. 89R bills HB 3837/HB 5426 status not verified.",
+  "sources_read": [],
+  "bills_found": []
  },
  "UT": {
   "attempted": "2026-12-26",
@@ -345,9 +400,14 @@
   "unreadable": "official-site search returned no AV bill pages (searched 0 pages)"
  },
  "VT": {
-  "attempted": "2026-12-26",
+  "attempted": "2026-12-27",
   "searched": 0,
-  "unreadable": "official-site search returned no AV bill pages (searched 0 pages)"
+  "unreadable": "Official S.149 page opened: it is a fuel-tax bill, not AV; no AV bill identified; full-text search not possible.",
+  "checked": "2026-12-27",
+  "sources_read": [
+   "https://legislature.vermont.gov/bill/status/2026/S.149"
+  ],
+  "bills_found": []
  },
  "WA": {
   "attempted": "2026-12-26",
@@ -369,9 +429,11 @@
   "unreadable": "official-site search returned no AV bill pages (searched 0 pages)"
  },
  "WV": {
-  "attempted": "2026-12-26",
+  "attempted": "2026-12-27",
   "searched": 0,
-  "unreadable": "official-site search returned no AV bill pages (searched 0 pages)"
+  "unreadable": "Official bill search not readable; only SB 309 enrolled text surfaced (insurance, not AV).",
+  "sources_read": [],
+  "bills_found": []
  },
  "WY": {
   "attempted": "2026-12-26",
