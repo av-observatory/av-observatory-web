@@ -5,13 +5,13 @@
   "source_api": "https://data.sf.gov/resource/vw6y-z8j6.json",
   "selection": "Exact service_name match: Autonomous Vehicle Complaints. Other city request types and unclassified AV mentions are excluded.",
   "limitations": "These are public 311 requests, not verified incidents. The published subtypes describe how SF311 classified a request, not the specific behavior alleged. Operator identity is unavailable; the AV category begins in April 2025.",
-  "source_data_as_of": "2026-12-27T01:00:00.000",
-  "total_records": 1206,
+  "source_data_as_of": "2026-12-28T01:00:00.000",
+  "total_records": 1209,
   "markets": [
     {
       "market": "San Francisco",
       "state": "CA",
-      "complaints": 1206
+      "complaints": 1209
     }
   ],
   "monthly": [
@@ -139,7 +139,7 @@
       "month": "2026-12",
       "market": "San Francisco",
       "state": "CA",
-      "complaints": 81
+      "complaints": 84
     }
   ],
   "records": [
@@ -19438,6 +19438,54 @@
       "long": null,
       "neighborhood": "",
       "source_url": "https://data.sf.gov/resource/vw6y-z8j6.json?service_request_id=202000458489"
+    },
+    {
+      "id": "SF-202000459642",
+      "source_id": "202000459642",
+      "state": "CA",
+      "market": "San Francisco",
+      "requested_datetime": "2026-12-27T11:01:50.000",
+      "requested_date": "2026-12-27",
+      "month": "2026-12",
+      "type": "incident_report",
+      "status": "Open",
+      "agency": "MTA - Autonomous Vehicles Complaints",
+      "lat": 37.7335503475,
+      "long": -122.434144399,
+      "neighborhood": "Glen Park",
+      "source_url": "https://data.sf.gov/resource/vw6y-z8j6.json?service_request_id=202000459642"
+    },
+    {
+      "id": "SF-202000461324",
+      "source_id": "202000461324",
+      "state": "CA",
+      "market": "San Francisco",
+      "requested_datetime": "2026-12-27T19:36:01.000",
+      "requested_date": "2026-12-27",
+      "month": "2026-12",
+      "type": "other",
+      "status": "Open",
+      "agency": "MTA - Autonomous Vehicles Complaints",
+      "lat": null,
+      "long": null,
+      "neighborhood": "",
+      "source_url": "https://data.sf.gov/resource/vw6y-z8j6.json?service_request_id=202000461324"
+    },
+    {
+      "id": "SF-202000461457",
+      "source_id": "202000461457",
+      "state": "CA",
+      "market": "San Francisco",
+      "requested_datetime": "2026-12-27T21:29:28.000",
+      "requested_date": "2026-12-27",
+      "month": "2026-12",
+      "type": "incident_report",
+      "status": "Open",
+      "agency": "MTA - Autonomous Vehicles Complaints",
+      "lat": 37.7800925119,
+      "long": -122.4847320969,
+      "neighborhood": "Outer Richmond",
+      "source_url": "https://data.sf.gov/resource/vw6y-z8j6.json?service_request_id=202000461457"
     }
   ]
 }
