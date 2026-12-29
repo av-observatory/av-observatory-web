@@ -458,5 +458,29 @@
     "source_url": "https://lis.virginia.gov/bill-details/20261/SB320/text/CHAP0180",
     "repository_url": "https://lis.virginia.gov/bill-details/20261/SB320/text/CHAP0180",
     "source_feed": "manual_official"
+  },
+  {
+    "id": "mo-hb211-2027r",
+    "jurisdiction": "MO",
+    "number": "HB 211",
+    "title": "Establishes certain requirements relating to the operation of autonomous vehicles",
+    "summary": "As prefiled, HB 211 (the \"Autonomous Vehicle Public Safety Act\") would bar registration of an autonomous vehicle in Missouri unless it meets all applicable state and federal motor vehicle standards. It would also bar an autonomous vehicle from transporting goods or passengers, except for personal nonrevenue use, unless a licensed human operator is physically present and able to monitor and intervene. It would also amend section 304.012, RSMo, to require an endorsed, licensed driver able to actively control each motor vehicle.",
+    "takeaway": "Would require a licensed human operator in autonomous vehicles that carry goods or passengers for commerce, and would restrict registration of autonomous vehicles.",
+    "source_summary": "Official Missouri House bill text of HB 211 as prefiled (104th General Assembly, 1st Regular Session).",
+    "summary_method": "Maintainer-written from the official Missouri House bill text; no figures taken from news coverage",
+    "summary_quality": "reviewed_substantive",
+    "summary_reviewed_at": "2026-12-29",
+    "status": "introduced",
+    "measure_type": "bill",
+    "last_action_date": "2026-12-01",
+    "last_action": "Prefiled (H).",
+    "session": "2027",
+    "progress_stage": "introduced",
+    "stage_dates": {
+      "introduced": "2026-12-01"
+    },
+    "hearings": [],
+    "source_url": "https://documents.house.mo.gov/billtracking/bills271/hlrbillspdf/0836H.01I.pdf",
+    "repository_url": "https://documents.house.mo.gov/billtracking/bills271/hlrbillspdf/0836H.01I.pdf"
   }
 ]
