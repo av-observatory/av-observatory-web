@@ -14,9 +14,9 @@
   "unreadable": "official-site search returned no AV bill pages (searched 0 pages)"
  },
  "AL": {
-  "attempted": "2026-12-29",
+  "attempted": "2026-12-30",
   "searched": 0,
-  "unreadable": "official-site search returned no AV bill pages (searched 0 pages)"
+  "unreadable": "Official full-text search not reachable this run; existing tracker bills not re-verified."
  },
  "AR": {
   "attempted": "2026-12-29",
@@ -41,9 +41,9 @@
   "unreadable": "official-site search returned no AV bill pages (searched 0 pages)"
  },
  "CA": {
-  "attempted": "2026-12-29",
+  "attempted": "2026-12-30",
   "searched": 0,
-  "unreadable": "official-site search returned no AV bill pages (searched 0 pages)"
+  "unreadable": "Official full-text search not reachable this run; existing tracker bills not re-verified."
  },
  "CO": {
   "attempted": "2026-12-29",
@@ -59,9 +59,9 @@
   "unreadable": "official-site search returned no AV bill pages (searched 0 pages)"
  },
  "DC": {
-  "attempted": "2026-12-29",
+  "attempted": "2026-12-30",
   "searched": 0,
-  "unreadable": "official-site search returned no AV bill pages (searched 0 pages)"
+  "unreadable": "Official full-text search not reachable this run; existing tracker bills not re-verified."
  },
  "DE": {
   "attempted": "2026-12-29",
@@ -85,9 +85,10 @@
   "unreadable": "official-site search returned no AV bill pages (searched 0 pages)"
  },
  "GA": {
-  "attempted": "2026-12-29",
+  "attempted": "2026-12-30",
+  "bills_found": [],
   "searched": 0,
-  "unreadable": "official-site search returned no AV bill pages (searched 0 pages)"
+  "unreadable": "legis.ga.gov bill pages are JS-rendered and document PDFs unreadable; could not identify AV bills. A study measure (docs 242836/246587) unidentified."
  },
  "HI": {
   "attempted": "2026-12-29",
@@ -111,9 +112,13 @@
   "unreadable": "official-site search returned no AV bill pages (searched 0 pages)"
  },
  "ID": {
-  "attempted": "2026-12-29",
-  "searched": 0,
-  "unreadable": "official-site search returned no AV bill pages (searched 0 pages)"
+  "attempted": "2026-12-30",
+  "bills_found": [],
+  "checked": "2026-12-30",
+  "sources_read": [
+   "https://legislature.idaho.gov/sessioninfo/2026/legislation/"
+  ],
+  "unreadable": "2026 bill index titles scanned; none mention AV; full-text search not available"
  },
  "IL": {
   "attempted": "2026-12-29",
@@ -129,9 +134,10 @@
   "unreadable": "official-site search returned no AV bill pages (searched 0 pages)"
  },
  "KS": {
-  "attempted": "2026-12-29",
+  "attempted": "2026-12-30",
+  "bills_found": [],
   "searched": 0,
-  "unreadable": "official-site search returned no AV bill pages (searched 0 pages)"
+  "unreadable": "No official full-text search; web search found only existing statutes K.S.A. 8-2901 to 8-2911 and no 2026 AV bill."
  },
  "KY": {
   "attempted": "2026-12-29",
@@ -152,9 +158,9 @@
   "unreadable": "official-site search returned no AV bill pages (searched 0 pages)"
  },
  "MA": {
-  "attempted": "2026-12-29",
+  "attempted": "2026-12-30",
   "searched": 0,
-  "unreadable": "official-site search returned no AV bill pages (searched 0 pages)"
+  "unreadable": "Official full-text search not reachable this run; existing tracker bills not re-verified."
  },
  "MD": {
   "attempted": "2026-12-29",
@@ -172,9 +178,13 @@
   "unreadable": "official-site search returned no AV bill pages (searched 0 pages)"
  },
  "MI": {
-  "attempted": "2026-12-29",
+  "attempted": "2026-12-30",
+  "bills_found": [],
   "searched": 0,
-  "unreadable": "official-site search returned no AV bill pages (searched 0 pages)"
+  "sources_read": [
+   "https://www.legislature.mi.gov/Bills/Bill?ObjectName=2026-HB-5995"
+  ],
+  "unreadable": "Official bill search page returned 3,862 results and ignored the keyword filter; only first ~100k chars read. HB 5995 (PA 66 of 2026) read and is NOT AV (automated traffic enforcement points)."
  },
  "MN": {
   "attempted": "2026-12-29",
@@ -195,9 +205,9 @@
   "unreadable": "official-site search returned no AV bill pages (searched 0 pages)"
  },
  "MS": {
-  "attempted": "2026-12-29",
+  "attempted": "2026-12-30",
   "searched": 0,
-  "unreadable": "official-site search returned no AV bill pages (searched 0 pages)"
+  "unreadable": "Official full-text search not reachable this run; existing tracker bills not re-verified."
  },
  "MT": {
   "attempted": "2026-12-29",
@@ -217,9 +227,15 @@
   "unreadable": "FileNotFoundError /mora/planyourvisit/upload/Wilderness-Trip-Planner; HTTPError /17r5bq; HTTPError /mora/planyourvisit/trails-and-backcountry-camp-co (searched 10 pages)"
  },
  "ND": {
-  "attempted": "2026-12-29",
-  "searched": 0,
-  "unreadable": "official-site search returned no AV bill pages (searched 0 pages)"
+  "attempted": "2026-12-30",
+  "bills_found": [
+   "HB 1614 (failed 2025-03-31, Senate 2-43)"
+  ],
+  "checked": "2026-12-30",
+  "sources_read": [
+   "https://ndlegis.gov/assembly/69-2025/regular/bill-actions/ba1614.html"
+  ],
+  "unreadable": null
  },
  "NE": {
   "attempted": "2026-12-29",
@@ -237,9 +253,9 @@
   "unreadable": "official-site search returned no AV bill pages (searched 0 pages)"
  },
  "NJ": {
-  "attempted": "2026-12-29",
+  "attempted": "2026-12-30",
   "searched": 0,
-  "unreadable": "official-site search returned no AV bill pages (searched 0 pages)"
+  "unreadable": "Official full-text search not reachable this run; existing tracker bills not re-verified."
  },
  "NM": {
   "attempted": "2026-12-29",
@@ -261,9 +277,9 @@
   "unreadable": "official-site search returned no AV bill pages (searched 0 pages)"
  },
  "NY": {
-  "attempted": "2026-12-29",
+  "attempted": "2026-12-30",
   "searched": 0,
-  "unreadable": "official-site search returned no AV bill pages (searched 0 pages)"
+  "unreadable": "Official full-text search not reachable this run; existing tracker bills not re-verified."
  },
  "OH": {
   "attempted": "2026-12-29",
@@ -281,9 +297,9 @@
   "unreadable": "official-site search returned no AV bill pages (searched 0 pages)"
  },
  "OR": {
-  "attempted": "2026-12-29",
+  "attempted": "2026-12-30",
   "searched": 0,
-  "unreadable": "official-site search returned no AV bill pages (searched 0 pages)"
+  "unreadable": "Official full-text search not reachable this run; existing tracker bills not re-verified."
  },
  "PA": {
   "attempted": "2026-12-29",
@@ -301,9 +317,15 @@
   "unreadable": "official-site search returned no AV bill pages (searched 0 pages)"
  },
  "SC": {
-  "attempted": "2026-12-29",
-  "searched": 0,
-  "unreadable": "official-site search returned no AV bill pages (searched 0 pages)"
+  "attempted": "2026-12-30",
+  "bills_found": [
+   "S 207 (127th, prefiled 2026-12-15)"
+  ],
+  "checked": "2026-12-30",
+  "sources_read": [
+   "https://www.scstatehouse.gov/sess127_2027-2028/bills/207.htm"
+  ],
+  "unreadable": "Full-text search of the 2025-2026 session not available; search surfaced only S 207 as AV-specific (H 3129/H 3969 are personal delivery devices, not AV)"
  },
  "SD": {
   "attempted": "2026-12-29",
@@ -323,9 +345,10 @@
   "unreadable": "official-site search returned no AV bill pages (searched 0 pages)"
  },
  "TX": {
-  "attempted": "2026-12-29",
+  "attempted": "2026-12-30",
+  "bills_found": [],
   "searched": 0,
-  "unreadable": "official-site search returned no AV bill pages (searched 0 pages)"
+  "unreadable": "capitol.texas.gov does not resolve from this session (network allowlist). Candidates seen only in search snippets, unverified: 90R HB 487 and HB 1250 (prefiled, AV authorization holders)."
  },
  "UT": {
   "attempted": "2026-12-29",
@@ -345,9 +368,13 @@
   "unreadable": "official-site search returned no AV bill pages (searched 0 pages)"
  },
  "VT": {
-  "attempted": "2026-12-29",
+  "attempted": "2026-12-30",
+  "bills_found": [],
   "searched": 0,
-  "unreadable": "official-site search returned no AV bill pages (searched 0 pages)"
+  "sources_read": [
+   "https://legislature.vermont.gov/bill/status/2026/S.149"
+  ],
+  "unreadable": "Official S.149 status page read: it is a fuel-tax indexing bill, not AV. No AV bill identified; full-text search unavailable."
  },
  "WA": {
   "attempted": "2026-12-29",
@@ -369,9 +396,10 @@
   "unreadable": "official-site search returned no AV bill pages (searched 0 pages)"
  },
  "WV": {
-  "attempted": "2026-12-29",
+  "attempted": "2026-12-30",
+  "bills_found": [],
   "searched": 0,
-  "unreadable": "official-site search returned no AV bill pages (searched 0 pages)"
+  "unreadable": "No official full-text search; web search found only existing Chapter 17H and no 2026 AV bill."
  },
  "WY": {
   "attempted": "2026-12-29",
