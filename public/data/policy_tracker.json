@@ -14,7 +14,7 @@
       "status": "request_for_comment",
       "date": "2018-01-18",
       "source_url": "https://www.federalregister.gov/documents/2018/01/18/2018-00671/removing-regulatory-barriers-for-vehicles-with-automated-driving-systems",
-      "verified_at": "2026-09-23",
+      "verified_at": "2026-12-31",
       "fmvss": [],
       "summary_quality": "manual_primary_source_verified",
       "summary_method": "federal_register_regulatory_text_review",
@@ -39,7 +39,7 @@
       "status": "advance_notice",
       "date": "2019-05-28",
       "source_url": "https://www.federalregister.gov/documents/2019/05/28/2019-11032/removing-regulatory-barriers-for-vehicles-with-automated-driving-systems",
-      "verified_at": "2026-09-23",
+      "verified_at": "2026-12-31",
       "fmvss": [],
       "summary_quality": "manual_primary_source_verified",
       "summary_method": "federal_register_regulatory_text_review",
@@ -64,7 +64,7 @@
       "status": "superseded_by_final",
       "date": "2020-03-30",
       "source_url": "https://www.federalregister.gov/d/2020-05886",
-      "verified_at": "2026-09-23",
+      "verified_at": "2026-12-31",
       "fmvss": [
         "201",
         "203",
@@ -102,7 +102,7 @@
       "status": "effective",
       "date": "2022-03-30",
       "source_url": "https://www.federalregister.gov/d/2022-05426",
-      "verified_at": "2026-09-23",
+      "verified_at": "2026-12-31",
       "fmvss": [
         "201",
         "203",
@@ -145,7 +145,7 @@
       "status": "effective",
       "date": "2026-06-03",
       "source_url": "https://www.federalregister.gov/d/2026-11080",
-      "verified_at": "2026-09-23",
+      "verified_at": "2026-12-31",
       "fmvss": [
         "204"
       ],
@@ -3885,6 +3885,24 @@
       "summary_quality": "manual_primary_source_verified",
       "summary_reviewed_at": "2026-12-03",
       "editorial_status": "verified"
+    },
+    {
+      "id": "auto-va-sb320-2026",
+      "level": "state",
+      "jurisdiction": "Virginia",
+      "title": "HB 582 / SB 320 (2026): autonomous truck-mounted attenuator pilot",
+      "summary": "Virginia Code § 33.2-274.2, added by 2026 Acts chapters 179 and 180 (HB 582 / SB 320), lets the Department of Transportation create a pilot program for autonomous truck-mounted attenuators in active mobile work zones on state-maintained highways. Units must pass a Department-approved test plan, operate in a leader-follower configuration with a remote operator, and be driven by an occupying human outside active work zones. The Department reports annually by December 1, and the section expires December 31, 2031. The effective date was not confirmed from the official record.",
+      "takeaway": "Virginia authorizes a Department of Transportation pilot for autonomous truck-mounted attenuators in mobile work zones, with approved testing, remote monitoring and a human driver outside work zones.",
+      "instrument": "legislation",
+      "status": "historical_status_unverified",
+      "date": "2026-04-06",
+      "source_url": "https://law.lis.virginia.gov/vacode/33.2-274.2/",
+      "verified_at": "2026-12-31",
+      "state": "VA",
+      "source_label": "Code of Virginia § 33.2-274.2 (2026, cc. 179, 180)",
+      "source_tier": "auto",
+      "review_status": "auto_collected",
+      "date_precision": "day"
     }
   ],
   "city_events": [
