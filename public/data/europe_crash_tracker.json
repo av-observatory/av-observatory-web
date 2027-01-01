@@ -626,8 +626,17 @@
     }
   ],
   "country_scope_note": "Coverage registry includes sovereign states conventionally treated as wholly or partly European, plus Kosovo. Inclusion in the registry is geographic/editorial and does not imply EU membership or a position on political status.",
-  "media_watch_checked_at": "2026-12-31",
+  "media_watch_checked_at": "2027-01-01",
   "media_watch": [
+    {
+      "title": "Tesla Robotaxi Expansion Stalls After Texas Crash Splits Austin Service Area",
+      "publisher": "scanx.trade",
+      "published": "2026-12-28",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOVzVKM1dTd0pscGtraHV1cTM1NE1fSFdacjRtb05zWHlpRXpyWDU0V0lzX250Z1RiQlRUTUFEVEt0WGFFRFptNVhtRWQzOGQyMkJxdng3VWpfd1dqRTdvd3RVZVhtV25pWWlTLWVSZ01NTVdSSHpod1U0bzUyTkYtck1ucUprMVYxbVo2SHFXOURGMkRTNUNtY2NPWHcxdmhBTkxKOWF3V3BOdWpMUlNrMVFQR0hLbWc?oc=5",
+      "query_language": "en-GB",
+      "first_seen": "2027-01-01",
+      "status": "unverified media headline; not counted as a crash"
+    },
     {
       "title": "Voiture autonome : 50 % d’accidents en moins, mais une assurance toujours salée",
       "publisher": "Caradisiac",
