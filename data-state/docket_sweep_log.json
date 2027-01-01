@@ -14,9 +14,9 @@
   "unreadable": "official-site search returned no AV bill pages (searched 0 pages)"
  },
  "AL": {
-  "attempted": "2026-12-31",
+  "attempted": "2027-01-01",
   "searched": 0,
-  "unreadable": "official-site search returned no AV bill pages (searched 0 pages)"
+  "unreadable": "alison.legislature.state.al.us redirects to alaleg.gov, which does not resolve in this session's network; no AL bill list read."
  },
  "AR": {
   "attempted": "2026-12-31",
@@ -41,9 +41,9 @@
   "unreadable": "official-site search returned no AV bill pages (searched 0 pages)"
  },
  "CA": {
-  "attempted": "2026-12-31",
+  "attempted": "2027-01-01",
   "searched": 0,
-  "unreadable": "official-site search returned no AV bill pages (searched 0 pages)"
+  "unreadable": "leginfo.legislature.ca.gov returned HTTP 403; no bills confirmed."
  },
  "CO": {
   "attempted": "2026-12-31",
@@ -59,9 +59,9 @@
   "unreadable": "official-site search returned no AV bill pages (searched 0 pages)"
  },
  "DC": {
-  "attempted": "2026-12-31",
+  "attempted": "2027-01-01",
   "searched": 0,
-  "unreadable": "official-site search returned no AV bill pages (searched 0 pages)"
+  "unreadable": "lims.dccouncil.gov is a JS app that returned no bill data."
  },
  "DE": {
   "attempted": "2026-12-31",
@@ -85,9 +85,9 @@
   "unreadable": "official-site search returned no AV bill pages (searched 0 pages)"
  },
  "GA": {
-  "attempted": "2026-12-31",
+  "attempted": "2027-01-01",
   "searched": 0,
-  "unreadable": "official-site search returned no AV bill pages (searched 0 pages)"
+  "unreadable": "legis.ga.gov legislation search is JS-rendered; only the official 2026 passed-bill summary was read (no AV bills mentioned); introduced/2027 bills not checked."
  },
  "HI": {
   "attempted": "2026-12-31",
@@ -111,9 +111,12 @@
   "unreadable": "official-site search returned no AV bill pages (searched 0 pages)"
  },
  "ID": {
-  "attempted": "2026-12-31",
+  "attempted": "2027-01-01",
   "searched": 0,
-  "unreadable": "official-site search returned no AV bill pages (searched 0 pages)"
+  "sources_read": [
+   "https://legislature.idaho.gov/sessioninfo/2026/legislation/"
+  ],
+  "unreadable": "Official index truncated and search JS-driven; no AV bill found but coverage incomplete; 2027 not checked."
  },
  "IL": {
   "attempted": "2026-12-31",
@@ -129,9 +132,9 @@
   "unreadable": "official-site search returned no AV bill pages (searched 0 pages)"
  },
  "KS": {
-  "attempted": "2026-12-31",
+  "attempted": "2027-01-01",
   "searched": 0,
-  "unreadable": "official-site search returned no AV bill pages (searched 0 pages)"
+  "unreadable": "measures index rendered empty / 404; not verified from official index."
  },
  "KY": {
   "attempted": "2026-12-31",
@@ -152,9 +155,25 @@
   "unreadable": "official-site search returned no AV bill pages (searched 0 pages)"
  },
  "MA": {
-  "attempted": "2026-12-31",
-  "searched": 0,
-  "unreadable": "official-site search returned no AV bill pages (searched 0 pages)"
+  "attempted": "2027-01-01",
+  "bills_found": [
+   "H.1280",
+   "H.3634",
+   "H.3649",
+   "H.3669",
+   "S.2379",
+   "S.2393",
+   "S.3245 (study order carrying S.2379/S.2393; in Senate Rules)"
+  ],
+  "checked": "2027-01-01",
+  "searched": 3,
+  "sources_read": [
+   "https://malegislature.gov/Bills/Search?SearchTerms=autonomous+vehicle&Page=1",
+   "https://malegislature.gov/Bills/Search?SearchTerms=autonomous+vehicle&Page=2",
+   "https://malegislature.gov/Bills/Search?SearchTerms=autonomous+vehicle&Page=3",
+   "https://malegislature.gov/Bills/194/S3245"
+  ],
+  "unreadable": "Only first 3 of ~69 search-result pages read; all AV bills found already tracked."
  },
  "MD": {
   "attempted": "2026-12-31",
@@ -172,9 +191,9 @@
   "unreadable": "official-site search returned no AV bill pages (searched 0 pages)"
  },
  "MI": {
-  "attempted": "2026-12-31",
+  "attempted": "2027-01-01",
   "searched": 0,
-  "unreadable": "official-site search returned no AV bill pages (searched 0 pages)"
+  "unreadable": "legislature.mi.gov search returned HTTP 400; no bill pages opened."
  },
  "MN": {
   "attempted": "2026-12-31",
@@ -195,9 +214,12 @@
   "unreadable": "official-site search returned no AV bill pages (searched 0 pages)"
  },
  "MS": {
-  "attempted": "2026-12-31",
+  "attempted": "2027-01-01",
   "searched": 0,
-  "unreadable": "official-site search returned no AV bill pages (searched 0 pages)"
+  "sources_read": [
+   "https://billstatus.ls.state.ms.us/2026/pdf/history/HB/HB1770.xml"
+  ],
+  "unreadable": "billstatus landing page empty; 2027 listing unreachable; only HB 1770 history (died in committee) read."
  },
  "MT": {
   "attempted": "2026-12-31",
@@ -217,9 +239,12 @@
   "unreadable": "official-site search returned no AV bill pages (searched 0 pages)"
  },
  "ND": {
-  "attempted": "2026-12-31",
+  "attempted": "2027-01-01",
   "searched": 0,
-  "unreadable": "official-site search returned no AV bill pages (searched 0 pages)"
+  "sources_read": [
+   "https://ndlegis.gov/assembly/70-2027/bill-index.html"
+  ],
+  "unreadable": "2027 prefiled bill index only partly read (first ~100k of 167k chars)."
  },
  "NE": {
   "attempted": "2026-12-31",
@@ -237,9 +262,9 @@
   "unreadable": "official-site search returned no AV bill pages (searched 0 pages)"
  },
  "NJ": {
-  "attempted": "2026-12-31",
+  "attempted": "2027-01-01",
   "searched": 0,
-  "unreadable": "official-site search returned no AV bill pages (searched 0 pages)"
+  "unreadable": "njleg.state.nj.us bill pages are JS-rendered and returned only navigation."
  },
  "NM": {
   "attempted": "2026-12-31",
@@ -261,9 +286,12 @@
   "unreadable": "official-site search returned no AV bill pages (searched 0 pages)"
  },
  "NY": {
-  "attempted": "2026-12-31",
+  "attempted": "2027-01-01",
   "searched": 0,
-  "unreadable": "official-site search returned no AV bill pages (searched 0 pages)"
+  "sources_read": [
+   "https://www.nysenate.gov/legislation/bills/2025/S10473"
+  ],
+  "unreadable": "Only S10473 page opened on nysenate.gov; other bill pages not individually read."
  },
  "OH": {
   "attempted": "2026-12-31",
@@ -281,9 +309,12 @@
   "unreadable": "official-site search returned no AV bill pages (searched 0 pages)"
  },
  "OR": {
-  "attempted": "2026-12-31",
+  "attempted": "2027-01-01",
   "searched": 0,
-  "unreadable": "official-site search returned no AV bill pages (searched 0 pages)"
+  "sources_read": [
+   "https://olis.oregonlegislature.gov/liz/2027R1/Measures/list/"
+  ],
+  "unreadable": "OLIS bill lists JS-driven; 2027 pre-filed bills could not be enumerated."
  },
  "PA": {
   "attempted": "2026-12-31",
@@ -301,9 +332,12 @@
   "unreadable": "official-site search returned no AV bill pages (searched 0 pages)"
  },
  "SC": {
-  "attempted": "2026-12-31",
+  "attempted": "2027-01-01",
   "searched": 0,
-  "unreadable": "official-site search returned no AV bill pages (searched 0 pages)"
+  "sources_read": [
+   "https://www.scstatehouse.gov/billsearch.php"
+  ],
+  "unreadable": "Only bill-number search form loaded; no keyword search usable."
  },
  "SD": {
   "attempted": "2026-12-31",
@@ -323,9 +357,9 @@
   "unreadable": "official-site search returned no AV bill pages (searched 0 pages)"
  },
  "TX": {
-  "attempted": "2026-12-31",
+  "attempted": "2027-01-01",
   "searched": 0,
-  "unreadable": "official-site search returned no AV bill pages (searched 0 pages)"
+  "unreadable": "capitol.texas.gov does not resolve in this session's network (ENOTFOUND); HB 487 and HB 1250 (90R) unchecked."
  },
  "UT": {
   "attempted": "2026-12-31",
@@ -345,9 +379,12 @@
   "unreadable": "official-site search returned no AV bill pages (searched 0 pages)"
  },
  "VT": {
-  "attempted": "2026-12-31",
+  "attempted": "2027-01-01",
   "searched": 0,
-  "unreadable": "official-site search returned no AV bill pages (searched 0 pages)"
+  "sources_read": [
+   "https://legislature.vermont.gov/bill/search/2026?Keyword=autonomous"
+  ],
+  "unreadable": "Bill search results are JS-rendered and returned nothing."
  },
  "WA": {
   "attempted": "2026-12-31",
@@ -369,9 +406,12 @@
   "unreadable": "official-site search returned no AV bill pages (searched 0 pages)"
  },
  "WV": {
-  "attempted": "2026-12-31",
+  "attempted": "2027-01-01",
   "searched": 0,
-  "unreadable": "official-site search returned no AV bill pages (searched 0 pages)"
+  "sources_read": [
+   "https://www.wvlegislature.gov/Bill_Status/Bills_all_bills.cfm?year=2026&sessiontype=RS&btype=bill"
+  ],
+  "unreadable": "Only first ~100k of 630k chars of the 2026 bill list read; 2027 not checked."
  },
  "WY": {
   "attempted": "2026-12-31",
